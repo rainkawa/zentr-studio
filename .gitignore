@@ -15,3 +15,15 @@ locales/backup/
 node_modules/
 .DS_Store
 Thumbs.db
+
+# Python generated files
+__pycache__/
+*.py[cod]
+# Local environments and logs
+.venv/
+venv/
+*.log
+.pytest_cache/
+# Build output
+dist/
+build/
