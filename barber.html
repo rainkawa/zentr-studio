@@ -1,0 +1,1085 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#171715">
+  <meta name="description" content="NOIR Grooming Studio — Premium barber and hair studio.">
+  <title>NOIR — Grooming Studio</title>
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #171715;
+      --bg-soft: #20201d;
+      --panel: #252521;
+      --text: #f4f0e8;
+      --muted: #a5a196;
+      --line: rgba(244,240,232,.13);
+      --accent: #c28b61;
+      --accent-light: #e1b28a;
+      --white: #fff;
+      --serif: Georgia, "Times New Roman", serif;
+      --sans: "DM Sans", sans-serif;
+      --display: "Manrope", sans-serif;
+      --max: 1240px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--sans);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    body, button, input, select, textarea { font-family: var(--sans); }
+    button, a { -webkit-tap-highlight-color: transparent; }
+    a { color: inherit; text-decoration: none; }
+    button { color: inherit; }
+    img { display: block; max-width: 100%; }
+    ::selection { background: var(--accent); color: #171715; }
+
+    .container { width: min(var(--max), calc(100% - 64px)); margin: auto; }
+    .eyebrow {
+      color: var(--accent-light);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+    }
+    .section-heading {
+      font-family: var(--display);
+      font-size: clamp(36px, 5vw, 61px);
+      line-height: 1.06;
+      letter-spacing: -2.8px;
+      font-weight: 600;
+    }
+    .section-heading em { color: var(--accent-light); font-family: var(--serif); font-weight: 400; }
+    .section-intro { color: var(--muted); max-width: 510px; font-size: 14px; line-height: 1.9; margin-top: 20px; }
+
+    /* Navigation */
+    .navbar {
+      position: fixed;
+      z-index: 100;
+      inset: 0 0 auto;
+      height: 82px;
+      border-bottom: 1px solid transparent;
+      transition: .3s;
+    }
+    .navbar.scrolled {
+      background: rgba(23,23,21,.94);
+      backdrop-filter: blur(18px);
+      border-color: var(--line);
+    }
+    .nav-inner {
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 28px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-family: var(--display);
+      font-size: 23px;
+      font-weight: 800;
+      letter-spacing: 5px;
+    }
+    .brand-mark {
+      width: 35px;
+      height: 35px;
+      border: 1px solid var(--accent);
+      color: var(--accent-light);
+      display: grid;
+      place-items: center;
+      font-family: var(--serif);
+      font-size: 22px;
+      font-weight: 400;
+    }
+    .brand small {
+      display: block;
+      font-family: var(--sans);
+      font-size: 8px;
+      color: var(--muted);
+      letter-spacing: 3px;
+      font-weight: 500;
+      margin-top: -5px;
+    }
+    .nav-links { display: flex; align-items: center; gap: 31px; }
+    .nav-links a {
+      color: #d1ccc2;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: .7px;
+      transition: color .2s;
+    }
+    .nav-links a:hover { color: var(--accent-light); }
+    .nav-actions { display: flex; align-items: center; gap: 15px; }
+    .language-select {
+      background: transparent;
+      color: var(--text);
+      border: 1px solid var(--line);
+      padding: 9px 10px;
+      font-size: 10px;
+      outline: none;
+      cursor: pointer;
+    }
+    .language-select option { background: var(--bg); }
+    .nav-cta, .btn {
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      gap: 12px;
+      background: var(--accent);
+      color: #171715;
+      padding: 14px 21px;
+      border: 1px solid var(--accent);
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 1.1px;
+      text-transform: uppercase;
+      transition: .25s;
+      cursor: pointer;
+    }
+    .nav-cta:hover, .btn:hover { background: transparent; color: var(--accent-light); }
+    .menu-toggle {
+      display: none;
+      border: 1px solid var(--line);
+      background: transparent;
+      width: 42px;
+      height: 42px;
+      font-size: 20px;
+      cursor: pointer;
+    }
+
+    /* Hero */
+    .hero {
+      min-height: 790px;
+      height: min(900px, 100svh);
+      position: relative;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      background: #191916;
+    }
+    .hero-image {
+      position: absolute;
+      inset: 0 0 0 30%;
+      background:
+        linear-gradient(90deg, #171715 0%, rgba(23,23,21,.82) 15%, rgba(23,23,21,.12) 75%),
+        linear-gradient(0deg, #171715 0%, transparent 28%),
+        url("https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=2000&q=90") center 42%/cover;
+      opacity: .9;
+    }
+    .hero::after {
+      content: "NOIR";
+      position: absolute;
+      right: -28px;
+      bottom: -100px;
+      font-family: var(--display);
+      font-size: clamp(180px, 29vw, 390px);
+      line-height: 1;
+      font-weight: 800;
+      letter-spacing: -25px;
+      color: rgba(255,255,255,.035);
+      pointer-events: none;
+    }
+    .hero-content { position: relative; z-index: 2; padding-top: 75px; }
+    .hero-kicker {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 27px;
+    }
+    .hero-kicker::before { content: ""; width: 40px; height: 1px; background: var(--accent); }
+    .hero h1 {
+      font-family: var(--display);
+      font-size: clamp(65px, 9.5vw, 126px);
+      line-height: .94;
+      letter-spacing: -8px;
+      font-weight: 700;
+      max-width: 750px;
+    }
+    .hero h1 em {
+      color: var(--accent-light);
+      font-family: var(--serif);
+      font-weight: 400;
+      letter-spacing: -5px;
+    }
+    .hero-copy {
+      color: #c0bcb2;
+      max-width: 410px;
+      font-size: 14px;
+      line-height: 1.9;
+      margin: 30px 0 34px;
+    }
+    .hero-buttons { display: flex; align-items: center; gap: 25px; flex-wrap: wrap; }
+    .text-link {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 1.4px;
+      text-transform: uppercase;
+      border-bottom: 1px solid var(--accent);
+      padding-bottom: 7px;
+      transition: .2s;
+    }
+    .text-link:hover { color: var(--accent-light); }
+    .hero-bottom {
+      position: absolute;
+      z-index: 2;
+      bottom: 38px;
+      left: 0;
+      right: 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .hero-location { color: var(--muted); font-size: 10px; letter-spacing: 1px; }
+    .hero-scroll { color: var(--accent-light); font-size: 9px; letter-spacing: 2px; text-transform: uppercase; }
+
+    /* Intro strip */
+    .intro-strip {
+      background: var(--accent);
+      color: #171715;
+      padding: 21px 0;
+    }
+    .strip-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .strip-item { display: flex; align-items: center; gap: 13px; }
+    .strip-number { font-family: var(--serif); font-size: 29px; }
+    .strip-label { font-size: 9px; font-weight: 800; letter-spacing: 1.4px; text-transform: uppercase; }
+
+    /* Philosophy */
+    .philosophy { padding: 145px 0 130px; }
+    .philosophy-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 100px;
+      align-items: center;
+    }
+    .philosophy-image-wrap { position: relative; padding: 0 45px 45px 0; }
+    .philosophy-image {
+      width: 100%;
+      height: 540px;
+      object-fit: cover;
+      filter: saturate(.72);
+    }
+    .image-stamp {
+      position: absolute;
+      right: 0;
+      bottom: 0;
+      background: var(--accent);
+      color: #171715;
+      width: 155px;
+      height: 155px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      font-family: var(--serif);
+      font-size: 24px;
+      line-height: 1.15;
+      transform: rotate(3deg);
+    }
+    .philosophy-copy .section-heading { margin-top: 20px; }
+    .philosophy-copy p { color: var(--muted); font-size: 14px; line-height: 2; margin-top: 22px; }
+    .signature { display: flex; align-items: center; gap: 15px; margin-top: 35px; }
+    .signature-line { width: 40px; height: 1px; background: var(--accent); }
+    .signature span { color: var(--accent-light); font-family: var(--serif); font-style: italic; font-size: 20px; }
+
+    /* Services */
+    .services { padding: 125px 0; background: #20201d; }
+    .section-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: end;
+      gap: 30px;
+      margin-bottom: 65px;
+    }
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      border-top: 1px solid var(--line);
+      border-left: 1px solid var(--line);
+    }
+    .service-card {
+      min-height: 255px;
+      padding: 35px 30px;
+      border-right: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      position: relative;
+      transition: background .3s;
+    }
+    .service-card:hover { background: #292923; }
+    .service-index { color: var(--accent); font-family: var(--serif); font-size: 16px; }
+    .service-card h3 { font-family: var(--display); font-size: 21px; margin-top: 27px; font-weight: 600; }
+    .service-card p { color: var(--muted); font-size: 12px; line-height: 1.8; max-width: 290px; margin-top: 10px; }
+    .service-bottom { display: flex; justify-content: space-between; align-items: center; margin-top: 24px; }
+    .service-price { color: var(--accent-light); font-family: var(--serif); font-size: 24px; }
+    .service-time { color: var(--muted); font-size: 10px; letter-spacing: 1px; }
+    .service-arrow { position: absolute; right: 27px; top: 29px; color: var(--muted); font-size: 18px; }
+
+    /* Feature */
+    .feature {
+      min-height: 590px;
+      position: relative;
+      display: flex;
+      align-items: center;
+      background:
+        linear-gradient(90deg, rgba(18,18,16,.96), rgba(18,18,16,.74) 48%, rgba(18,18,16,.15)),
+        url("https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1900&q=90") center/cover;
+    }
+    .feature-content { padding: 115px 0; max-width: 580px; }
+    .feature .section-heading { margin-top: 20px; }
+    .feature p { color: #c2bdb3; font-size: 14px; line-height: 1.9; margin: 25px 0 32px; max-width: 420px; }
+
+    /* Team */
+    .team { padding: 135px 0; }
+    .team-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 60px; }
+    .team-card { min-width: 0; }
+    .team-photo { height: 390px; overflow: hidden; background: var(--panel); }
+    .team-photo img { width: 100%; height: 100%; object-fit: cover; filter: grayscale(25%); transition: transform .7s, filter .7s; }
+    .team-card:hover img { transform: scale(1.05); filter: grayscale(0); }
+    .team-info { display: flex; justify-content: space-between; align-items: start; gap: 12px; padding-top: 20px; }
+    .team-info h3 { font-family: var(--display); font-size: 18px; }
+    .team-info p { color: var(--muted); font-size: 11px; margin-top: 5px; }
+    .team-number { color: var(--accent); font-family: var(--serif); font-size: 20px; }
+
+    /* Gallery */
+    .gallery { padding: 115px 0; background: #20201d; }
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: 1.15fr .85fr 1fr;
+      grid-template-rows: 250px 250px;
+      gap: 13px;
+      margin-top: 55px;
+    }
+    .gallery-item { overflow: hidden; position: relative; }
+    .gallery-item:first-child { grid-row: span 2; }
+    .gallery-item img { width: 100%; height: 100%; object-fit: cover; filter: saturate(.72); transition: transform .7s, filter .4s; }
+    .gallery-item:hover img { transform: scale(1.06); filter: saturate(1); }
+    .gallery-item::after { content: ""; position: absolute; inset: 40% 0 0; background: linear-gradient(transparent, rgba(0,0,0,.4)); pointer-events: none; }
+
+    /* Reviews */
+    .reviews { padding: 135px 0; }
+    .review-layout { display: grid; grid-template-columns: .8fr 1.2fr; gap: 100px; align-items: center; }
+    .review-score { display: flex; align-items: center; gap: 17px; margin-top: 35px; }
+    .score-number { font-family: var(--serif); font-size: 62px; color: var(--accent-light); line-height: 1; }
+    .stars { color: var(--accent); letter-spacing: 3px; font-size: 13px; }
+    .score-caption { color: var(--muted); font-size: 10px; margin-top: 6px; }
+    .review-card { background: var(--bg-soft); padding: 48px; border: 1px solid var(--line); }
+    .quote-mark { font-family: var(--serif); font-size: 70px; line-height: .8; color: var(--accent); }
+    .review-text { font-family: var(--serif); font-size: clamp(21px, 2.5vw, 31px); line-height: 1.5; margin: 25px 0 35px; }
+    .review-author { display: flex; justify-content: space-between; align-items: center; gap: 20px; }
+    .review-author strong { font-size: 12px; }
+    .review-author span { color: var(--muted); font-size: 10px; }
+
+    /* Booking */
+    .booking { padding: 120px 0; background: var(--accent); color: #171715; }
+    .booking-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 90px; align-items: center; }
+    .booking .eyebrow { color: #49372a; }
+    .booking .section-heading { color: #171715; margin-top: 20px; }
+    .booking .section-heading em { color: #fff1e5; }
+    .booking-copy { color: #47382e; font-size: 14px; line-height: 1.9; margin-top: 22px; max-width: 400px; }
+    .booking-meta { display: flex; gap: 30px; margin-top: 35px; flex-wrap: wrap; }
+    .booking-meta strong { display: block; font-family: var(--display); font-size: 18px; }
+    .booking-meta span { font-size: 9px; letter-spacing: 1px; text-transform: uppercase; }
+    .booking-form { background: #1c1c19; color: var(--text); padding: 42px; }
+    .form-heading { font-family: var(--display); font-size: 23px; margin-bottom: 28px; }
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 17px; }
+    .field { display: flex; flex-direction: column; gap: 8px; }
+    .field.full { grid-column: 1/-1; }
+    .field label { color: var(--muted); font-size: 9px; letter-spacing: 1px; text-transform: uppercase; }
+    .field input, .field select, .field textarea {
+      width: 100%;
+      background: #292923;
+      border: 1px solid rgba(255,255,255,.1);
+      padding: 14px;
+      color: var(--text);
+      outline: none;
+      font-size: 12px;
+      border-radius: 0;
+    }
+    .field input:focus, .field select:focus, .field textarea:focus { border-color: var(--accent); }
+    .field select option { background: #292923; }
+    .booking-form .btn { width: 100%; margin-top: 22px; background: var(--accent); color: #171715; }
+    .form-note { color: #aaa69d; font-size: 10px; margin-top: 13px; line-height: 1.6; }
+
+    /* Contact */
+    .contact { padding: 120px 0; }
+    .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 90px; }
+    .contact-details { display: grid; grid-template-columns: 1fr 1fr; gap: 35px 25px; margin-top: 45px; }
+    .contact-detail span { display: block; color: var(--accent-light); font-size: 9px; letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 10px; }
+    .contact-detail strong { font-size: 13px; font-weight: 500; line-height: 1.8; }
+    .hours { border-top: 1px solid var(--line); margin-top: 45px; padding-top: 25px; }
+    .hours-row { display: flex; justify-content: space-between; gap: 15px; padding: 9px 0; border-bottom: 1px solid var(--line); font-size: 11px; }
+    .hours-row span:last-child { color: var(--muted); }
+    .map-placeholder {
+      min-height: 440px;
+      position: relative;
+      background:
+        linear-gradient(rgba(25,25,22,.28), rgba(25,25,22,.65)),
+        url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1100&q=85") center/cover;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .map-card { background: rgba(23,23,21,.93); padding: 30px; text-align: center; border: 1px solid var(--line); }
+    .map-card strong { display: block; font-family: var(--display); font-size: 21px; letter-spacing: 3px; }
+    .map-card span { display: block; color: var(--muted); font-size: 10px; margin-top: 8px; }
+
+    /* Footer */
+    footer { background: #10100f; padding: 65px 0 25px; }
+    .footer-top { display: flex; justify-content: space-between; gap: 30px; align-items: start; padding-bottom: 55px; }
+    .footer-brand p { color: var(--muted); font-size: 12px; max-width: 260px; margin-top: 20px; line-height: 1.8; }
+    .footer-links { display: flex; gap: 35px; flex-wrap: wrap; }
+    .footer-links a { color: #c4beb4; font-size: 11px; }
+    .footer-links a:hover { color: var(--accent-light); }
+    .footer-bottom { border-top: 1px solid var(--line); padding-top: 22px; display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+    .footer-bottom p { color: #77746d; font-size: 10px; }
+    .powered { color: var(--accent-light) !important; letter-spacing: .5px; }
+    .powered a { font-weight: 800; }
+
+    /* Demo notice */
+    .demo-notice {
+      position: relative;
+      z-index: 5;
+      background: #282720;
+      border-top: 1px solid rgba(194,139,97,.35);
+      border-bottom: 1px solid rgba(194,139,97,.35);
+      padding: 14px 20px;
+      text-align: center;
+      color: #d8c8b7;
+      font-size: 11px;
+      line-height: 1.7;
+    }
+    .demo-notice strong { color: var(--accent-light); }
+
+    /* Reveal */
+    .reveal { opacity: 0; transform: translateY(25px); transition: opacity .7s ease, transform .7s ease; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+
+    @media (max-width: 1000px) {
+      .nav-links { gap: 17px; }
+      .nav-links a { font-size: 10px; }
+      .nav-cta { display: none; }
+      .philosophy-grid { gap: 55px; }
+      .booking-grid, .review-layout, .contact-grid { gap: 50px; }
+      .team-photo { height: 320px; }
+    }
+    @media (max-width: 760px) {
+      .container { width: min(100% - 38px, var(--max)); }
+      .navbar { height: 72px; }
+      .menu-toggle { display: block; }
+      .nav-actions { gap: 9px; }
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 72px;
+        left: 0;
+        right: 0;
+        padding: 25px 22px 30px;
+        background: #1b1b18;
+        border-bottom: 1px solid var(--line);
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+      }
+      .nav-links.open { display: flex; }
+      .nav-links a { padding: 14px 0; border-bottom: 1px solid var(--line); font-size: 12px; }
+      .hero { min-height: 740px; height: 92svh; }
+      .hero-image {
+        inset: 0;
+        background:
+          linear-gradient(90deg, rgba(23,23,21,.91), rgba(23,23,21,.42)),
+          linear-gradient(0deg, #171715, transparent 45%),
+          url("https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=1100&q=85") center/cover;
+      }
+      .hero h1 { font-size: clamp(63px, 16vw, 100px); letter-spacing: -5px; }
+      .hero h1 em { letter-spacing: -3px; }
+      .hero-copy { font-size: 13px; max-width: 340px; }
+      .hero-bottom { bottom: 25px; }
+      .hero-location, .hero-scroll { font-size: 8px; }
+      .strip-inner { justify-content: flex-start; gap: 24px 35px; }
+      .strip-number { font-size: 24px; }
+      .strip-label { font-size: 8px; }
+      .philosophy, .team, .reviews, .contact { padding: 90px 0; }
+      .philosophy-grid, .booking-grid, .review-layout, .contact-grid { grid-template-columns: 1fr; gap: 45px; }
+      .philosophy-image-wrap { padding-right: 25px; padding-bottom: 25px; }
+      .philosophy-image { height: 420px; }
+      .image-stamp { width: 115px; height: 115px; font-size: 19px; }
+      .section-heading { letter-spacing: -1.8px; }
+      .section-top { display: block; margin-bottom: 40px; }
+      .section-top .section-intro { margin-top: 15px; }
+      .services { padding: 90px 0; }
+      .services-grid { grid-template-columns: 1fr 1fr; }
+      .service-card { padding: 25px 20px; min-height: 245px; }
+      .service-card h3 { font-size: 17px; }
+      .service-card p { font-size: 11px; }
+      .service-price { font-size: 21px; }
+      .feature { min-height: 520px; }
+      .feature-content { padding: 90px 0; }
+      .team-grid { grid-template-columns: 1fr 1fr; gap: 30px 15px; margin-top: 40px; }
+      .team-photo { height: 280px; }
+      .team-info h3 { font-size: 15px; }
+      .team-info p { font-size: 10px; }
+      .gallery { padding: 90px 0; }
+      .gallery-grid { grid-template-columns: 1fr 1fr; grid-template-rows: 240px 180px 180px; gap: 9px; margin-top: 35px; }
+      .gallery-item:first-child { grid-row: span 2; }
+      .review-card { padding: 30px 25px; }
+      .booking { padding: 90px 0; }
+      .booking-form { padding: 28px 22px; }
+      .booking-meta { gap: 25px; }
+      .map-placeholder { min-height: 330px; }
+      .footer-top { flex-direction: column; padding-bottom: 35px; }
+      .footer-links { gap: 20px; }
+    }
+    @media (max-width: 420px) {
+      .container { width: calc(100% - 30px); }
+      .brand { font-size: 20px; }
+      .brand-mark { width: 31px; height: 31px; }
+      .language-select { padding: 8px 6px; font-size: 9px; }
+      .hero h1 { font-size: 60px; }
+      .hero-buttons { gap: 18px; }
+      .hero-buttons .btn { padding: 13px 15px; font-size: 9px; }
+      .services-grid { grid-template-columns: 1fr; }
+      .service-card { min-height: 215px; }
+      .team-photo { height: 230px; }
+      .team-grid { gap: 25px 12px; }
+      .form-grid { grid-template-columns: 1fr; }
+      .field.full { grid-column: auto; }
+      .contact-details { gap: 25px 15px; }
+      .gallery-grid { grid-template-rows: 210px 155px 155px; }
+      .footer-bottom { flex-direction: column; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
+      .reveal { opacity: 1; transform: none; }
+    }
+  </style>
+</head>
+
+<body>
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand" aria-label="NOIR Home">
+        <span class="brand-mark">N</span>
+        <span>NOIR<small>GROOMING STUDIO</small></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#about" data-i18n="nav.about">Rreth nesh</a>
+        <a href="#services" data-i18n="nav.services">Shërbimet</a>
+        <a href="#team" data-i18n="nav.team">Ekipi</a>
+        <a href="#gallery" data-i18n="nav.gallery">Galeria</a>
+        <a href="#contact" data-i18n="nav.contact">Kontakt</a>
+      </nav>
+
+      <div class="nav-actions">
+        <select class="language-select" id="languageSelect" aria-label="Select language">
+          <option value="sq">SQ</option>
+          <option value="en">EN</option>
+          <option value="tr">TR</option>
+          <option value="sr">SR</option>
+          <option value="ru">RU</option>
+        </select>
+        <a href="#booking" class="nav-cta" data-i18n="nav.book">Rezervo termin ↗</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-image"></div>
+      <div class="container hero-content">
+        <div class="hero-kicker eyebrow" data-i18n="hero.kicker">ARTI I KUJDESIT PERSONAL</div>
+        <h1 data-i18n-html="hero.title">MORE THAN<br>A <em>HAIRCUT.</em></h1>
+        <p class="hero-copy" data-i18n="hero.copy">Një hapësirë ku stili, karakteri dhe mjeshtëria takohen. Përjetoni një standard të ri të kujdesit personal.</p>
+        <div class="hero-buttons">
+          <a href="#booking" class="btn"><span data-i18n="hero.cta">Rezervo përvojën</span> ↗</a>
+          <a href="#services" class="text-link" data-i18n="hero.discover">Zbulo shërbimet</a>
+        </div>
+      </div>
+      <div class="container hero-bottom">
+        <div class="hero-location" data-i18n="hero.location">PRISHTINË · KOSOVË</div>
+        <div class="hero-scroll" data-i18n="hero.scroll">SCROLL TO EXPLORE ↓</div>
+      </div>
+    </section>
+
+    <div class="demo-notice">
+      <strong data-i18n="demo.label">DEMO WEBSITE</strong> —
+      <span data-i18n="demo.text">Ky është një projekt demonstrues i ZenTR. Çdo biznes përfiton një dizajn unik, të krijuar posaçërisht për identitetin e tij.</span>
+    </div>
+
+    <section class="intro-strip">
+      <div class="container strip-inner">
+        <div class="strip-item"><span class="strip-number">01</span><span class="strip-label" data-i18n="strip.one">PRECIZION NË ÇDO DETAJ</span></div>
+        <div class="strip-item"><span class="strip-number">02</span><span class="strip-label" data-i18n="strip.two">STIL QË TË PËRKET</span></div>
+        <div class="strip-item"><span class="strip-number">03</span><span class="strip-label" data-i18n="strip.three">PËRVOJË PREMIUM</span></div>
+      </div>
+    </section>
+
+    <section class="philosophy" id="about">
+      <div class="container philosophy-grid">
+        <div class="philosophy-image-wrap reveal">
+          <img class="philosophy-image" src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=1000&q=85" alt="Professional barber working">
+          <div class="image-stamp" data-i18n-html="about.stamp">Crafted<br>with<br>purpose.</div>
+        </div>
+        <div class="philosophy-copy reveal">
+          <div class="eyebrow" data-i18n="about.kicker">FILOZOFIA JONË</div>
+          <h2 class="section-heading" data-i18n-html="about.title">DETAILI BËN<br><em>DALLIMIN.</em></h2>
+          <p data-i18n="about.p1">Ne besojmë se një prerje e mirë nuk është thjesht një shërbim. Është një kombinim i teknikës, vëmendjes dhe kuptimit të stilit personal.</p>
+          <p data-i18n="about.p2">Nga konsultimi i parë deri te detaji i fundit, çdo vizitë është menduar të jetë e veçantë. Pa nxitim. Pa kompromise.</p>
+          <div class="signature"><span class="signature-line"></span><span>NOIR Studio</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <div class="container">
+        <div class="section-top reveal">
+          <div>
+            <div class="eyebrow" data-i18n="services.kicker">SHËRBIMET TONA</div>
+            <h2 class="section-heading" data-i18n-html="services.title">KRIJUAR PËR<br><em>STILIN TËND.</em></h2>
+          </div>
+          <p class="section-intro" data-i18n="services.intro">Shërbime të kuruara me kujdes, produkte cilësore dhe teknikë profesionale. Zgjidh përvojën që të përshtatet.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <span class="service-index">01 / CUT</span><span class="service-arrow">↗</span>
+            <h3 data-i18n="service.1">Prerje klasike</h3>
+            <p data-i18n="service.1d">Prerje e personalizuar me përfundim të pastër dhe preciz.</p>
+            <div class="service-bottom"><span class="service-price">€15</span><span class="service-time" data-i18n="time.30">30 MIN</span></div>
+          </article>
+          <article class="service-card reveal">
+            <span class="service-index">02 / FADE</span><span class="service-arrow">↗</span>
+            <h3 data-i18n="service.2">Skin Fade</h3>
+            <p data-i18n="service.2d">Kalime të sakta dhe detaje të punuara me mjeshtëri.</p>
+            <div class="service-bottom"><span class="service-price">€18</span><span class="service-time" data-i18n="time.40">40 MIN</span></div>
+          </article>
+          <article class="service-card reveal">
+            <span class="service-index">03 / BEARD</span><span class="service-arrow">↗</span>
+            <h3 data-i18n="service.3">Rregullim i mjekrës</h3>
+            <p data-i18n="service.3d">Formësim, konture dhe kujdes i detajuar për mjekrën.</p>
+            <div class="service-bottom"><span class="service-price">€10</span><span class="service-time" data-i18n="time.20">20 MIN</span></div>
+          </article>
+          <article class="service-card reveal">
+            <span class="service-index">04 / COMBO</span><span class="service-arrow">↗</span>
+            <h3 data-i18n="service.4">Cut & Beard</h3>
+            <p data-i18n="service.4d">Kombinimi ideal i prerjes dhe rregullimit të mjekrës.</p>
+            <div class="service-bottom"><span class="service-price">€23</span><span class="service-time" data-i18n="time.50">50 MIN</span></div>
+          </article>
+          <article class="service-card reveal">
+            <span class="service-index">05 / WASH</span><span class="service-arrow">↗</span>
+            <h3 data-i18n="service.5">Larje & Stilim</h3>
+            <p data-i18n="service.5d">Larje profesionale dhe stilim sipas preferencës.</p>
+            <div class="service-bottom"><span class="service-price">€8</span><span class="service-time" data-i18n="time.20">20 MIN</span></div>
+          </article>
+          <article class="service-card reveal">
+            <span class="service-index">06 / PREMIUM</span><span class="service-arrow">↗</span>
+            <h3 data-i18n="service.6">Përvoja Premium</h3>
+            <p data-i18n="service.6d">Prerje, mjekër, peshqir i ngrohtë dhe trajtim relaksues.</p>
+            <div class="service-bottom"><span class="service-price">€35</span><span class="service-time" data-i18n="time.70">70 MIN</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="feature">
+      <div class="container">
+        <div class="feature-content reveal">
+          <div class="eyebrow" data-i18n="feature.kicker">MË SHUMË SE NJË VIZITË</div>
+          <h2 class="section-heading" data-i18n-html="feature.title">YOUR STYLE.<br><em>YOUR SIGNATURE.</em></h2>
+          <p data-i18n="feature.copy">Një atmosferë e qetë, një ekip që dëgjon dhe një rezultat që flet vetë. Kujdesi personal meriton vëmendje të veçantë.</p>
+          <a href="#booking" class="btn"><span data-i18n="feature.cta">Gjej kohën tënde</span> ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="team" id="team">
+      <div class="container">
+        <div class="section-top reveal">
+          <div>
+            <div class="eyebrow" data-i18n="team.kicker">NJERËZIT PAS ARTIT</div>
+            <h2 class="section-heading" data-i18n-html="team.title">DUAR TË AFTA.<br><em>STIL I VEÇANTË.</em></h2>
+          </div>
+          <p class="section-intro" data-i18n="team.intro">Një ekip profesionistësh që kombinojnë përvojën, kreativitetin dhe vëmendjen ndaj detajeve.</p>
+        </div>
+        <div class="team-grid">
+          <article class="team-card reveal">
+            <div class="team-photo"><img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=700&q=85" alt="Ardit, senior barber" loading="lazy"></div>
+            <div class="team-info"><div><h3>Ardit Krasniqi</h3><p data-i18n="team.role1">Senior Barber · Fade Specialist</p></div><span class="team-number">01</span></div>
+          </article>
+          <article class="team-card reveal">
+            <div class="team-photo"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=700&q=85" alt="Leon, master barber" loading="lazy"></div>
+            <div class="team-info"><div><h3>Leon Berisha</h3><p data-i18n="team.role2">Master Barber · Classic Cuts</p></div><span class="team-number">02</span></div>
+          </article>
+          <article class="team-card reveal">
+            <div class="team-photo"><img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=700&q=85" alt="Dren, stylist" loading="lazy"></div>
+            <div class="team-info"><div><h3>Dren Gashi</h3><p data-i18n="team.role3">Stylist · Beard Expert</p></div><span class="team-number">03</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery" id="gallery">
+      <div class="container">
+        <div class="section-top reveal">
+          <div>
+            <div class="eyebrow" data-i18n="gallery.kicker">ATMOSFERA NOIR</div>
+            <h2 class="section-heading" data-i18n-html="gallery.title">PUNA FLET<br><em>VETË.</em></h2>
+          </div>
+          <p class="section-intro" data-i18n="gallery.intro">Çdo detaj ka rëndësi. Një hapësirë e menduar për rehati, stil dhe eksperiencë.</p>
+        </div>
+        <div class="gallery-grid">
+          <div class="gallery-item"><img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=900&q=85" alt="Barber at work" loading="lazy"></div>
+          <div class="gallery-item"><img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=700&q=85" alt="Modern haircut" loading="lazy"></div>
+          <div class="gallery-item"><img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=700&q=85" alt="Barber studio" loading="lazy"></div>
+          <div class="gallery-item"><img src="https://images.unsplash.com/photo-1512690459411-b9245aed614b?auto=format&fit=crop&w=700&q=85" alt="Barber tools" loading="lazy"></div>
+          <div class="gallery-item"><img src="https://images.unsplash.com/photo-1593702295094-aea6397a3d9f?auto=format&fit=crop&w=700&q=85" alt="Grooming detail" loading="lazy"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="reviews">
+      <div class="container review-layout">
+        <div class="reveal">
+          <div class="eyebrow" data-i18n="reviews.kicker">FJALËT E KLIENTËVE</div>
+          <h2 class="section-heading" data-i18n-html="reviews.title">BESIMI<br><em>FITOhet.</em></h2>
+          <div class="review-score">
+            <div class="score-number">4.9</div>
+            <div><div class="stars">★★★★★</div><div class="score-caption" data-i18n="reviews.caption">VLERËSIM ILUSTRUES · DEMO</div></div>
+          </div>
+        </div>
+        <div class="review-card reveal">
+          <div class="quote-mark">“</div>
+          <p class="review-text" data-i18n="reviews.quote">Vëmendje e jashtëzakonshme ndaj detajeve. Atmosferë e shkëlqyer dhe rezultat që tejkalon pritshmëritë. Një vend ku kthehem gjithmonë.</p>
+          <div class="review-author">
+            <div><strong>Besnik H.</strong><br><span data-i18n="reviews.customer">Klient i rregullt</span></div>
+            <div class="stars">★★★★★</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="booking" id="booking">
+      <div class="container booking-grid">
+        <div class="reveal">
+          <div class="eyebrow" data-i18n="booking.kicker">KOHA JOTE, STILI YT</div>
+          <h2 class="section-heading" data-i18n-html="booking.title">REZERVO<br><em>VIZITËN.</em></h2>
+          <p class="booking-copy" data-i18n="booking.copy">Zgjidh shërbimin dhe kohën që të përshtatet. Ekipi ynë është gati të të mirëpresë.</p>
+          <div class="booking-meta">
+            <div><strong>Mon – Sat</strong><span data-i18n="booking.days">E hënë – E shtunë</span></div>
+            <div><strong>09:00 – 20:00</strong><span data-i18n="booking.hours">Orari i punës</span></div>
+          </div>
+        </div>
+
+        <form class="booking-form reveal" id="bookingForm">
+          <h3 class="form-heading" data-i18n="booking.formtitle">Kërkesë për termin</h3>
+          <div class="form-grid">
+            <div class="field">
+              <label for="customerName" data-i18n="form.name">Emri dhe mbiemri</label>
+              <input id="customerName" name="name" type="text" required placeholder="Your name">
+            </div>
+            <div class="field">
+              <label for="customerPhone" data-i18n="form.phone">Numri i telefonit</label>
+              <input id="customerPhone" name="phone" type="tel" required placeholder="+383 ...">
+            </div>
+            <div class="field">
+              <label for="serviceChoice" data-i18n="form.service">Shërbimi</label>
+              <select id="serviceChoice" name="service" required>
+                <option value="" data-i18n="form.choose">Zgjidh shërbimin</option>
+                <option value="Classic Cut">Classic Cut — €15</option>
+                <option value="Skin Fade">Skin Fade — €18</option>
+                <option value="Beard">Beard Trim — €10</option>
+                <option value="Cut & Beard">Cut & Beard — €23</option>
+                <option value="Wash & Style">Wash & Style — €8</option>
+                <option value="Premium">Premium — €35</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="barberChoice" data-i18n="form.barber">Berberi</label>
+              <select id="barberChoice" name="barber">
+                <option value="" data-i18n="form.any">Nuk ka rëndësi</option>
+                <option>Ardit</option>
+                <option>Leon</option>
+                <option>Dren</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="bookingDate" data-i18n="form.date">Data e preferuar</label>
+              <input id="bookingDate" name="date" type="date" required>
+            </div>
+            <div class="field">
+              <label for="bookingTime" data-i18n="form.time">Ora e preferuar</label>
+              <select id="bookingTime" name="time" required>
+                <option value="" data-i18n="form.chooseTime">Zgjidh orën</option>
+                <option>09:00</option><option>10:00</option><option>11:00</option>
+                <option>12:00</option><option>13:00</option><option>14:00</option>
+                <option>15:00</option><option>16:00</option><option>17:00</option>
+                <option>18:00</option><option>19:00</option>
+              </select>
+            </div>
+          </div>
+          <button class="btn" type="submit"><span data-i18n="form.submit">Dërgo kërkesën</span> ↗</button>
+          <p class="form-note" data-i18n="form.note">Ky formular është demonstrues. Asnjë rezervim real nuk dërgohet ose ruhet.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container contact-grid">
+        <div class="reveal">
+          <div class="eyebrow" data-i18n="contact.kicker">NA GJENI</div>
+          <h2 class="section-heading" data-i18n-html="contact.title">TA TAKOHEMI<br><em>TE NOIR.</em></h2>
+          <p class="section-intro" data-i18n="contact.intro">Na vizito për një përvojë të kujdesit personal që e meriton.</p>
+          <div class="contact-details">
+            <div class="contact-detail"><span data-i18n="contact.address">Adresa</span><strong>Mother Teresa Boulevard<br>Prishtinë, Kosovë</strong></div>
+            <div class="contact-detail"><span data-i18n="contact.phone">Telefoni</span><strong>+383 44 000 000</strong></div>
+            <div class="contact-detail"><span data-i18n="contact.email">Email</span><strong>hello@noirstudio.example</strong></div>
+            <div class="contact-detail"><span data-i18n="contact.social">Instagram</span><strong>@noir.grooming</strong></div>
+          </div>
+          <div class="hours">
+            <div class="hours-row"><span data-i18n="hours.weekdays">E hënë – E premte</span><span>09:00 – 20:00</span></div>
+            <div class="hours-row"><span data-i18n="hours.saturday">E shtunë</span><span>10:00 – 18:00</span></div>
+            <div class="hours-row"><span data-i18n="hours.sunday">E diel</span><span data-i18n="hours.closed">Mbyllur</span></div>
+          </div>
+        </div>
+        <div class="map-placeholder reveal">
+          <div class="map-card">
+            <strong>NOIR STUDIO</strong>
+            <span data-i18n="contact.map">PRISHTINË, KOSOVË</span>
+            <span data-i18n="contact.mapdemo">Vendndodhje demonstrimi</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#home" class="brand"><span class="brand-mark">N</span><span>NOIR<small>GROOMING STUDIO</small></span></a>
+          <p data-i18n="footer.copy">Stil personal. Mjeshtëri profesionale. Përvojë që mbetet.</p>
+        </div>
+        <div class="footer-links">
+          <a href="#about" data-i18n="nav.about">Rreth nesh</a>
+          <a href="#services" data-i18n="nav.services">Shërbimet</a>
+          <a href="#team" data-i18n="nav.team">Ekipi</a>
+          <a href="#booking" data-i18n="nav.book">Rezervo termin</a>
+          <a href="#contact" data-i18n="nav.contact">Kontakt</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="year"></span> NOIR Grooming Studio. <span data-i18n="footer.rights">Të gjitha të drejtat e rezervuara.</span></p>
+        <p class="powered"><span data-i18n="footer.powered">Projekt demonstrues nga</span> <a href="index.html">ZenTR</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const translations = {
+      sq: {
+        "nav.about":"Rreth nesh","nav.services":"Shërbimet","nav.team":"Ekipi","nav.gallery":"Galeria","nav.contact":"Kontakt","nav.book":"Rezervo termin ↗",
+        "hero.kicker":"ARTI I KUJDESIT PERSONAL","hero.title":"MË SHUMË SE<br>NJË <em>PRERJE.</em>","hero.copy":"Një hapësirë ku stili, karakteri dhe mjeshtëria takohen. Përjetoni një standard të ri të kujdesit personal.","hero.cta":"Rezervo përvojën","hero.discover":"Zbulo shërbimet","hero.location":"PRISHTINË · KOSOVË","hero.scroll":"ZBRIT POSHTË ↓",
+        "demo.label":"DEMO WEBSITE","demo.text":"Ky është një projekt demonstrues i ZenTR. Çdo biznes përfiton një dizajn unik, të krijuar posaçërisht për identitetin e tij.",
+        "strip.one":"PRECIZION NË ÇDO DETAJ","strip.two":"STIL QË TË PËRKET","strip.three":"PËRVOJË PREMIUM",
+        "about.kicker":"FILOZOFIA JONË","about.title":"DETAILI BËN<br><em>DALLIMIN.</em>","about.p1":"Ne besojmë se një prerje e mirë nuk është thjesht një shërbim. Është një kombinim i teknikës, vëmendjes dhe kuptimit të stilit personal.","about.p2":"Nga konsultimi i parë deri te detaji i fundit, çdo vizitë është menduar të jetë e veçantë. Pa nxitim. Pa kompromise.","about.stamp":"Krijuar<br>me<br>përkushtim.",
+        "services.kicker":"SHËRBIMET TONA","services.title":"KRIJUAR PËR<br><em>STILIN TËND.</em>","services.intro":"Shërbime të kuruara me kujdes, produkte cilësore dhe teknikë profesionale. Zgjidh përvojën që të përshtatet.",
+        "service.1":"Prerje klasike","service.1d":"Prerje e personalizuar me përfundim të pastër dhe preciz.","service.2":"Skin Fade","service.2d":"Kalime të sakta dhe detaje të punuara me mjeshtëri.","service.3":"Rregullim i mjekrës","service.3d":"Formësim, konture dhe kujdes i detajuar për mjekrën.","service.4":"Cut & Beard","service.4d":"Kombinimi ideal i prerjes dhe rregullimit të mjekrës.","service.5":"Larje & Stilim","service.5d":"Larje profesionale dhe stilim sipas preferencës.","service.6":"Përvoja Premium","service.6d":"Prerje, mjekër, peshqir i ngrohtë dhe trajtim relaksues.",
+        "time.20":"20 MIN","time.30":"30 MIN","time.40":"40 MIN","time.50":"50 MIN","time.70":"70 MIN",
+        "feature.kicker":"MË SHUMË SE NJË VIZITË","feature.title":"STILI YT.<br><em>NËNSHKRIMI YT.</em>","feature.copy":"Një atmosferë e qetë, një ekip që dëgjon dhe një rezultat që flet vetë. Kujdesi personal meriton vëmendje të veçantë.","feature.cta":"Gjej kohën tënde",
+        "team.kicker":"NJERËZIT PAS ARTIT","team.title":"DUAR TË AFTA.<br><em>STIL I VEÇANTË.</em>","team.intro":"Një ekip profesionistësh që kombinojnë përvojën, kreativitetin dhe vëmendjen ndaj detajeve.","team.role1":"Berber i avancuar · Specialist Fade","team.role2":"Master Berber · Prerje klasike","team.role3":"Stilist · Ekspert i mjekrës",
+        "gallery.kicker":"ATMOSFERA NOIR","gallery.title":"PUNA FLET<br><em>VETË.</em>","gallery.intro":"Çdo detaj ka rëndësi. Një hapësirë e menduar për rehati, stil dhe eksperiencë.",
+        "reviews.kicker":"FJALËT E KLIENTËVE","reviews.title":"BESIMI<br><em>FITOHET.</em>","reviews.caption":"VLERËSIM ILUSTRUES · DEMO","reviews.quote":"Vëmendje e jashtëzakonshme ndaj detajeve. Atmosferë e shkëlqyer dhe rezultat që tejkalon pritshmëritë. Një vend ku kthehem gjithmonë.","reviews.customer":"Klient i rregullt",
+        "booking.kicker":"KOHA JOTE, STILI YT","booking.title":"REZERVO<br><em>VIZITËN.</em>","booking.copy":"Zgjidh shërbimin dhe kohën që të përshtatet. Ekipi ynë është gati të të mirëpresë.","booking.days":"E hënë – E shtunë","booking.hours":"Orari i punës","booking.formtitle":"Kërkesë për termin",
+        "form.name":"Emri dhe mbiemri","form.phone":"Numri i telefonit","form.service":"Shërbimi","form.choose":"Zgjidh shërbimin","form.barber":"Berberi","form.any":"Nuk ka rëndësi","form.date":"Data e preferuar","form.time":"Ora e preferuar","form.chooseTime":"Zgjidh orën","form.submit":"Dërgo kërkesën","form.note":"Ky formular është demonstrues. Asnjë rezervim real nuk dërgohet ose ruhet.",
+        "contact.kicker":"NA GJENI","contact.title":"TA TAKOHEMI<br><em>TE NOIR.</em>","contact.intro":"Na vizito për një përvojë të kujdesit personal që e meriton.","contact.address":"Adresa","contact.phone":"Telefoni","contact.email":"Email","contact.social":"Instagram","contact.map":"PRISHTINË, KOSOVË","contact.mapdemo":"Vendndodhje demonstrimi",
+        "hours.weekdays":"E hënë – E premte","hours.saturday":"E shtunë","hours.sunday":"E diel","hours.closed":"Mbyllur",
+        "footer.copy":"Stil personal. Mjeshtëri profesionale. Përvojë që mbetet.","footer.rights":"Të gjitha të drejtat e rezervuara.","footer.powered":"Projekt demonstrues nga",
+        "alert.demo":"Ky është një formular demonstrues. Rezervimet reale nuk janë të aktivizuara në këtë faqe."
+      },
+      en: {
+        "nav.about":"About","nav.services":"Services","nav.team":"Our Team","nav.gallery":"Gallery","nav.contact":"Contact","nav.book":"Book an Appointment ↗",
+        "hero.kicker":"THE ART OF PERSONAL GROOMING","hero.title":"MORE THAN<br>A <em>HAIRCUT.</em>","hero.copy":"A space where style, character and craftsmanship meet. Experience a new standard of personal grooming.","hero.cta":"Book your experience","hero.discover":"Explore services","hero.location":"PRISHTINA · KOSOVO","hero.scroll":"SCROLL TO EXPLORE ↓",
+        "demo.label":"DEMO WEBSITE","demo.text":"This is a demonstration project by ZenTR. Every business receives a unique website, designed specifically around its own identity.",
+        "strip.one":"PRECISION IN EVERY DETAIL","strip.two":"STYLE THAT IS YOURS","strip.three":"A PREMIUM EXPERIENCE",
+        "about.kicker":"OUR PHILOSOPHY","about.title":"DETAIL MAKES<br><em>THE DIFFERENCE.</em>","about.p1":"We believe a great haircut is more than a service. It is a combination of technique, attention and an understanding of personal style.","about.p2":"From the first consultation to the final detail, every visit is designed to feel different. No rush. No compromises.","about.stamp":"Crafted<br>with<br>purpose.",
+        "services.kicker":"WHAT WE OFFER","services.title":"MADE FOR<br><em>YOUR STYLE.</em>","services.intro":"Thoughtfully curated services, quality products and professional technique. Choose the experience that suits you.",
+        "service.1":"Classic Haircut","service.1d":"A personalized haircut with a clean, precise finish.","service.2":"Skin Fade","service.2d":"Precise transitions and details finished with craftsmanship.","service.3":"Beard Trim","service.3d":"Shaping, outlining and detailed beard grooming.","service.4":"Cut & Beard","service.4d":"The ideal combination of a haircut and beard grooming.","service.5":"Wash & Style","service.5d":"Professional wash and styling tailored to your preference.","service.6":"Premium Experience","service.6d":"Haircut, beard, hot towel and a relaxing treatment.",
+        "time.20":"20 MIN","time.30":"30 MIN","time.40":"40 MIN","time.50":"50 MIN","time.70":"70 MIN",
+        "feature.kicker":"MORE THAN A VISIT","feature.title":"YOUR STYLE.<br><em>YOUR SIGNATURE.</em>","feature.copy":"A calm atmosphere, a team that listens and a result that speaks for itself. Personal grooming deserves special attention.","feature.cta":"Find your time",
+        "team.kicker":"THE PEOPLE BEHIND THE CRAFT","team.title":"SKILLED HANDS.<br><em>INDIVIDUAL STYLE.</em>","team.intro":"A team of professionals combining experience, creativity and attention to detail.","team.role1":"Senior Barber · Fade Specialist","team.role2":"Master Barber · Classic Cuts","team.role3":"Stylist · Beard Expert",
+        "gallery.kicker":"THE NOIR ATMOSPHERE","gallery.title":"LET THE WORK<br><em>SPEAK.</em>","gallery.intro":"Every detail matters. A space designed for comfort, style and experience.",
+        "reviews.kicker":"CLIENT WORDS","reviews.title":"TRUST IS<br><em>EARNED.</em>","reviews.caption":"ILLUSTRATIVE RATING · DEMO","reviews.quote":"Exceptional attention to detail. Great atmosphere and a result that exceeds expectations. A place I keep coming back to.","reviews.customer":"Regular customer",
+        "booking.kicker":"YOUR TIME, YOUR STYLE","booking.title":"BOOK YOUR<br><em>VISIT.</em>","booking.copy":"Choose the service and time that works for you. Our team is ready to welcome you.","booking.days":"Monday – Saturday","booking.hours":"Opening hours","booking.formtitle":"Appointment request",
+        "form.name":"Full name","form.phone":"Phone number","form.service":"Service","form.choose":"Choose a service","form.barber":"Barber","form.any":"No preference","form.date":"Preferred date","form.time":"Preferred time","form.chooseTime":"Choose a time","form.submit":"Send request","form.note":"This is a demonstration form. No real appointment is submitted or stored.",
+        "contact.kicker":"FIND US","contact.title":"MEET YOU<br><em>AT NOIR.</em>","contact.intro":"Visit us for the personal grooming experience you deserve.","contact.address":"Address","contact.phone":"Phone","contact.email":"Email","contact.social":"Instagram","contact.map":"PRISHTINA, KOSOVO","contact.mapdemo":"Demonstration location",
+        "hours.weekdays":"Monday – Friday","hours.saturday":"Saturday","hours.sunday":"Sunday","hours.closed":"Closed",
+        "footer.copy":"Personal style. Professional craftsmanship. An experience that lasts.","footer.rights":"All rights reserved.","footer.powered":"A demonstration project by",
+        "alert.demo":"This is a demonstration form. Real bookings are not enabled on this website."
+      },
+      tr: {
+        "nav.about":"Hakkımızda","nav.services":"Hizmetler","nav.team":"Ekibimiz","nav.gallery":"Galeri","nav.contact":"İletişim","nav.book":"Randevu Al ↗",
+        "hero.kicker":"KİŞİSEL BAKIMIN SANATI","hero.title":"BİR SAÇ<br>KESİMİNDEN <em>FAZLASI.</em>","hero.copy":"Stilin, karakterin ve ustalığın buluştuğu bir alan. Kişisel bakımda yeni bir standardı deneyimleyin.","hero.cta":"Deneyimini rezerve et","hero.discover":"Hizmetleri keşfet","hero.location":"PRIŞTİNE · KOSOVA","hero.scroll":"KEŞFETMEK İÇİN KAYDIR ↓",
+        "demo.label":"DEMO WEB SİTESİ","demo.text":"Bu, ZenTR tarafından hazırlanmış bir tanıtım projesidir. Her işletme kendi kimliğine özel, özgün bir web tasarımı alır.",
+        "strip.one":"HER DETAYDA HASSASİYET","strip.two":"SANA AİT BİR STİL","strip.three":"PREMIUM DENEYİM",
+        "about.kicker":"FELSEFEMİZ","about.title":"DETAYLAR<br><em>FARK YARATIR.</em>","about.p1":"İyi bir saç kesiminin yalnızca bir hizmet olmadığına inanıyoruz. Teknik, özen ve kişisel stili anlama becerisinin birleşimidir.","about.p2":"İlk görüşmeden son dokunuşa kadar her ziyaretin özel hissettirmesi için çalışıyoruz. Acele yok. Taviz yok.","about.stamp":"Özenle<br>ve<br>ustalıkla.",
+        "services.kicker":"HİZMETLERİMİZ","services.title":"SENİN<br><em>STİLİN İÇİN.</em>","services.intro":"Özenle hazırlanan hizmetler, kaliteli ürünler ve profesyonel teknik. Sana uygun deneyimi seç.",
+        "service.1":"Klasik Saç Kesimi","service.1d":"Temiz ve hassas bitişe sahip kişiye özel saç kesimi.","service.2":"Skin Fade","service.2d":"Ustalıkla tamamlanan hassas geçişler ve detaylar.","service.3":"Sakal Düzenleme","service.3d":"Sakal şekillendirme, kontur ve detaylı bakım.","service.4":"Saç & Sakal","service.4d":"Saç kesimi ve sakal bakımının ideal birleşimi.","service.5":"Yıkama & Şekillendirme","service.5d":"Tercihine göre profesyonel yıkama ve şekillendirme.","service.6":"Premium Deneyim","service.6d":"Saç kesimi, sakal, sıcak havlu ve rahatlatıcı bakım.",
+        "time.20":"20 DK","time.30":"30 DK","time.40":"40 DK","time.50":"50 DK","time.70":"70 DK",
+        "feature.kicker":"BİR ZİYARETTEN DAHA FAZLASI","feature.title":"SENİN STİLİN.<br><em>SENİN İMZAN.</em>","feature.copy":"Sakin bir atmosfer, seni dinleyen bir ekip ve kendini anlatan bir sonuç. Kişisel bakım özel ilgiyi hak eder.","feature.cta":"Kendine zaman ayır",
+        "team.kicker":"USTALIĞIN ARKASINDAKİ İSİMLER","team.title":"USTA ELLER.<br><em>ÖZGÜN STİL.</em>","team.intro":"Deneyimi, yaratıcılığı ve detaylara gösterilen özeni birleştiren profesyonel bir ekip.","team.role1":"Kıdemli Berber · Fade Uzmanı","team.role2":"Usta Berber · Klasik Kesimler","team.role3":"Stilist · Sakal Uzmanı",
+        "gallery.kicker":"NOIR ATMOSFERİ","gallery.title":"İŞİMİZ<br><em>KONUŞSUN.</em>","gallery.intro":"Her detay önemlidir. Konfor, stil ve deneyim için tasarlanmış bir alan.",
+        "reviews.kicker":"MÜŞTERİLERİMİZİN SÖZLERİ","reviews.title":"GÜVEN<br><em>KAZANILIR.</em>","reviews.caption":"TEMSİLİ DEĞERLENDİRME · DEMO","reviews.quote":"Detaylara olağanüstü özen gösteriliyor. Harika atmosfer ve beklentilerin üzerinde bir sonuç. Her zaman geri döndüğüm bir yer.","reviews.customer":"Düzenli müşteri",
+        "booking.kicker":"SENİN ZAMANIN, SENİN STİLİN","booking.title":"ZİYARETİNİ<br><em>REZERVE ET.</em>","booking.copy":"Sana uygun hizmeti ve zamanı seç. Ekibimiz seni ağırlamaya hazır.","booking.days":"Pazartesi – Cumartesi","booking.hours":"Çalışma saatleri","booking.formtitle":"Randevu talebi",
+        "form.name":"Ad soyad","form.phone":"Telefon numarası","form.service":"Hizmet","form.choose":"Hizmet seç","form.barber":"Berber","form.any":"Fark etmez","form.date":"Tercih edilen tarih","form.time":"Tercih edilen saat","form.chooseTime":"Saat seç","form.submit":"Talep gönder","form.note":"Bu form yalnızca demodur. Gerçek bir randevu gönderilmez veya kaydedilmez.",
+        "contact.kicker":"BİZİ BUL","contact.title":"NOIR'DA<br><em>BULUŞALIM.</em>","contact.intro":"Hak ettiğin kişisel bakım deneyimi için bizi ziyaret et.","contact.address":"Adres","contact.phone":"Telefon","contact.email":"E-posta","contact.social":"Instagram","contact.map":"PRIŞTİNE, KOSOVA","contact.mapdemo":"Demo konum",
+        "hours.weekdays":"Pazartesi – Cuma","hours.saturday":"Cumartesi","hours.sunday":"Pazar","hours.closed":"Kapalı",
+        "footer.copy":"Kişisel stil. Profesyonel ustalık. Kalıcı bir deneyim.","footer.rights":"Tüm hakları saklıdır.","footer.powered":"ZenTR tarafından hazırlanmış demo",
+        "alert.demo":"Bu bir demo formudur. Bu web sitesinde gerçek randevu sistemi etkin değildir."
+      },
+      sr: {
+        "nav.about":"O nama","nav.services":"Usluge","nav.team":"Naš tim","nav.gallery":"Galerija","nav.contact":"Kontakt","nav.book":"Zakažite termin ↗",
+        "hero.kicker":"UMETNOST LIČNE NEGE","hero.title":"VIŠE OD<br>JEDNOG <em>ŠIŠANJA.</em>","hero.copy":"Prostor u kojem se susreću stil, karakter i umeće. Doživite novi standard lične nege.","hero.cta":"Rezervišite iskustvo","hero.discover":"Otkrijte usluge","hero.location":"PRIŠTINA · KOSOVO","hero.scroll":"POMERITE NADOLE ↓",
+        "demo.label":"DEMO VEB SAJT","demo.text":"Ovo je demonstracioni projekat ZenTR-a. Svaki posao dobija jedinstven dizajn kreiran posebno za njegov identitet.",
+        "strip.one":"PRECIZNOST U SVAKOM DETALJU","strip.two":"STIL KOJI JE VAŠ","strip.three":"PREMIUM ISKUSTVO",
+        "about.kicker":"NAŠA FILOZOFIJA","about.title":"DETALJI PRAVE<br><em>RAZLIKU.</em>","about.p1":"Verujemo da dobra frizura nije samo usluga. To je spoj tehnike, pažnje i razumevanja ličnog stila.","about.p2":"Od prve konsultacije do poslednjeg detalja, svaka poseta je osmišljena da bude posebna. Bez žurbe. Bez kompromisa.","about.stamp":"Stvoreno<br>sa<br>svrhom.",
+        "services.kicker":"NAŠE USLUGE","services.title":"STVORENO ZA<br><em>VAŠ STIL.</em>","services.intro":"Pažljivo odabrane usluge, kvalitetni proizvodi i profesionalna tehnika. Izaberite iskustvo koje vam odgovara.",
+        "service.1":"Klasično šišanje","service.1d":"Personalizovano šišanje sa čistim i preciznim završetkom.","service.2":"Skin Fade","service.2d":"Precizni prelazi i detalji obrađeni sa veštinom.","service.3":"Uređivanje brade","service.3d":"Oblikovanje, konture i detaljna nega brade.","service.4":"Šišanje i brada","service.4d":"Idealna kombinacija šišanja i uređivanja brade.","service.5":"Pranje i stilizovanje","service.5d":"Profesionalno pranje i stilizovanje prema vašim željama.","service.6":"Premium iskustvo","service.6d":"Šišanje, brada, topao peškir i opuštajući tretman.",
+        "time.20":"20 MIN","time.30":"30 MIN","time.40":"40 MIN","time.50":"50 MIN","time.70":"70 MIN",
+        "feature.kicker":"VIŠE OD POSETE","feature.title":"VAŠ STIL.<br><em>VAŠ POTPIS.</em>","feature.copy":"Mirna atmosfera, tim koji sluša i rezultat koji govori sam za sebe. Lična nega zaslužuje posebnu pažnju.","feature.cta":"Pronađite svoj termin",
+        "team.kicker":"LJUDI IZA VEŠTINE","team.title":"VEŠTE RUKE.<br><em>POSEBAN STIL.</em>","team.intro":"Tim profesionalaca koji spaja iskustvo, kreativnost i pažnju prema detaljima.","team.role1":"Senior Berberin · Fade Specijalista","team.role2":"Master Berberin · Klasično šišanje","team.role3":"Stilista · Stručnjak za bradu",
+        "gallery.kicker":"NOIR ATMOSFERA","gallery.title":"NEKA RAD<br><em>GOVORI.</em>","gallery.intro":"Svaki detalj je važan. Prostor osmišljen za udobnost, stil i iskustvo.",
+        "reviews.kicker":"REČI KLIJENATA","reviews.title":"POVERENJE SE<br><em>STIČE.</em>","reviews.caption":"ILUSTRATIVNA OCENA · DEMO","reviews.quote":"Izuzetna pažnja prema detaljima. Sjajna atmosfera i rezultat koji prevazilazi očekivanja. Mesto kojem se uvek vraćam.","reviews.customer":"Redovan klijent",
+        "booking.kicker":"VAŠE VREME, VAŠ STIL","booking.title":"ZAKAŽITE<br><em>POSETU.</em>","booking.copy":"Izaberite uslugu i vreme koje vam odgovara. Naš tim je spreman da vas ugosti.","booking.days":"Ponedeljak – Subota","booking.hours":"Radno vreme","booking.formtitle":"Zahtev za termin",
+        "form.name":"Ime i prezime","form.phone":"Broj telefona","form.service":"Usluga","form.choose":"Izaberite uslugu","form.barber":"Berberin","form.any":"Svejedno","form.date":"Željeni datum","form.time":"Željeno vreme","form.chooseTime":"Izaberite vreme","form.submit":"Pošaljite zahtev","form.note":"Ovo je demonstracioni formular. Stvarna rezervacija se ne šalje niti čuva.",
+        "contact.kicker":"PRONAĐITE NAS","contact.title":"VIDIMO SE<br><em>U NOIR-U.</em>","contact.intro":"Posetite nas i doživite negu koju zaslužujete.","contact.address":"Adresa","contact.phone":"Telefon","contact.email":"E-pošta","contact.social":"Instagram","contact.map":"PRIŠTINA, KOSOVO","contact.mapdemo":"Demonstraciona lokacija",
+        "hours.weekdays":"Ponedeljak – Petak","hours.saturday":"Subota","hours.sunday":"Nedelja","hours.closed":"Zatvoreno",
+        "footer.copy":"Lični stil. Profesionalno umeće. Iskustvo koje traje.","footer.rights":"Sva prava zadržana.","footer.powered":"Demonstracioni projekat",
+        "alert.demo":"Ovo je demonstracioni formular. Prave rezervacije nisu omogućene na ovom sajtu."
+      },
+      ru: {
+        "nav.about":"О нас","nav.services":"Услуги","nav.team":"Команда","nav.gallery":"Галерея","nav.contact":"Контакты","nav.book":"Записаться ↗",
+        "hero.kicker":"ИСКУССТВО УХОДА ЗА СОБОЙ","hero.title":"БОЛЬШЕ, ЧЕМ<br>ПРОСТО <em>СТРИЖКА.</em>","hero.copy":"Пространство, где встречаются стиль, характер и мастерство. Откройте для себя новый стандарт персонального ухода.","hero.cta":"Записаться","hero.discover":"Наши услуги","hero.location":"ПРИШТИНА · КОСОВО","hero.scroll":"ЛИСТАЙТЕ ВНИЗ ↓",
+        "demo.label":"ДЕМОНСТРАЦИОННЫЙ САЙТ","demo.text":"Это демонстрационный проект ZenTR. Каждый бизнес получает уникальный дизайн, созданный специально для его индивидуальности.",
+        "strip.one":"ТОЧНОСТЬ В КАЖДОЙ ДЕТАЛИ","strip.two":"ВАШ СОБСТВЕННЫЙ СТИЛЬ","strip.three":"ПРЕМИАЛЬНЫЙ ОПЫТ",
+        "about.kicker":"НАША ФИЛОСОФИЯ","about.title":"ДЕТАЛИ<br><em>ИМЕЮТ ЗНАЧЕНИЕ.</em>","about.p1":"Мы считаем, что хорошая стрижка — это больше, чем услуга. Это сочетание техники, внимания и понимания индивидуального стиля.","about.p2":"От первой консультации до последнего штриха каждый визит должен быть особенным. Без спешки. Без компромиссов.","about.stamp":"Создано<br>с<br>целью.",
+        "services.kicker":"НАШИ УСЛУГИ","services.title":"СОЗДАНО ДЛЯ<br><em>ВАШЕГО СТИЛЯ.</em>","services.intro":"Продуманные услуги, качественные продукты и профессиональная техника. Выберите то, что подходит именно вам.",
+        "service.1":"Классическая стрижка","service.1d":"Индивидуальная стрижка с чистым и точным результатом.","service.2":"Skin Fade","service.2d":"Точные переходы и детали, выполненные с мастерством.","service.3":"Уход за бородой","service.3d":"Форма, контуры и детальный уход за бородой.","service.4":"Стрижка и борода","service.4d":"Идеальное сочетание стрижки и ухода за бородой.","service.5":"Мытьё и укладка","service.5d":"Профессиональное мытьё и укладка по вашему вкусу.","service.6":"Премиальный уход","service.6d":"Стрижка, борода, горячее полотенце и расслабляющая процедура.",
+        "time.20":"20 МИН","time.30":"30 МИН","time.40":"40 МИН","time.50":"50 МИН","time.70":"70 МИН",
+        "feature.kicker":"БОЛЬШЕ, ЧЕМ ПРОСТО ВИЗИТ","feature.title":"ВАШ СТИЛЬ.<br><em>ВАША ПОДПИСЬ.</em>","feature.copy":"Спокойная атмосфера, команда, которая вас слышит, и результат, который говорит сам за себя. Уход за собой заслуживает особого внимания.","feature.cta":"Выбрать время",
+        "team.kicker":"МАСТЕРА СВОЕГО ДЕЛА","team.title":"УМЕЛЫЕ РУКИ.<br><em>УНИКАЛЬНЫЙ СТИЛЬ.</em>","team.intro":"Команда профессионалов, объединяющая опыт, творчество и внимание к деталям.","team.role1":"Старший барбер · Специалист по Fade","team.role2":"Мастер-барбер · Классические стрижки","team.role3":"Стилист · Эксперт по бороде",
+        "gallery.kicker":"АТМОСФЕРА NOIR","gallery.title":"РАБОТА<br><em>ГОВОРИТ САМА.</em>","gallery.intro":"Каждая деталь имеет значение. Пространство, созданное для комфорта, стиля и впечатлений.",
+        "reviews.kicker":"ОТЗЫВЫ КЛИЕНТОВ","reviews.title":"ДОВЕРИЕ<br><em>ЗАСЛУЖИВАЮТ.</em>","reviews.caption":"ДЕМОНСТРАЦИОННАЯ ОЦЕНКА","reviews.quote":"Исключительное внимание к деталям. Отличная атмосфера и результат, превосходящий ожидания. Место, куда хочется возвращаться.","reviews.customer":"Постоянный клиент",
+        "booking.kicker":"ВАШЕ ВРЕМЯ, ВАШ СТИЛЬ","booking.title":"ЗАПИШИТЕСЬ<br><em>НА ВИЗИТ.</em>","booking.copy":"Выберите услугу и удобное время. Наша команда готова вас встретить.","booking.days":"Понедельник – Суббота","booking.hours":"Часы работы","booking.formtitle":"Заявка на запись",
+        "form.name":"Имя и фамилия","form.phone":"Номер телефона","form.service":"Услуга","form.choose":"Выберите услугу","form.barber":"Барбер","form.any":"Не имеет значения","form.date":"Желаемая дата","form.time":"Желаемое время","form.chooseTime":"Выберите время","form.submit":"Отправить заявку","form.note":"Это демонстрационная форма. Реальная запись не отправляется и не сохраняется.",
+        "contact.kicker":"КАК НАС НАЙТИ","contact.title":"ВСТРЕТИМСЯ<br><em>В NOIR.</em>","contact.intro":"Приходите за опытом персонального ухода, которого вы заслуживаете.","contact.address":"Адрес","contact.phone":"Телефон","contact.email":"Эл. почта","contact.social":"Instagram","contact.map":"ПРИШТИНА, КОСОВО","contact.mapdemo":"Демонстрационное местоположение",
+        "hours.weekdays":"Понедельник – Пятница","hours.saturday":"Суббота","hours.sunday":"Воскресенье","hours.closed":"Закрыто",
+        "footer.copy":"Индивидуальный стиль. Профессиональное мастерство. Незабываемый опыт.","footer.rights":"Все права защищены.","footer.powered":"Демонстрационный проект",
+        "alert.demo":"Это демонстрационная форма. Реальная запись на этом сайте не работает."
+      }
+    };
+
+    const languageSelect = document.getElementById("languageSelect");
+
+    function setLanguage(lang) {
+      const dictionary = translations[lang] || translations.sq;
+      document.documentElement.lang = lang;
+
+      document.querySelectorAll("[data-i18n]").forEach(element => {
+        const key = element.getAttribute("data-i18n");
+        if (dictionary[key]) element.textContent = dictionary[key];
+      });
+
+      document.querySelectorAll("[data-i18n-html]").forEach(element => {
+        const key = element.getAttribute("data-i18n-html");
+        if (dictionary[key]) element.innerHTML = dictionary[key];
+      });
+
+      languageSelect.value = lang;
+      try { localStorage.setItem("noir-language", lang); } catch (error) {}
+    }
+
+    languageSelect.addEventListener("change", event => setLanguage(event.target.value));
+
+    let savedLanguage = "sq";
+    try {
+      const stored = localStorage.getItem("noir-language");
+      if (stored && translations[stored]) savedLanguage = stored;
+    } catch (error) {}
+    setLanguage(savedLanguage);
+
+    // Mobile navigation
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+
+    menuToggle.addEventListener("click", () => {
+      const isOpen = navLinks.classList.toggle("open");
+      menuToggle.textContent = isOpen ? "×" : "☰";
+      menuToggle.setAttribute("aria-expanded", String(isOpen));
+    });
+
+    navLinks.querySelectorAll("a").forEach(link => {
+      link.addEventListener("click", () => {
+        navLinks.classList.remove("open");
+        menuToggle.textContent = "☰";
+        menuToggle.setAttribute("aria-expanded", "false");
+      });
+    });
+
+    // Navbar scroll state
+    const navbar = document.getElementById("navbar");
+    function updateNavbar() {
+      navbar.classList.toggle("scrolled", window.scrollY > 35);
+    }
+    window.addEventListener("scroll", updateNavbar, { passive: true });
+    updateNavbar();
+
+    // Scroll reveal
+    const revealObserver = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+
+    document.querySelectorAll(".reveal").forEach(element => revealObserver.observe(element));
+
+    // Booking form: demonstration only
+    const dateInput = document.getElementById("bookingDate");
+    const today = new Date();
+    const localToday = new Date(today.getTime() - today.getTimezoneOffset() * 60000)
+      .toISOString().split("T")[0];
+    dateInput.min = localToday;
+
+    document.getElementById("bookingForm").addEventListener("submit", event => {
+      event.preventDefault();
+      if (!event.currentTarget.reportValidity()) return;
+      const lang = languageSelect.value;
+      alert(translations[lang]["alert.demo"]);
+      event.currentTarget.reset();
+      dateInput.min = localToday;
+    });
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
