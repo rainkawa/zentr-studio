@@ -149,6 +149,29 @@
         }
       });
 
+      // Render pipe-separated translation values as safe list items.
+      document.querySelectorAll("[data-i18n-list]").forEach(element => {
+        const value = getTranslation(
+          translations,
+          element.dataset.i18nList
+        );
+
+        if (typeof value !== "string") return;
+
+        const fragment = document.createDocumentFragment();
+
+        value.split("|")
+          .map(item => item.trim())
+          .filter(Boolean)
+          .forEach(item => {
+            const li = document.createElement("li");
+            li.textContent = item;
+            fragment.appendChild(li);
+          });
+
+        element.replaceChildren(fragment);
+      });
+
       if (languageButton) {
         languageButton.textContent = flags[language];
         languageButton.setAttribute(

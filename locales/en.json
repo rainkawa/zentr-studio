@@ -86,7 +86,8 @@
     "formNote": "This form opens WhatsApp with your message. It does not store or email submissions.",
     "office": "No walk-in office. Contact us online.",
     "validation": "Please complete all fields with a valid email address.",
-    "success": "WhatsApp is opening with your message."
+    "success": "WhatsApp is opening with your message.",
+    "introShort": "Tell us what you are building."
   },
   "footer": {
     "copyright": "© 2026 ZenTR Studio. All rights reserved.",
@@ -162,7 +163,7 @@
     "k66": "Technical assistance",
     "k67": "Website troubleshooting",
     "k68": "HOW WE WORK",
-    "k69": "A clear process. A considered result.",
+    "k69": "A clear process.<br><span>A considered result.</span>",
     "k70": "Discovery",
     "k71": "We learn about your business, audience and goals.",
     "k72": "Planning & Design",
@@ -265,7 +266,7 @@
     "k88": "WhatsApp redirection with a prepared order message",
     "k89": "DESIGN · DEVELOPMENT · DIGITAL PRESENCE",
     "title": "Pricing & Packages | ZenTR Studio",
-    "k90": "FREE REVISIONS",
+    "k90": "OPTIONAL ADD-ON",
     "k91": "FREE TECHNICAL SUPPORT",
     "k92": "FIRST YEAR DOMAIN & HOSTING INCLUDED",
     "k93": "From the second year, domain and hosting renewals are paid by the customer. Technical support after the first year is charged separately when needed.",

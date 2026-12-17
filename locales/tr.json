@@ -86,7 +86,8 @@
     "formNote": "Bu form mesajınızı WhatsApp'ta açar. Başvurular kaydedilmez veya e-posta ile gönderilmez.",
     "office": "Fiziksel müşteri kabul ofisimiz yoktur. Online iletişim kurabilirsiniz.",
     "validation": "Lütfen tüm alanları geçerli bir e-posta adresiyle doldurun.",
-    "success": "Mesajınız WhatsApp'ta açılıyor."
+    "success": "Mesajınız WhatsApp'ta açılıyor.",
+    "introShort": "Ne oluşturmak istediğinizi bize anlatın."
   },
   "footer": {
     "copyright": "© 2026 ZenTR Studio. Tüm hakları saklıdır.",
@@ -162,7 +163,7 @@
     "k66": "Teknik yardım",
     "k67": "Web sitesi sorunlarının çözümü",
     "k68": "NASIL ÇALIŞIYORUZ",
-    "k69": "Net bir süreç. Özenli bir sonuç.",
+    "k69": "Net bir süreç.<br><span>Özenle düşünülmüş bir sonuç.</span>",
     "k70": "Keşif",
     "k71": "İşletmenizi, hedef kitlenizi ve amaçlarınızı tanıyoruz.",
     "k72": "Planlama ve Tasarım",
@@ -265,7 +266,7 @@
     "k88": "Hazırlanmış sipariş mesajıyla WhatsApp'a yönlendirme",
     "k89": "TASARIM · GELİŞTİRME · DİJİTAL VARLIK",
     "title": "Fiyatlar ve Paketler | ZenTR Studio",
-    "k90": "ÜCRETSİZ REVİZYON",
+    "k90": "İSTEĞE BAĞLI EK HİZMET",
     "k91": "ÜCRETSİZ TEKNİK DESTEK",
     "k92": "İLK YIL DOMAIN VE HOSTING DAHİL",
     "k93": "İkinci yıldan itibaren domain ve hosting yenilemeleri müşteri tarafından ödenir. İlk yıldan sonraki teknik destek gerektiğinde ayrıca ücretlendirilir.",

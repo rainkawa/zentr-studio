@@ -82,7 +82,7 @@
 </div>
 <div style="margin-top:55px">
 <h2 class="page-section-title" data-i18n="about.servicesTitle">What we do</h2>
-<div class="page-panel"><ul id="about-services"></ul></div>
+<div class="page-panel"><ul id="about-services" data-i18n-list="about.services"></ul></div>
 </div>
 <div class="page-grid" style="margin-top:18px">
 <article class="page-panel"><h2 data-i18n="about.founderTitle">Creative and technical direction</h2><p data-i18n="about.founder"></p></article>
@@ -90,16 +90,7 @@
 </div>
 <div class="page-cta"><h2 data-i18n="about.cta">Have a project in mind?</h2><a class="button primary" href="contact.html">Contact ZenTR ↗</a></div>
 </section>
-<script>
-document.addEventListener("DOMContentLoaded", async () => {
- const lang = localStorage.getItem("nova-language") || "sq";
- try {
-  const data = await fetch("locales/"+lang+".json").then(r=>r.json());
-  const raw = data.about.services || "";
-  document.getElementById("about-services").innerHTML = raw.split("|").map(x=>"<li>"+x.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))+"</li>").join("");
- } catch(e) { console.error(e); }
-});
-</script>
+
 </main>
 <footer>
 <a class="logo" href="index.html">ZenTR<span>.</span></a>

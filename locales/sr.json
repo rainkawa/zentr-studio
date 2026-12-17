@@ -86,7 +86,8 @@
     "formNote": "Ovaj obrazac otvara WhatsApp sa vašom porukom. Prijave se ne čuvaju niti šalju emailom.",
     "office": "Nemamo fizičku kancelariju za prijem. Kontaktirajte nas online.",
     "validation": "Popunite sva polja i unesite ispravnu email adresu.",
-    "success": "WhatsApp se otvara sa vašom porukom."
+    "success": "WhatsApp se otvara sa vašom porukom.",
+    "introShort": "Recite nam šta želite da izgradite."
   },
   "footer": {
     "copyright": "© 2026 ZenTR Studio. Sva prava zadržana.",
@@ -162,7 +163,7 @@
     "k66": "Tehnička pomoć",
     "k67": "Rešavanje problema",
     "k68": "KAKO RADIMO",
-    "k69": "Jasan proces. Promišljen rezultat.",
+    "k69": "Jasan proces.<br><span>Pažljivo osmišljen rezultat.</span>",
     "k70": "Upoznavanje",
     "k71": "Upoznajemo vaše poslovanje, publiku i ciljeve.",
     "k72": "Planiranje i dizajn",
@@ -265,7 +266,7 @@
     "k88": "Preusmeravanje u WhatsApp sa pripremljenom porukom",
     "k89": "DIZAJN · RAZVOJ · DIGITALNO PRISUSTVO",
     "title": "Cene i paketi | ZenTR Studio",
-    "k90": "BESPLATNE IZMENE",
+    "k90": "OPCIONI DODATAK",
     "k91": "BESPLATNA TEHNIČKA PODRŠKA",
     "k92": "DOMEN I HOSTING UKLJUČENI PRVE GODINE",
     "k93": "Od druge godine korisnik plaća obnovu domena i hostinga. Tehnička podrška nakon prve godine naplaćuje se posebno po potrebi.",
