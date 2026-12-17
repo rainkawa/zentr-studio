@@ -64,15 +64,7 @@
     "note": "First-year domain, hosting, SSL and technical support included. Renewals are paid separately from year two.",
     "booking": "Online booking system",
     "orders": "WhatsApp ordering system",
-    "store": [
-      "Product creation and editing",
-      "Product categories and individual product pages",
-      "Shopping cart and order management",
-      "WhatsApp ordering integration included free",
-      "Online card payment integration",
-      "Stock tracking and management panel",
-      "Domain, hosting, SSL and technical support for the first year"
-    ],
+    "store": "Full online store",
     "storePrice": "Fixed price · €269"
   },
   "contact": {
@@ -178,7 +170,8 @@
     "k74": "Development",
     "k75": "We build and refine your website for different devices.",
     "k76": "Launch",
-    "k77": "We prepare your website for its online launch."
+    "k77": "We prepare your website for its online launch.",
+    "supportTitle": "Website Setup & Technical Support"
   },
   "pricing_page": {
     "k0": "Pricing",
@@ -308,7 +301,8 @@
       "support4Title": "Small technical adjustments",
       "support4Desc": "Small technical corrections to the delivered website.",
       "supportAfter": "After the first year, technical support is available for a one-time fee as needed."
-    }
+    },
+    "ctaText": "Tell us what you want to build. We'll help you choose the right solution and confirm the details before the project starts."
   },
   "demos_page": {
     "k0": "Demos",

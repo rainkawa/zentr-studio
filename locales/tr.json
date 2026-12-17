@@ -64,15 +64,7 @@
     "note": "İlk yıl domain, hosting, SSL ve teknik destek dahildir. İkinci yıldan itibaren yenilemeler müşteri tarafından ödenir.",
     "booking": "Online rezervasyon sistemi",
     "orders": "WhatsApp sipariş yönlendirmesi",
-    "store": [
-      "Ürün ekleme ve düzenleme",
-      "Ürün kategorileri ve ayrı ürün sayfaları",
-      "Alışveriş sepeti ve sipariş yönetimi",
-      "Ücretsiz WhatsApp sipariş entegrasyonu",
-      "Online kartla ödeme entegrasyonu",
-      "Stok takibi ve yönetim paneli",
-      "İlk yıl domain, hosting, SSL ve teknik destek"
-    ],
+    "store": "Online mağaza",
     "storePrice": "Sabit fiyat · €269"
   },
   "contact": {
@@ -178,7 +170,8 @@
     "k74": "Geliştirme",
     "k75": "Web sitenizi farklı cihazlar için hazırlıyor ve geliştiriyoruz.",
     "k76": "Yayınlama",
-    "k77": "Web sitenizi internette yayınlanmaya hazırlıyoruz."
+    "k77": "Web sitenizi internette yayınlanmaya hazırlıyoruz.",
+    "supportTitle": "Web Sitesi Kurulumu ve Teknik Destek"
   },
   "pricing_page": {
     "k0": "Fiyatlar",
@@ -308,7 +301,8 @@
       "support4Title": "Küçük teknik düzenlemeler",
       "support4Desc": "Teslim edilen web sitesinde küçük teknik düzeltmeler.",
       "supportAfter": "İlk yıldan sonra teknik destek ihtiyaç halinde tek seferlik ücretle sunulur."
-    }
+    },
+    "ctaText": "Nasıl bir web sitesi istediğinizi anlatın. Size uygun çözümü belirleyelim ve proje başlamadan önce tüm detayları netleştirelim."
   },
   "demos_page": {
     "k0": "Demolar",

@@ -64,15 +64,7 @@
     "note": "Domen, hosting, SSL i tehnička podrška za prvu godinu su uključeni. Od druge godine korisnik plaća obnovu.",
     "booking": "Sistem online rezervacija",
     "orders": "WhatsApp poručivanje",
-    "store": [
-      "Dodavanje i uređivanje proizvoda",
-      "Kategorije i pojedinačne stranice proizvoda",
-      "Korpa i upravljanje porudžbinama",
-      "Besplatna WhatsApp integracija za poručivanje",
-      "Integracija online plaćanja karticama",
-      "Praćenje zaliha i kontrolni panel",
-      "Domen, hosting, SSL i tehnička podrška tokom prve godine"
-    ],
+    "store": "Online prodavnica",
     "storePrice": "Fiksna cena · €269"
   },
   "contact": {
@@ -178,7 +170,8 @@
     "k74": "Razvoj",
     "k75": "Izrađujemo i prilagođavamo sajt različitim uređajima.",
     "k76": "Objavljivanje",
-    "k77": "Pripremamo sajt za objavljivanje na internetu."
+    "k77": "Pripremamo sajt za objavljivanje na internetu.",
+    "supportTitle": "Podešavanje sajta i tehnička podrška"
   },
   "pricing_page": {
     "k0": "Cene",
@@ -308,7 +301,8 @@
       "support4Title": "Manje tehničke izmene",
       "support4Desc": "Manje tehničke ispravke na isporučenom sajtu.",
       "supportAfter": "Nakon prve godine tehnička podrška se naplaćuje jednokratno po potrebi."
-    }
+    },
+    "ctaText": "Recite nam šta želite da napravite. Pomoći ćemo vam da izaberete odgovarajuće rešenje i potvrdimo detalje pre početka projekta."
   },
   "demos_page": {
     "k0": "Demo",

@@ -64,15 +64,7 @@
     "note": "Domain, hosting, SSL dhe mbështetja teknike për vitin e parë janë të përfshira. Nga viti i dytë, rinovimet paguhen nga klienti.",
     "booking": "Sistem rezervimi online",
     "orders": "Porosi përmes WhatsApp",
-    "store": [
-      "Shtimi dhe përditësimi i produkteve",
-      "Kategoritë dhe faqet individuale të produkteve",
-      "Shporta dhe menaxhimi i porosive",
-      "Integrimi falas i porosive përmes WhatsApp",
-      "Integrimi i pagesave online me kartë",
-      "Ndjekja e stokut dhe paneli i menaxhimit",
-      "Domain, hosting, SSL dhe mbështetje teknike për vitin e parë"
-    ],
+    "store": "Dyqan online",
     "storePrice": "Çmim fiks · €269"
   },
   "contact": {
@@ -178,7 +170,8 @@
     "k74": "Zhvillimi",
     "k75": "Ndërtojmë faqen për pajisje të ndryshme.",
     "k76": "Publikimi",
-    "k77": "Përgatisim faqen për publikim në internet."
+    "k77": "Përgatisim faqen për publikim në internet.",
+    "supportTitle": "Konfigurimi i website-it dhe mbështetja teknike"
   },
   "pricing_page": {
     "k0": "Çmimet",
@@ -308,7 +301,8 @@
       "support4Title": "Rregullime të vogla teknike",
       "support4Desc": "Korrigjime të vogla teknike në website-in e dorëzuar.",
       "supportAfter": "Pas vitit të parë, mbështetja teknike ofrohet me pagesë njëherëshe sipas nevojës."
-    }
+    },
+    "ctaText": "Na tregoni çfarë dëshironi të ndërtoni. Do t'ju ndihmojmë të zgjidhni zgjidhjen e duhur dhe të konfirmojmë detajet para fillimit të projektit."
   },
   "demos_page": {
     "k0": "Demo",
