@@ -10,18 +10,19 @@
 
 <style>
 /* PRICING PAGE */
-.pricing-page{overflow:hidden;background:var(--bg)}
+.pricing-page{background:var(--bg);min-height:100vh}
 .pricing-hero{
- position:relative;min-height:480px;padding:100px 7% 80px;
+ position:relative;overflow:hidden;min-height:480px;padding:100px 7% 80px;
  display:flex;align-items:center;isolation:isolate;
  border-bottom:1px solid var(--border);
  background:radial-gradient(ellipse at 82% 45%,#a4f06b18,transparent 35%),#101114
 }
 .pricing-hero:after{
- content:"";position:absolute;z-index:-1;width:400px;height:400px;
- right:9%;top:50%;transform:translateY(-50%);
- border:1px solid #a4f06b25;border-radius:50%;
- box-shadow:0 0 0 50px #a4f06b08,0 0 0 100px #a4f06b05
+ content:"";position:absolute;z-index:-1;width:340px;height:340px;
+ right:8%;top:50%;transform:translateY(-50%);
+ border:1px solid #a4f06b20;border-radius:50%;
+ box-shadow:0 0 0 35px #a4f06b06,0 0 0 70px #a4f06b03;
+ pointer-events:none
 }
 .pricing-hero-inner{max-width:750px}
 .pricing-kicker{
