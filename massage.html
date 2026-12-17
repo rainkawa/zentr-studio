@@ -2,322 +2,395 @@
 <html lang="sq">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#eae7dc">
-<meta name="description" content="A boutique massage and wellness experience in Prishtina.">
-<title>STILL — Massage & Wellness</title>
-<link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#211d22">
+<meta name="description" content="SŌMA — A modern approach to massage, recovery and wellbeing.">
+<title>SŌMA — Wellness & Body Studio</title>
+<link rel="icon" href="assets/images/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
 <style>
 :root{
- --cream:#eae7dc;
- --paper:#f5f2e9;
- --olive:#45513e;
- --deep:#252c23;
- --sage:#aab09b;
- --clay:#b8795c;
- --ink:#282b24;
- --muted:#77796e;
- --line:rgba(40,43,36,.18);
+ --ink:#211d22;
+ --ink2:#302830;
+ --paper:#f1eee9;
+ --white:#faf8f4;
+ --muted:#aaa19b;
+ --copper:#bd876e;
+ --line:rgba(255,255,255,.14);
+ --darkline:rgba(33,29,34,.15);
  --serif:"Playfair Display",Georgia,serif;
- --sans:"DM Sans",sans-serif;
- --mono:"DM Mono",monospace;
+ --sans:"Manrope",sans-serif;
+ --body:"DM Sans",sans-serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--cream);color:var(--ink);font-family:var(--sans);overflow-x:hidden}
+body{background:var(--paper);color:var(--ink);font-family:var(--body);-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
 button,input,select,textarea{font:inherit}
 button{cursor:pointer}
 img{display:block;width:100%;height:100%;object-fit:cover}
-::selection{background:var(--olive);color:var(--paper)}
-.container{width:min(1320px,88%);margin:auto}
-.mono{font:10px var(--mono);letter-spacing:.15em;text-transform:uppercase}
-.announcement{background:var(--olive);color:var(--paper);text-align:center;padding:10px 15px;font:9px var(--mono);letter-spacing:.16em;text-transform:uppercase}
-header{height:88px;display:flex;align-items:center;border-bottom:1px solid var(--line);position:relative;z-index:20;background:var(--cream)}
-.nav{display:flex;align-items:center;justify-content:space-between}
-.brand{font:600 30px var(--serif);letter-spacing:.02em}
-.brand span{font-style:italic;color:var(--clay)}
-.brand small{display:block;font:9px var(--mono);letter-spacing:.24em;color:var(--muted);margin-top:3px}
-.navlinks{display:flex;gap:33px;align-items:center}
-.navlinks a{font-size:10px;text-transform:uppercase;letter-spacing:.1em;color:#55594e;transition:.2s}
-.navlinks a:hover{color:var(--clay)}
-.nav-actions{display:flex;align-items:center;gap:17px}
-.lang{border:0;background:transparent;color:var(--ink);font:10px var(--mono);padding:8px;outline:none}
-.lang option{background:var(--paper)}
-.nav-book{background:var(--olive);color:var(--paper);padding:14px 19px;font-size:9px;text-transform:uppercase;letter-spacing:.12em;transition:.25s}
-.nav-book:hover{background:var(--clay)}
-.menu-btn{display:none;border:0;background:none;font-size:25px;color:var(--ink)}
-.hero{min-height:690px;display:grid;grid-template-columns:1.02fr .98fr;position:relative}
-.hero-copy{padding:100px 7vw 90px max(6vw,calc((100vw - 1320px)/2));display:flex;flex-direction:column;justify-content:center}
-.hero-kicker{display:flex;align-items:center;gap:12px;color:var(--clay);margin-bottom:32px}
-.hero-kicker:before{content:"";width:34px;height:1px;background:var(--clay)}
-.hero h1{font:400 clamp(68px,8.5vw,122px)/.91 var(--serif);letter-spacing:-.065em}
-.hero h1 em{font-weight:400;color:var(--olive)}
-.hero-text{font-size:13px;line-height:1.95;color:#66695e;max-width:390px;margin:30px 0}
-.hero-buttons{display:flex;align-items:center;gap:25px;flex-wrap:wrap}
-.button{display:inline-flex;align-items:center;gap:24px;padding:17px 22px;background:var(--olive);color:var(--paper);font:10px var(--mono);letter-spacing:.1em;text-transform:uppercase;transition:.25s}
-.button:hover{background:var(--clay)}
-.under-link{font:10px var(--mono);letter-spacing:.1em;text-transform:uppercase;border-bottom:1px solid var(--muted);padding-bottom:7px}
-.hero-photo{min-height:620px;position:relative;overflow:hidden;background:#a9a896}
-.hero-photo img{position:absolute;inset:0;object-position:center;transition:transform 1s}
-.hero-photo:hover img{transform:scale(1.03)}
-.hero-photo:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(20,25,18,.35),transparent 45%)}
-.photo-note{position:absolute;bottom:28px;left:30px;right:30px;z-index:2;display:flex;justify-content:space-between;color:white;align-items:end}
-.photo-note strong{font:italic 25px var(--serif);font-weight:400}
-.photo-note span{font:9px var(--mono);letter-spacing:.1em}
-.hero-seal{position:absolute;z-index:3;left:-48px;top:13%;width:105px;height:105px;border-radius:50%;background:var(--clay);color:white;display:grid;place-items:center;text-align:center;font:9px/1.7 var(--mono);letter-spacing:.1em;transform:rotate(-12deg)}
-.intro-strip{background:var(--olive);color:var(--paper);padding:24px 0}
-.intro-inner{display:flex;align-items:center;justify-content:space-between;gap:25px}
-.intro-inner p{font:italic 22px var(--serif)}
-.intro-inner span{font:9px var(--mono);letter-spacing:.14em;color:#c5c8b9}
-.section{padding:115px 0}
-.section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:55px}
-.kicker{color:var(--clay);margin-bottom:17px}
-.heading{font:400 clamp(48px,6.5vw,84px)/.98 var(--serif);letter-spacing:-.055em}
-.heading em{color:var(--olive);font-weight:400}
-.section-desc{max-width:300px;color:var(--muted);font-size:12px;line-height:1.9}
-.treatments{background:var(--paper)}
-.treatment-layout{display:grid;grid-template-columns:.78fr 1.22fr;gap:75px;align-items:start}
-.treatment-image{height:570px;position:relative;background:#b4b3a3}
-.treatment-image img{position:absolute;inset:0}
-.image-caption{position:absolute;bottom:17px;left:17px;background:var(--cream);padding:12px 15px;font:9px var(--mono);letter-spacing:.12em}
-.treatment-list{border-top:1px solid var(--line)}
-.treatment{display:grid;grid-template-columns:42px 1fr auto;gap:15px;align-items:center;padding:26px 0;border-bottom:1px solid var(--line);transition:.25s}
-.treatment:hover{padding-left:10px}
-.treatment-num{font:10px var(--mono);color:var(--clay)}
-.treatment h3{font:500 23px var(--serif)}
-.treatment p{font-size:11px;color:var(--muted);margin-top:6px;line-height:1.6}
-.treatment-price{text-align:right;font:12px var(--mono);white-space:nowrap}
-.treatment-price small{display:block;font-size:9px;color:var(--muted);margin-top:5px}
-.ritual{background:var(--deep);color:var(--paper);position:relative;overflow:hidden}
-.ritual:after{content:"STILL";position:absolute;right:-30px;bottom:-105px;font:italic 300px var(--serif);color:rgba(255,255,255,.035);pointer-events:none}
-.ritual .section-desc{color:#b1b5a8}
-.ritual .heading em{color:#b4bda5}
-.ritual-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(245,242,233,.2);border:1px solid rgba(245,242,233,.2)}
-.ritual-card{padding:34px 30px 38px;background:var(--deep);min-height:230px}
-.ritual-card .number{font:10px var(--mono);color:#c18a6c}
-.ritual-card h3{font:italic 27px var(--serif);margin:32px 0 12px}
-.ritual-card p{font-size:11px;line-height:1.9;color:#b1b5a8;max-width:270px}
-.therapists{background:var(--cream)}
-.people-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
-.person-photo{height:390px;overflow:hidden;background:#b5b2a4;position:relative}
-.person-photo img{filter:saturate(.65);transition:.6s}
-.person:hover img{transform:scale(1.04);filter:saturate(1)}
-.person-tag{position:absolute;left:13px;top:13px;background:var(--paper);padding:9px 11px;font:9px var(--mono);letter-spacing:.1em}
-.person-info{padding:17px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}
-.person-info h3{font:500 24px var(--serif)}
-.person-info p{font:9px var(--mono);letter-spacing:.1em;color:var(--muted);margin-top:6px}
-.person-info span{font:20px var(--serif);color:var(--clay)}
-.quote-section{background:#d8d7c9;padding:100px 0;text-align:center}
-.quote-mark{font:70px var(--serif);color:var(--clay);line-height:.8}
-.quote-section blockquote{font:italic clamp(28px,4.5vw,53px)/1.3 var(--serif);max-width:850px;margin:25px auto 30px}
-.quote-section .mono{color:var(--muted)}
-.space{background:var(--paper)}
-.space-grid{display:grid;grid-template-columns:1fr .8fr 1fr;grid-template-rows:250px 230px;gap:14px}
-.space-item{overflow:hidden;background:#c3c0b2}
-.space-item img{transition:.6s}
-.space-item:hover img{transform:scale(1.04)}
-.space-item:first-child{grid-row:span 2}
-.space-item:last-child{grid-column:2/4}
-.booking{background:var(--olive);color:var(--paper)}
-.booking .kicker{color:#d6a48a}
-.booking .heading em{color:#c2c8b4}
-.booking .section-desc{color:#c0c3b6}
-.booking-layout{display:grid;grid-template-columns:.85fr 1.15fr;gap:90px}
-.booking-info{margin-top:48px;border-top:1px solid rgba(245,242,233,.25);padding-top:20px;display:grid;gap:16px}
-.booking-info div{display:flex;justify-content:space-between;gap:15px;font:9px var(--mono);letter-spacing:.08em}
-.booking-info span:last-child{color:#d7b29c;text-align:right}
-.booking-form{display:grid;grid-template-columns:1fr 1fr;gap:24px}
-.field{display:flex;flex-direction:column;gap:10px}
+::selection{background:var(--copper);color:white}
+.container{width:min(1280px,calc(100% - 100px));margin:auto}
+.eyebrow{font-size:10px;letter-spacing:2.7px;text-transform:uppercase;font-weight:700}
+.serif{font-family:var(--serif);font-weight:500}
+.topbar{height:36px;background:#171419;color:#b9ada8;display:flex;align-items:center;justify-content:center;font-size:9px;letter-spacing:2px;text-transform:uppercase}
+.nav-wrap{background:var(--ink);color:white;position:relative;z-index:20}
+.nav{height:88px;display:flex;align-items:center;justify-content:space-between}
+.logo{font-family:var(--sans);font-size:32px;font-weight:800;letter-spacing:7px;line-height:1}
+.logo small{display:block;font-family:var(--body);font-size:8px;letter-spacing:4px;font-weight:500;color:#b8a59e;margin-top:7px}
+.nav-links{display:flex;align-items:center;gap:34px}
+.nav-links a{font-size:11px;color:#d1c9c5;transition:.25s}
+.nav-links a:hover{color:var(--copper)}
+.nav-right{display:flex;align-items:center;gap:20px}
+.lang-select{background:transparent;color:#eee;border:0;font-size:10px;letter-spacing:1px;outline:none}
+.lang-select option{background:var(--ink)}
+.nav-cta{border:1px solid #a77c6a;padding:13px 19px;font-size:10px;letter-spacing:1px;text-transform:uppercase;transition:.3s}
+.nav-cta:hover{background:var(--copper);border-color:var(--copper)}
+.menu-toggle{display:none;background:none;border:0;color:white;font-size:24px}
+.hero{background:var(--ink);color:white;min-height:690px;position:relative;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns: .92fr 1.08fr;min-height:690px;align-items:center}
+.hero-copy{padding:75px 0 100px;position:relative;z-index:2}
+.hero-kicker{color:#c59b87;display:flex;align-items:center;gap:13px;margin-bottom:30px}
+.hero-kicker:before{content:"";width:34px;height:1px;background:var(--copper)}
+.hero h1{font-family:var(--serif);font-weight:500;font-size:clamp(58px,7.2vw,104px);line-height:.99;letter-spacing:-3px;max-width:650px}
+.hero h1 em{color:#c08d77;font-weight:500}
+.hero-desc{max-width:390px;color:#bcb3b1;font-size:13px;line-height:1.95;margin:31px 0 34px}
+.hero-actions{display:flex;align-items:center;gap:25px}
+.btn-primary{display:inline-flex;align-items:center;justify-content:center;gap:25px;background:var(--copper);color:white;padding:17px 22px;font-size:10px;letter-spacing:1.5px;text-transform:uppercase;border:1px solid var(--copper);transition:.3s}
+.btn-primary:hover{background:#a76e59;border-color:#a76e59;transform:translateY(-2px)}
+.text-link{font-size:10px;letter-spacing:1.3px;text-transform:uppercase;color:#d8cfca;border-bottom:1px solid #84736c;padding-bottom:7px}
+.hero-visual{height:590px;position:relative;margin:45px 0 45px 10px}
+.hero-photo{position:absolute;inset:0 0 0 8%;overflow:hidden;background:#51413d}
+.hero-photo img{filter:brightness(.8);transition:transform 1.2s}
+.hero-photo:hover img{transform:scale(1.035)}
+.hero-photo:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(20,15,18,.32),transparent 55%)}
+.hero-stamp{position:absolute;left:0;bottom:48px;width:160px;height:160px;border:1px solid rgba(255,255,255,.55);border-radius:50%;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;background:var(--ink);color:white;z-index:2}
+.hero-stamp strong{font-family:var(--serif);font-size:38px;font-weight:500}
+.hero-stamp span{font-size:8px;letter-spacing:2px;line-height:1.7;text-transform:uppercase;color:#c9b8af}
+.hero-image-note{position:absolute;right:0;bottom:-24px;color:#bcb2ad;font-size:9px;letter-spacing:2px;text-transform:uppercase}
+.hero-side-label{position:absolute;right:20px;top:45px;writing-mode:vertical-rl;font-size:9px;letter-spacing:3px;color:#b9a69c}
+.hero-bottom{position:absolute;bottom:0;left:0;right:0;border-top:1px solid var(--line);height:62px;display:flex;align-items:center}
+.hero-bottom .container{display:flex;justify-content:space-between;color:#a99d99;font-size:9px;letter-spacing:2px;text-transform:uppercase}
+.hero-bottom strong{font-weight:500;color:#e1d8d3}
+.intro{padding:130px 0 135px}
+.intro-top{display:grid;grid-template-columns:1fr 1.2fr;gap:100px;align-items:start}
+.section-tag{color:#a87560;display:flex;align-items:center;gap:12px;margin-bottom:24px}
+.section-tag:before{content:"";width:27px;height:1px;background:#a87560}
+.intro h2,.section-heading{font-family:var(--serif);font-size:clamp(43px,5vw,68px);font-weight:500;line-height:1.08;letter-spacing:-1.8px}
+.intro h2 em,.section-heading em{color:#a87560}
+.intro-text{max-width:510px;padding-top:49px;color:#6f6662;font-size:14px;line-height:2}
+.intro-text p+p{margin-top:18px}
+.intro-foot{margin-top:75px;border-top:1px solid var(--darkline);padding-top:26px;display:flex;justify-content:space-between;align-items:center}
+.intro-foot span{font-size:9px;letter-spacing:2px;text-transform:uppercase;color:#837873}
+.intro-foot strong{font-family:var(--serif);font-size:25px;font-weight:500}
+.philosophy{background:#e5dfd8;padding:115px 0}
+.philosophy-grid{display:grid;grid-template-columns:1fr 1fr;gap:100px;align-items:center}
+.philosophy-photo{height:570px;position:relative;background:#b4a39a}
+.philosophy-photo img{filter:saturate(.72)}
+.photo-caption{position:absolute;bottom:22px;left:22px;background:var(--paper);padding:13px 17px;font-size:9px;letter-spacing:1.6px;text-transform:uppercase}
+.philosophy-copy .section-heading{max-width:500px;margin-bottom:27px}
+.philosophy-copy>p{max-width:440px;color:#716864;font-size:13px;line-height:2}
+.principles{margin-top:43px;border-top:1px solid var(--darkline)}
+.principle{padding:18px 0;border-bottom:1px solid var(--darkline);display:flex;align-items:center;gap:20px}
+.principle b{font-family:var(--serif);font-size:20px;font-weight:500;color:#aa7a67}
+.principle span{font-size:11px;letter-spacing:.5px}
+.services{background:var(--ink);color:white;padding:125px 0 135px}
+.services-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:60px}
+.services-head .section-tag{color:#c28d76}
+.services-head .section-heading{max-width:600px}
+.services-head>p{max-width:260px;color:#aaa09c;font-size:12px;line-height:1.9}
+.service-list{border-top:1px solid var(--line)}
+.service-row{display:grid;grid-template-columns:70px 1fr 1.1fr 100px 30px;align-items:center;gap:25px;padding:29px 5px;border-bottom:1px solid var(--line);transition:.3s}
+.service-row:hover{background:rgba(255,255,255,.035);padding-left:17px;padding-right:17px}
+.service-no{font-family:var(--serif);font-size:20px;color:#bd8a73}
+.service-name{font-family:var(--serif);font-size:25px;font-weight:500}
+.service-desc{font-size:11px;line-height:1.8;color:#aaa09c;max-width:330px}
+.service-time{font-size:10px;letter-spacing:1px;color:#c5b7b0}
+.service-price{font-family:var(--serif);font-size:23px;text-align:right}
+.service-arrow{font-size:18px;color:#c18a73;text-align:right}
+.service-note{margin-top:24px;font-size:9px;letter-spacing:1.5px;color:#938783;text-transform:uppercase}
+.experience{padding:130px 0;background:var(--white)}
+.experience-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:55px}
+.experience-head p{max-width:290px;font-size:12px;line-height:1.9;color:#746b67}
+.experience-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:22px}
+.experience-large{height:590px;position:relative;background:#b3a198}
+.experience-small{display:grid;grid-template-rows:1fr 1fr;gap:22px}
+.experience-small>div{height:284px;position:relative;background:#b3a198}
+.experience-grid img{filter:saturate(.72);transition:transform .8s}
+.experience-grid>div{overflow:hidden}
+.experience-grid>div:hover img{transform:scale(1.04)}
+.experience-caption{position:absolute;bottom:22px;left:23px;color:white;font-size:9px;letter-spacing:2px;text-transform:uppercase;text-shadow:0 1px 8px #222}
+.experience-caption.dark{color:var(--ink);text-shadow:none}
+.experience-bottom{margin-top:32px;display:flex;justify-content:space-between;border-top:1px solid var(--darkline);padding-top:20px;color:#837873;font-size:9px;letter-spacing:1.8px;text-transform:uppercase}
+.team{background:#e6dfd8;padding:125px 0}
+.team-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:55px}
+.team-head p{max-width:300px;color:#716864;font-size:12px;line-height:1.9}
+.team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.team-card .team-image{height:390px;overflow:hidden;background:#b9aaa1}
+.team-card img{filter:grayscale(18%);transition:transform .7s}
+.team-card:hover img{transform:scale(1.04)}
+.team-meta{padding:19px 0;border-bottom:1px solid var(--darkline);display:flex;justify-content:space-between;align-items:center}
+.team-meta h3{font-family:var(--serif);font-size:23px;font-weight:500}
+.team-meta span{font-size:9px;letter-spacing:1.3px;color:#927568;text-transform:uppercase}
+.team-role{font-size:10px;color:#817671;margin-top:10px}
+.quote-section{background:#272128;color:white;padding:115px 0;text-align:center}
+.quote-mark{font-family:var(--serif);font-size:75px;color:#bd8a73;line-height:.8}
+.quote-section blockquote{max-width:850px;margin:25px auto 30px;font-family:var(--serif);font-size:clamp(30px,4vw,49px);line-height:1.3;font-weight:500}
+.quote-section p{font-size:9px;letter-spacing:2.5px;color:#b7aaa5;text-transform:uppercase}
+.booking{background:var(--paper);padding:130px 0}
+.booking-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:100px}
+.booking-copy .section-heading{margin-bottom:25px}
+.booking-copy>p{max-width:380px;font-size:13px;line-height:2;color:#716864}
+.contact-details{margin-top:55px;border-top:1px solid var(--darkline);max-width:350px}
+.contact-line{padding:17px 0;border-bottom:1px solid var(--darkline);display:flex;justify-content:space-between;gap:20px}
+.contact-line span{font-size:9px;letter-spacing:1.5px;color:#8a7e78;text-transform:uppercase}
+.contact-line strong{font-size:11px;font-weight:600}
+.booking-form{background:#e7e0d9;padding:42px}
+.form-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:32px}
+.form-top h3{font-family:var(--serif);font-size:28px;font-weight:500}
+.form-top span{font-size:9px;color:#91776b;letter-spacing:1px}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.field{display:flex;flex-direction:column;gap:9px}
 .field.full{grid-column:1/-1}
-.field label{font:9px var(--mono);letter-spacing:.13em;color:#c5c9bb;text-transform:uppercase}
-.field input,.field select,.field textarea{width:100%;background:transparent;border:0;border-bottom:1px solid rgba(245,242,233,.35);border-radius:0;padding:13px 0;color:var(--paper);outline:none;font-size:12px}
-.field input:focus,.field select:focus,.field textarea:focus{border-color:#d7a68b}
-.field select option{background:var(--olive)}
-.field textarea{resize:vertical;min-height:90px}
-.booking-form button{grid-column:1/-1;background:var(--paper);color:var(--olive);border:0;justify-content:space-between;margin-top:5px}
-.booking-form button:hover{background:var(--clay);color:white}
-.form-message{display:none;grid-column:1/-1;color:#e8c4ae;font-size:12px;line-height:1.7}
-footer{background:var(--deep);color:var(--paper);padding:48px 0 25px}
-.footer-top{display:flex;align-items:center;justify-content:space-between;gap:25px}
-.footer-brand{font:500 35px var(--serif)}
-.footer-brand span{font-style:italic;color:#c18a6c}
-.footer-links{display:flex;gap:22px;flex-wrap:wrap}
-.footer-links a{font:9px var(--mono);letter-spacing:.1em;color:#b4b8aa;text-transform:uppercase}
-.footer-bottom{border-top:1px solid rgba(245,242,233,.2);margin-top:35px;padding-top:20px;display:flex;justify-content:space-between;gap:20px;font:9px var(--mono);letter-spacing:.08em;color:#a8ad9f}
-.powered{color:var(--paper)}
-.powered b{color:#d39b7d;font-weight:400}
-.demo-note{background:#1c211b;color:#c4c7ba;text-align:center;padding:15px 5%;font-size:10px;line-height:1.8}
-.demo-note strong{color:#d39b7d}
-.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}
+.field label{font-size:9px;letter-spacing:1.5px;text-transform:uppercase;color:#746963;font-weight:700}
+.field input,.field select,.field textarea{width:100%;border:0;border-bottom:1px solid #bdb2aa;background:transparent;padding:12px 0;color:var(--ink);outline:none;font-size:12px;border-radius:0}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:#a87560}
+.field select{appearance:none}
+.field textarea{resize:vertical;min-height:65px}
+.field input::placeholder,.field textarea::placeholder{color:#9b918b}
+.form-submit{width:100%;margin-top:29px;border:0}
+.form-message{font-size:11px;line-height:1.7;margin-top:14px;color:#6d665f;min-height:18px}
+.footer{background:#171419;color:white;padding:75px 0 25px}
+.footer-top{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:50px;padding-bottom:65px}
+.footer-brand .logo{font-size:35px}
+.footer-brand p{max-width:250px;margin-top:22px;color:#a59b97;font-size:11px;line-height:1.9}
+.footer-col h4{font-size:9px;letter-spacing:2px;text-transform:uppercase;color:#c18c76;margin-bottom:22px}
+.footer-col a,.footer-col p{display:block;color:#b8aeaa;font-size:11px;margin:12px 0;line-height:1.7}
+.footer-col a:hover{color:white}
+.footer-bottom{border-top:1px solid var(--line);padding-top:22px;display:flex;justify-content:space-between;gap:20px;color:#837a78;font-size:9px;letter-spacing:1px}
+.footer-bottom strong{color:#c08c76;font-weight:600}
+.demo-ribbon{background:#bd876e;color:#fff;text-align:center;padding:12px 15px;font-size:9px;letter-spacing:1.6px;text-transform:uppercase}
+.reveal{opacity:0;transform:translateY(25px);transition:opacity .8s ease,transform .8s ease}
 .reveal.visible{opacity:1;transform:translateY(0)}
-@media(max-width:900px){
- .navlinks{gap:17px}.navlinks a{font-size:9px}
- .hero{min-height:590px}
- .hero-copy{padding-left:5vw;padding-right:4vw}
- .hero-photo{min-height:590px}
- .treatment-layout{gap:35px}
- .booking-layout{gap:45px}
- .person-photo{height:310px}
+@media(max-width:950px){
+ .container{width:min(100% - 54px,720px)}
+ .nav-links{gap:18px}
+ .nav-links a{font-size:10px}
+ .hero-grid{grid-template-columns:1fr 1fr}
+ .hero h1{font-size:70px}
+ .hero-visual{height:500px}
+ .intro-top,.philosophy-grid,.booking-grid{gap:45px}
+ .service-row{grid-template-columns:45px 1fr 1fr 70px 20px;gap:14px}
+ .service-name{font-size:21px}
+ .team-card .team-image{height:300px}
+ .footer-top{gap:25px}
 }
-@media(max-width:680px){
- .container{width:88%}
- header{height:73px}
- .brand{font-size:26px}
- .menu-btn{display:block}
- .nav-actions{gap:10px}
- .nav-book{display:none}
- .navlinks{display:none;position:absolute;top:72px;left:0;right:0;background:var(--cream);padding:25px 6%;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:22px}
- .navlinks.open{display:flex}
- .navlinks a{font-size:11px}
- .hero{display:flex;flex-direction:column}
- .hero-copy{padding:75px 6% 55px}
- .hero h1{font-size:clamp(72px,17vw,110px)}
- .hero-text{font-size:12px}
- .hero-photo{min-height:440px}
- .hero-seal{left:auto;right:18px;top:20px;width:88px;height:88px;font-size:8px}
- .photo-note{left:20px;right:20px;bottom:20px}
- .intro-inner{align-items:flex-start;flex-direction:column;gap:10px}
- .intro-inner p{font-size:19px}
- .section{padding:78px 0}
- .section-head{display:block;margin-bottom:35px}
- .section-desc{margin-top:17px}
- .heading{font-size:57px}
- .treatment-layout{grid-template-columns:1fr;gap:32px}
- .treatment-image{height:350px}
- .treatment{grid-template-columns:28px 1fr auto;gap:10px;padding:21px 0}
- .treatment h3{font-size:20px}
- .treatment p{font-size:10px}
- .treatment-price{font-size:11px}
- .ritual-grid{grid-template-columns:1fr}
- .ritual-card{min-height:185px;padding:25px}
- .ritual-card h3{margin:23px 0 10px}
- .people-grid{grid-template-columns:1fr 1fr;gap:22px 13px}
- .person-photo{height:260px}
- .person-info h3{font-size:19px}
- .person-info p{font-size:8px}
- .quote-section{padding:75px 0}
- .quote-section blockquote{font-size:31px}
- .space-grid{grid-template-columns:1fr 1fr;grid-template-rows:230px 180px 190px;gap:9px}
- .space-item:first-child{grid-row:span 2}
- .space-item:last-child{grid-column:2;grid-row:3}
- .booking-layout{grid-template-columns:1fr;gap:45px}
- .booking-info{margin-top:30px}
- .booking-form{gap:22px 14px}
- .field input,.field select,.field textarea{font-size:12px}
- .footer-top{align-items:flex-start;flex-direction:column}
- .footer-links{gap:15px}
- .footer-bottom{flex-direction:column;gap:12px}
+@media(max-width:700px){
+ .container{width:calc(100% - 38px)}
+ .topbar{font-size:8px;letter-spacing:1.4px}
+ .nav{height:72px}
+ .logo{font-size:27px}
+ .menu-toggle{display:block}
+ .nav-right{gap:13px}
+ .nav-cta{display:none}
+ .nav-links{display:none;position:absolute;top:72px;left:0;right:0;background:#211d22;padding:20px 25px 27px;flex-direction:column;align-items:stretch;gap:0;border-top:1px solid var(--line)}
+ .nav-links.open{display:flex}
+ .nav-links a{padding:14px 0;border-bottom:1px solid var(--line);font-size:12px}
+ .hero{min-height:auto}
+ .hero-grid{display:flex;flex-direction:column;align-items:stretch;min-height:0}
+ .hero-copy{padding:75px 0 30px}
+ .hero h1{font-size:clamp(58px,15vw,84px);letter-spacing:-2px}
+ .hero-desc{font-size:12px;margin:23px 0 26px}
+ .hero-visual{height:410px;margin:15px 0 75px 12px}
+ .hero-stamp{width:118px;height:118px;bottom:28px}
+ .hero-stamp strong{font-size:29px}
+ .hero-stamp span{font-size:7px}
+ .hero-side-label{right:8px;top:15px}
+ .hero-bottom{height:55px}
+ .hero-bottom .container{font-size:7px;letter-spacing:1px}
+ .intro,.philosophy,.services,.experience,.team,.booking{padding:85px 0}
+ .intro-top{grid-template-columns:1fr;gap:5px}
+ .intro h2,.section-heading{font-size:48px}
+ .intro-text{padding-top:20px;font-size:13px}
+ .intro-foot{margin-top:40px;gap:15px}
+ .intro-foot strong{font-size:19px}
+ .philosophy-grid{grid-template-columns:1fr;gap:42px}
+ .philosophy-photo{height:420px}
+ .philosophy-copy>p{font-size:12px}
+ .services-head,.experience-head,.team-head{display:block}
+ .services-head>p,.experience-head p,.team-head p{margin-top:20px}
+ .services-head{margin-bottom:35px}
+ .service-row{grid-template-columns:30px 1fr auto 18px;gap:10px;padding:23px 0}
+ .service-name{font-size:19px}
+ .service-desc{display:none}
+ .service-time{font-size:8px}
+ .service-price{font-size:19px}
+ .service-arrow{font-size:15px}
+ .experience-grid{grid-template-columns:1fr;gap:14px}
+ .experience-large{height:430px}
+ .experience-small{grid-template-columns:1fr 1fr;grid-template-rows:1fr;gap:14px}
+ .experience-small>div{height:205px}
+ .experience-bottom{font-size:7px;letter-spacing:1px}
+ .team-grid{grid-template-columns:1fr 1fr;gap:25px 14px}
+ .team-card .team-image{height:260px}
+ .team-meta{display:block}
+ .team-meta h3{font-size:20px}
+ .team-meta span{display:block;margin-top:7px}
+ .quote-section{padding:85px 20px}
+ .quote-section blockquote{font-size:32px}
+ .booking-grid{grid-template-columns:1fr;gap:45px}
+ .booking-form{padding:25px 20px}
+ .form-top h3{font-size:24px}
+ .form-grid{gap:19px 13px}
+ .field label{font-size:8px}
+ .footer{padding-top:60px}
+ .footer-top{grid-template-columns:1fr 1fr;gap:35px 20px}
+ .footer-brand{grid-column:1/-1}
+ .footer-bottom{flex-direction:column;font-size:8px}
 }
-@media(max-width:380px){
- .people-grid{grid-template-columns:1fr}
- .person-photo{height:350px}
- .booking-form{grid-template-columns:1fr}
- .field.full,.booking-form button,.form-message{grid-column:1}
+@media(max-width:390px){
+ .hero h1{font-size:55px}
+ .hero-visual{height:350px}
+ .team-card .team-image{height:220px}
+ .form-grid{grid-template-columns:1fr}
+ .field.full{grid-column:auto}
 }
 @media(prefers-reduced-motion:reduce){
- *,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}
+ html{scroll-behavior:auto}
+ *,*:before,*:after{transition:none!important;animation:none!important}
  .reveal{opacity:1;transform:none}
 }
 </style>
 </head>
 <body>
 
-<div class="announcement" data-i18n="announcement">A QUIETER PLACE · A DEEPER BREATH · A BETTER YOU</div>
+<div class="topbar" data-i18n="topbar">A MORE CONSIDERED WAY TO FEEL WELL · PRISHTINA</div>
 
-<header>
+<header class="nav-wrap">
  <div class="container nav">
-  <a href="#" class="brand">still<span>.</span><small>MASSAGE & WELLNESS</small></a>
-  <nav class="navlinks" id="navlinks">
-   <a href="#treatments" data-i18n="nav_treatments">Trajtimet</a>
-   <a href="#ritual" data-i18n="nav_ritual">Përvoja</a>
-   <a href="#therapists" data-i18n="nav_team">Ekipi</a>
-   <a href="#space" data-i18n="nav_space">Hapësira</a>
+  <a class="logo" href="#">SŌMA<small>WELLNESS & BODY STUDIO</small></a>
+  <nav class="nav-links" id="navLinks">
+   <a href="#philosophy" data-i18n="navAbout">Our philosophy</a>
+   <a href="#services" data-i18n="navServices">Treatments</a>
+   <a href="#experience" data-i18n="navSpace">The space</a>
+   <a href="#team" data-i18n="navTeam">Our people</a>
+   <a href="#booking" data-i18n="navContact">Contact</a>
   </nav>
-  <div class="nav-actions">
-   <select class="lang" id="language" aria-label="Language">
+  <div class="nav-right">
+   <select class="lang-select" id="language" aria-label="Language">
     <option value="sq">SQ</option><option value="en">EN</option><option value="tr">TR</option><option value="sr">SR</option><option value="ru">RU</option>
    </select>
-   <a class="nav-book" href="#booking" data-i18n="nav_book">Rezervo kohën</a>
-   <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+   <a class="nav-cta" href="#booking" data-i18n="navBook">Book a session ↗</a>
+   <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
   </div>
  </div>
 </header>
 
 <main>
 <section class="hero">
- <div class="hero-copy">
-  <div class="hero-kicker mono" data-i18n="hero_kicker">A MOMENT TO RETURN TO YOURSELF</div>
-  <h1>Find your<br><em>stillness.</em></h1>
-  <p class="hero-text" data-i18n="hero_text">Një hapësirë e krijuar për të ngadalësuar ritmin. Lëre zhurmën jashtë dhe kushtoji vetes kohën që meriton.</p>
-  <div class="hero-buttons">
-   <a href="#booking" class="button"><span data-i18n="hero_button">BOOK YOUR MOMENT</span><span>↗</span></a>
-   <a href="#treatments" class="under-link" data-i18n="hero_link">EXPLORE TREATMENTS</a>
-  </div>
- </div>
- <div class="hero-photo">
-  <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1400&q=85" alt="Peaceful wellness spa interior" fetchpriority="high">
-  <div class="hero-seal">SLOW DOWN<br>BREATH IN<br>LET GO</div>
-  <div class="photo-note"><strong data-i18n="hero_caption">Space to breathe.</strong><span>01 / STILL WELLNESS</span></div>
- </div>
-</section>
-
-<div class="intro-strip">
- <div class="container intro-inner">
-  <p data-i18n="intro_quote">“The art of doing nothing, beautifully.”</p>
-  <span>PRISHTINË · KOSOVË</span>
- </div>
-</div>
-
-<section class="section treatments" id="treatments">
- <div class="container">
-  <div class="section-head reveal">
-   <div><div class="kicker mono" data-i18n="treat_kicker">01 / OUR TREATMENTS</div><h2 class="heading" data-i18n="treat_title">Time made<br><em>for you.</em></h2></div>
-   <p class="section-desc" data-i18n="treat_desc">Nga relaksimi i thellë te rikuperimi i muskujve. Zgjidh përvojën që i përshtatet nevojave të tua.</p>
-  </div>
-  <div class="treatment-layout">
-   <div class="treatment-image reveal">
-    <img src="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=1000&q=85" alt="Relaxing massage treatment" loading="lazy">
-    <div class="image-caption" data-i18n="treat_image_caption">A MOMENT OF PURE CALM</div>
-   </div>
-   <div class="treatment-list reveal">
-    <article class="treatment"><span class="treatment-num">01</span><div><h3 data-i18n="t1">Relaxing Massage</h3><p data-i18n="t1d">Gentle pressure · Full body relaxation</p></div><div class="treatment-price">€35<small>60 MIN</small></div></article>
-    <article class="treatment"><span class="treatment-num">02</span><div><h3 data-i18n="t2">Deep Tissue</h3><p data-i18n="t2d">Focused pressure · Muscle tension relief</p></div><div class="treatment-price">€45<small>60 MIN</small></div></article>
-    <article class="treatment"><span class="treatment-num">03</span><div><h3 data-i18n="t3">Hot Stone Ritual</h3><p data-i18n="t3d">Warm stones · Deep comfort</p></div><div class="treatment-price">€55<small>75 MIN</small></div></article>
-    <article class="treatment"><span class="treatment-num">04</span><div><h3 data-i18n="t4">Aromatherapy</h3><p data-i18n="t4d">Essential oils · Sensory relaxation</p></div><div class="treatment-price">€45<small>60 MIN</small></div></article>
-    <article class="treatment"><span class="treatment-num">05</span><div><h3 data-i18n="t5">Back & Neck Relief</h3><p data-i18n="t5d">Targeted care · Everyday tension</p></div><div class="treatment-price">€25<small>30 MIN</small></div></article>
+ <div class="container hero-grid">
+  <div class="hero-copy">
+   <div class="eyebrow hero-kicker" data-i18n="heroKicker">THE ART OF RESETTING</div>
+   <h1 data-html="heroTitle">Come back<br>to <em>yourself.</em></h1>
+   <p class="hero-desc" data-i18n="heroDesc">A quieter kind of luxury. Thoughtful bodywork, considered rituals and space to reconnect with the person beneath the everyday.</p>
+   <div class="hero-actions">
+    <a href="#services" class="btn-primary"><span data-i18n="heroButton">Explore treatments</span> <span>↗</span></a>
+    <a href="#philosophy" class="text-link" data-i18n="heroLink">Discover SŌMA</a>
    </div>
   </div>
+  <div class="hero-visual">
+   <div class="hero-photo">
+    <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1200&q=85" alt="Serene wellness interior" onerror="this.style.display='none'">
+   </div>
+   <div class="hero-stamp"><strong>01</strong><span data-i18n="stamp">PAUSE<br>RESET<br>RESTORE</span></div>
+   <div class="hero-side-label">WELLNESS / EST. 2026</div>
+   <div class="hero-image-note" data-i18n="heroImageNote">A SPACE TO EXHALE — PRISHTINA</div>
+  </div>
+ </div>
+ <div class="hero-bottom"><div class="container"><span data-i18n="heroBottomLeft">BODY · MIND · BALANCE</span><strong data-i18n="heroBottomRight">YOUR TIME, REIMAGINED</strong></div></div>
+</section>
+
+<section class="intro">
+ <div class="container">
+  <div class="intro-top reveal">
+   <div>
+    <div class="eyebrow section-tag" data-i18n="introTag">A DIFFERENT PACE</div>
+    <h2 data-html="introTitle">Wellbeing is not<br>a destination.<br><em>It is a practice.</em></h2>
+   </div>
+   <div class="intro-text">
+    <p data-i18n="introText1">Life asks a lot of us. At SŌMA, we believe taking care of yourself should feel less like another task and more like coming home.</p>
+    <p data-i18n="introText2">Every treatment is shaped around how you feel, what your body needs and the kind of rest you rarely make time for.</p>
+   </div>
+  </div>
+  <div class="intro-foot reveal"><span data-i18n="introFoot">OUR APPROACH IS SIMPLE</span><strong class="serif" data-i18n="introFoot2">Less noise. More presence.</strong><span>42°39' N / 21°09' E</span></div>
  </div>
 </section>
 
-<section class="section ritual" id="ritual">
- <div class="container">
-  <div class="section-head reveal">
-   <div><div class="kicker mono" data-i18n="ritual_kicker">02 / THE STILL EXPERIENCE</div><h2 class="heading" data-i18n="ritual_title">More than<br><em>a massage.</em></h2></div>
-   <p class="section-desc" data-i18n="ritual_desc">Çdo detaj është menduar për të krijuar një përvojë të qetë, personale dhe pa nxitim.</p>
+<section class="philosophy" id="philosophy">
+ <div class="container philosophy-grid">
+  <div class="philosophy-photo reveal">
+   <img src="https://images.unsplash.com/photo-1600334129128-685c5582fd35?auto=format&fit=crop&w=1000&q=85" alt="Wellness treatment room" onerror="this.style.display='none'">
+   <div class="photo-caption" data-i18n="photoCaption">INTENTION IN EVERY DETAIL</div>
   </div>
-  <div class="ritual-grid reveal">
-   <article class="ritual-card"><span class="number">01 / ARRIVE</span><h3 data-i18n="r1">Leave it at the door.</h3><p data-i18n="r1d">Mirëpritje e ngrohtë, çaj relaksues dhe disa minuta për t'u përshtatur me hapësirën.</p></article>
-   <article class="ritual-card"><span class="number">02 / UNWIND</span><h3 data-i18n="r2">Find your rhythm.</h3><p data-i18n="r2d">Terapisti përshtat trajtimin me preferencat dhe nevojat e tua.</p></article>
-   <article class="ritual-card"><span class="number">03 / RETURN</span><h3 data-i18n="r3">Take calm with you.</h3><p data-i18n="r3d">Përfundoje përvojën pa nxitim dhe rikthehu në ditën tënde me më shumë qetësi.</p></article>
+  <div class="philosophy-copy reveal">
+   <div class="eyebrow section-tag" data-i18n="philTag">THE SŌMA PHILOSOPHY</div>
+   <h2 class="section-heading" data-html="philTitle">Care that goes<br><em>beyond the surface.</em></h2>
+   <p data-i18n="philText">We bring together skilled hands, a calm environment and an individual approach. No rushed appointments. No one-size-fits-all rituals. Just considered care, designed around you.</p>
+   <div class="principles">
+    <div class="principle"><b>01</b><span data-i18n="principle1">Personalised, never prescribed</span></div>
+    <div class="principle"><b>02</b><span data-i18n="principle2">A slower, more thoughtful rhythm</span></div>
+    <div class="principle"><b>03</b><span data-i18n="principle3">Expertise with a human touch</span></div>
+   </div>
   </div>
  </div>
 </section>
 
-<section class="section therapists" id="therapists">
+<section class="services" id="services">
  <div class="container">
-  <div class="section-head reveal">
-   <div><div class="kicker mono" data-i18n="team_kicker">03 / CARING HANDS</div><h2 class="heading" data-i18n="team_title">Meet your<br><em>therapists.</em></h2></div>
-   <p class="section-desc" data-i18n="team_desc">Një ekip i përkushtuar ndaj mirëqenies tënde, me qasje të kujdesshme dhe vëmendje ndaj detajeve.</p>
+  <div class="services-head reveal">
+   <div><div class="eyebrow section-tag" data-i18n="servicesTag">THE TREATMENT MENU</div><h2 class="section-heading" data-html="servicesTitle">Choose your<br><em>kind of stillness.</em></h2></div>
+   <p data-i18n="servicesIntro">Every session begins with a conversation. We make room for what you need today.</p>
   </div>
-  <div class="people-grid">
-   <article class="person reveal"><div class="person-photo"><img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=800&q=85" alt="Wellness therapist" loading="lazy"><span class="person-tag">THERAPIST 01</span></div><div class="person-info"><div><h3>Elira H.</h3><p data-i18n="p1">RELAXATION & WELLNESS</p></div><span>↗</span></div></article>
-   <article class="person reveal"><div class="person-photo"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=85" alt="Massage therapist" loading="lazy"><span class="person-tag">THERAPIST 02</span></div><div class="person-info"><div><h3>Arben K.</h3><p data-i18n="p2">DEEP TISSUE</p></div><span>↗</span></div></article>
-   <article class="person reveal"><div class="person-photo"><img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=800&q=85" alt="Wellness specialist" loading="lazy"><span class="person-tag">THERAPIST 03</span></div><div class="person-info"><div><h3>Lea M.</h3><p data-i18n="p3">AROMATHERAPY</p></div><span>↗</span></div></article>
+  <div class="service-list reveal">
+   <a href="#booking" class="service-row"><span class="service-no">01</span><span class="service-name" data-i18n="s1">Signature Massage</span><span class="service-desc" data-i18n="s1d">A tailored full-body treatment to release tension and restore balance.</span><span class="service-time">60 / 90 MIN</span><span class="service-price">€55</span><span class="service-arrow">↗</span></a>
+   <a href="#booking" class="service-row"><span class="service-no">02</span><span class="service-name" data-i18n="s2">Deep Tissue</span><span class="service-desc" data-i18n="s2d">Focused pressure and deliberate techniques for deeper muscular tension.</span><span class="service-time">60 MIN</span><span class="service-price">€65</span><span class="service-arrow">↗</span></a>
+   <a href="#booking" class="service-row"><span class="service-no">03</span><span class="service-name" data-i18n="s3">Aroma Ritual</span><span class="service-desc" data-i18n="s3d">A sensory experience with aromatic oils and flowing massage movements.</span><span class="service-time">75 MIN</span><span class="service-price">€70</span><span class="service-arrow">↗</span></a>
+   <a href="#booking" class="service-row"><span class="service-no">04</span><span class="service-name" data-i18n="s4">Hot Stone Therapy</span><span class="service-desc" data-i18n="s4d">Warm stones and gentle pressure to encourage profound relaxation.</span><span class="service-time">75 MIN</span><span class="service-price">€75</span><span class="service-arrow">↗</span></a>
+   <a href="#booking" class="service-row"><span class="service-no">05</span><span class="service-name" data-i18n="s5">Recovery Session</span><span class="service-desc" data-i18n="s5d">A restorative treatment for active bodies and demanding routines.</span><span class="service-time">50 MIN</span><span class="service-price">€50</span><span class="service-arrow">↗</span></a>
+  </div>
+  <p class="service-note" data-i18n="priceNote">INDICATIVE CONCEPT PRICING · FINAL TREATMENTS AND PRICES MAY VARY</p>
+ </div>
+</section>
+
+<section class="experience" id="experience">
+ <div class="container">
+  <div class="experience-head reveal">
+   <div><div class="eyebrow section-tag" data-i18n="spaceTag">THE ENVIRONMENT</div><h2 class="section-heading" data-html="spaceTitle">Designed to let<br><em>the outside fade.</em></h2></div>
+   <p data-i18n="spaceText">Warm textures, natural materials and thoughtful details. A setting that gives your attention somewhere softer to land.</p>
+  </div>
+  <div class="experience-grid reveal">
+   <div class="experience-large"><img src="https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?auto=format&fit=crop&w=1100&q=85" alt="Calm spa interior" onerror="this.style.display='none'"><span class="experience-caption" data-i18n="spaceCaption1">01 / THE TREATMENT ROOM</span></div>
+   <div class="experience-small">
+    <div><img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=800&q=85" alt="Massage ritual" onerror="this.style.display='none'"><span class="experience-caption" data-i18n="spaceCaption2">02 / THE RITUAL</span></div>
+    <div><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=85" alt="Minimal interior details" onerror="this.style.display='none'"><span class="experience-caption dark" data-i18n="spaceCaption3">03 / THE DETAILS</span></div>
+   </div>
+  </div>
+  <div class="experience-bottom"><span data-i18n="spaceBottom1">A THOUGHTFUL SPACE, FROM START TO FINISH</span><span data-i18n="spaceBottom2">SŌMA / PRISHTINA</span></div>
+ </div>
+</section>
+
+<section class="team" id="team">
+ <div class="container">
+  <div class="team-head reveal">
+   <div><div class="eyebrow section-tag" data-i18n="teamTag">THE PEOPLE BEHIND THE PRACTICE</div><h2 class="section-heading" data-html="teamTitle">Good hands.<br><em>Grounded people.</em></h2></div>
+   <p data-i18n="teamIntro">A thoughtful experience begins with the people who create it. Meet the hands behind every SŌMA ritual.</p>
+  </div>
+  <div class="team-grid reveal">
+   <article class="team-card"><div class="team-image"><img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=700&q=85" alt="Wellness specialist" onerror="this.style.display='none'"></div><div class="team-meta"><h3>Elira K.</h3><span data-i18n="role1">Lead Therapist</span></div><p class="team-role" data-i18n="role1d">Personalised bodywork & recovery</p></article>
+   <article class="team-card"><div class="team-image"><img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=700&q=85" alt="Massage therapist" onerror="this.style.display='none'"></div><div class="team-meta"><h3>Arta M.</h3><span data-i18n="role2">Massage Therapist</span></div><p class="team-role" data-i18n="role2d">Relaxation & aroma rituals</p></article>
+   <article class="team-card"><div class="team-image"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=700&q=85" alt="Wellness practitioner" onerror="this.style.display='none'"></div><div class="team-meta"><h3>Leon D.</h3><span data-i18n="role3">Bodywork Specialist</span></div><p class="team-role" data-i18n="role3d">Deep tissue & active recovery</p></article>
   </div>
  </div>
 </section>
@@ -325,136 +398,115 @@ footer{background:var(--deep);color:var(--paper);padding:48px 0 25px}
 <section class="quote-section">
  <div class="container reveal">
   <div class="quote-mark">“</div>
-  <blockquote data-i18n="quote">You don't have to earn rest. You deserve it simply because you are here.</blockquote>
-  <div class="mono">A NOTE FROM STILL</div>
+  <blockquote data-i18n="quote">You do not have to earn your rest. You only have to make room for it.</blockquote>
+  <p data-i18n="quoteBy">THE SŌMA APPROACH</p>
  </div>
 </section>
 
-<section class="section space" id="space">
- <div class="container">
-  <div class="section-head reveal">
-   <div><div class="kicker mono" data-i18n="space_kicker">04 / THE SPACE</div><h2 class="heading" data-i18n="space_title">A place to<br><em>exhale.</em></h2></div>
-   <p class="section-desc" data-i18n="space_desc">Tonalitete natyrore, dritë e butë dhe një atmosferë e krijuar për t'u shkëputur nga ritmi i përditshëm.</p>
-  </div>
-  <div class="space-grid reveal">
-   <div class="space-item"><img src="https://images.unsplash.com/photo-1600334129128-685c5582fd35?auto=format&fit=crop&w=1000&q=85" alt="Spa room" loading="lazy"></div>
-   <div class="space-item"><img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=800&q=85" alt="Spa treatment" loading="lazy"></div>
-   <div class="space-item"><img src="https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?auto=format&fit=crop&w=800&q=85" alt="Wellness interior" loading="lazy"></div>
-   <div class="space-item"><img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1200&q=85" alt="Relaxing spa atmosphere" loading="lazy"></div>
-  </div>
- </div>
-</section>
-
-<section class="section booking" id="booking">
- <div class="container booking-layout">
-  <div class="reveal">
-   <div class="kicker mono" data-i18n="booking_kicker">05 / YOUR TIME STARTS HERE</div>
-   <h2 class="heading" data-i18n="booking_title">Make room<br><em>for you.</em></h2>
-   <p class="section-desc" style="margin-top:22px" data-i18n="booking_desc">Rezervo momentin tënd të qetësisë. Na dërgo kërkesën dhe ekipi ynë do të kontaktojë për konfirmim.</p>
-   <div class="booking-info">
-    <div><span data-i18n="location">LOCATION</span><span>PRISHTINË, KOSOVË</span></div>
-    <div><span data-i18n="working_hours">WORKING HOURS</span><span>MON — SAT / 09:00–20:00</span></div>
-    <div><span>EMAIL</span><span>HELLO@STILL.WELLNESS</span></div>
+<section class="booking" id="booking">
+ <div class="container booking-grid">
+  <div class="booking-copy reveal">
+   <div class="eyebrow section-tag" data-i18n="bookTag">MAKE SPACE FOR YOURSELF</div>
+   <h2 class="section-heading" data-html="bookTitle">Your time<br>starts <em>here.</em></h2>
+   <p data-i18n="bookText">Tell us a little about what you are looking for. Our team will help you find a session that feels right.</p>
+   <div class="contact-details">
+    <div class="contact-line"><span data-i18n="addressLabel">LOCATION</span><strong>Prishtina, Kosovo</strong></div>
+    <div class="contact-line"><span data-i18n="hoursLabel">OPENING HOURS</span><strong>Mon – Sat / 09:00–20:00</strong></div>
+    <div class="contact-line"><span data-i18n="phoneLabel">PHONE</span><strong>+383 44 000 000</strong></div>
    </div>
   </div>
   <form class="booking-form reveal" id="bookingForm">
-   <div class="field"><label data-i18n="form_name">YOUR NAME</label><input required name="name" autocomplete="name" placeholder="Name"></div>
-   <div class="field"><label data-i18n="form_phone">PHONE NUMBER</label><input required name="phone" type="tel" autocomplete="tel" placeholder="+383"></div>
-   <div class="field"><label data-i18n="form_treatment">TREATMENT</label><select name="treatment"><option value="Relaxing Massage">Relaxing Massage</option><option value="Deep Tissue">Deep Tissue</option><option value="Hot Stone">Hot Stone Ritual</option><option value="Aromatherapy">Aromatherapy</option><option value="Back & Neck">Back & Neck Relief</option></select></div>
-   <div class="field"><label data-i18n="form_duration">DURATION</label><select name="duration"><option>30 min</option><option selected>60 min</option><option>75 min</option><option>90 min</option></select></div>
-   <div class="field"><label data-i18n="form_date">PREFERRED DATE</label><input type="date" name="date" required></div>
-   <div class="field"><label data-i18n="form_time">PREFERRED TIME</label><input type="time" name="time"></div>
-   <div class="field full"><label data-i18n="form_notes">ANYTHING WE SHOULD KNOW?</label><textarea name="notes" placeholder="..."></textarea></div>
-   <button class="button" type="submit"><span data-i18n="form_submit">REQUEST AN APPOINTMENT</span><span>↗</span></button>
-   <p class="form-message" id="formMessage"></p>
+   <div class="form-top"><h3 data-i18n="formTitle">Request a session</h3><span>01 — 05</span></div>
+   <div class="form-grid">
+    <div class="field"><label for="name" data-i18n="labelName">YOUR NAME</label><input id="name" name="name" required placeholder="Name"></div>
+    <div class="field"><label for="phone" data-i18n="labelPhone">PHONE NUMBER</label><input id="phone" name="phone" required type="tel" placeholder="+383 ..."></div>
+    <div class="field full"><label for="treatment" data-i18n="labelTreatment">PREFERRED TREATMENT</label><select id="treatment" name="treatment" required><option value="" data-i18n="choose">Choose a treatment</option><option value="Signature Massage">Signature Massage</option><option value="Deep Tissue">Deep Tissue</option><option value="Aroma Ritual">Aroma Ritual</option><option value="Hot Stone Therapy">Hot Stone Therapy</option><option value="Recovery Session">Recovery Session</option></select></div>
+    <div class="field"><label for="date" data-i18n="labelDate">PREFERRED DATE</label><input id="date" name="date" type="date" required></div>
+    <div class="field"><label for="time" data-i18n="labelTime">PREFERRED TIME</label><select id="time" name="time"><option>09:00 – 12:00</option><option>12:00 – 15:00</option><option>15:00 – 18:00</option><option>18:00 – 20:00</option></select></div>
+    <div class="field full"><label for="message" data-i18n="labelMessage">ANYTHING WE SHOULD KNOW?</label><textarea id="message" name="message" placeholder="Optional"></textarea></div>
+   </div>
+   <button class="btn-primary form-submit" type="submit"><span data-i18n="submit">Send appointment request</span><span>↗</span></button>
+   <p class="form-message" id="formMessage" data-i18n="formNote">Demo form — no real appointment will be submitted.</p>
   </form>
  </div>
 </section>
 </main>
 
-<div class="demo-note"><strong>DEMO WEBSITE</strong> — <span data-i18n="demo_note">This is a concept website created by ZenTR. Every real client receives a custom design built from scratch for their business.</span></div>
-
-<footer>
+<footer class="footer">
  <div class="container">
   <div class="footer-top">
-   <a href="#" class="footer-brand">still<span>.</span></a>
-   <div class="footer-links"><a href="#treatments" data-i18n="nav_treatments">Treatments</a><a href="#ritual" data-i18n="nav_ritual">Experience</a><a href="#therapists" data-i18n="nav_team">Our team</a><a href="#booking" data-i18n="nav_book">Book now</a></div>
+   <div class="footer-brand"><a class="logo" href="#">SŌMA<small>WELLNESS & BODY STUDIO</small></a><p data-i18n="footerDesc">A considered approach to bodywork, recovery and everyday wellbeing.</p></div>
+   <div class="footer-col"><h4 data-i18n="footerExplore">EXPLORE</h4><a href="#philosophy" data-i18n="navAbout">Our philosophy</a><a href="#services" data-i18n="navServices">Treatments</a><a href="#experience" data-i18n="navSpace">The space</a><a href="#team" data-i18n="navTeam">Our people</a></div>
+   <div class="footer-col"><h4 data-i18n="footerVisit">FIND US</h4><p>Prishtina, Kosovo</p><p>Mon – Sat / 09:00–20:00</p><p>+383 44 000 000</p></div>
+   <div class="footer-col"><h4 data-i18n="footerSocial">FOLLOW ALONG</h4><a href="#booking">Instagram ↗</a><a href="#booking">Facebook ↗</a><a href="#booking">Contact ↗</a></div>
   </div>
-  <div class="footer-bottom"><span>© 2026 STILL WELLNESS. ALL RIGHTS RESERVED.</span><span class="powered">A CONCEPT BY <b>ZenTR</b> ↗</span></div>
+  <div class="footer-bottom"><span>© 2026 SŌMA WELLNESS STUDIO. <span data-i18n="rights">ALL RIGHTS RESERVED.</span></span><span data-i18n="powered">A CONCEPT WEBSITE — <strong>POWERED BY ZenTR</strong></span></div>
  </div>
 </footer>
+<div class="demo-ribbon" data-i18n="demoNotice">THIS IS A DESIGN CONCEPT BY ZenTR STUDIO · REAL CLIENT WEBSITES ARE CREATED FROM SCRATCH, FOR EACH BUSINESS.</div>
 
 <script>
 const translations={
 sq:{
-announcement:"NJË VEND MË I QETË · NJË FRYMËMARRJE MË E THELLË · NJË TI MË I MIRË",
-nav_treatments:"Trajtimet",nav_ritual:"Përvoja",nav_team:"Ekipi",nav_space:"Hapësira",nav_book:"Rezervo kohën",
-hero_kicker:"NJË MOMENT PËR T'U KTHYER TE VETJA",hero_text:"Një hapësirë e krijuar për të ngadalësuar ritmin. Lëre zhurmën jashtë dhe kushtoji vetes kohën që meriton.",hero_button:"REZERVO MOMENTIN",hero_link:"ZBULO TRAJTIMET",hero_caption:"Hapësirë për të marrë frymë.",
-intro_quote:"“Arti i të mos bërit asgjë, në mënyrën më të bukur.”",
-treat_kicker:"01 / TRAJTIMET TONA",treat_title:"Koha e krijuar<br><em>për ty.</em>",treat_desc:"Nga relaksimi i thellë te rikuperimi i muskujve. Zgjidh përvojën që i përshtatet nevojave të tua.",treat_image_caption:"NJË MOMENT QETËSIE TË PASTËR",
-t1:"Masazh relaksues",t1d:"Presion i butë · Relaksim i gjithë trupit",t2:"Deep tissue",t2d:"Presion i fokusuar · Çlirimi i tensionit muskulor",t3:"Rituali me gurë të ngrohtë",t3d:"Gurë të ngrohtë · Komfort i thellë",t4:"Aromaterapi",t4d:"Vajra esencialë · Relaksim shqisor",t5:"Lehtësim për shpinën dhe qafën",t5d:"Kujdes i fokusuar · Tensionet e përditshme",
-ritual_kicker:"02 / PËRVOJA STILL",ritual_title:"Më shumë se<br><em>një masazh.</em>",ritual_desc:"Çdo detaj është menduar për të krijuar një përvojë të qetë, personale dhe pa nxitim.",r1:"Lëri jashtë shqetësimet.",r1d:"Mirëpritje e ngrohtë, çaj relaksues dhe disa minuta për t'u përshtatur me hapësirën.",r2:"Gjej ritmin tënd.",r2d:"Terapisti përshtat trajtimin me preferencat dhe nevojat e tua.",r3:"Merr qetësinë me vete.",r3d:"Përfundoje përvojën pa nxitim dhe rikthehu në ditën tënde me më shumë qetësi.",
-team_kicker:"03 / DUAR TË KUJDESSSHME",team_title:"Njihuni me<br><em>terapistët.</em>",team_desc:"Një ekip i përkushtuar ndaj mirëqenies tënde, me qasje të kujdesshme dhe vëmendje ndaj detajeve.",p1:"RELAXIM & MIRËQENIE",p2:"MASAZH I THELLË",p3:"AROMATERAPI",
-quote:"Nuk ke pse ta fitosh të drejtën për të pushuar. E meriton thjesht sepse je këtu.",
-space_kicker:"04 / HAPËSIRA",space_title:"Një vend për<br><em>të marrë frymë.</em>",space_desc:"Tonalitete natyrore, dritë e butë dhe një atmosferë e krijuar për t'u shkëputur nga ritmi i përditshëm.",
-booking_kicker:"05 / KOHA JOTE FILLON KËTU",booking_title:"Krijo hapësirë<br><em>për veten.</em>",booking_desc:"Rezervo momentin tënd të qetësisë. Na dërgo kërkesën dhe ekipi ynë do të kontaktojë për konfirmim.",
-location:"ADRESA",working_hours:"ORARI",form_name:"EMRI YT",form_phone:"NUMRI I TELEFONIT",form_treatment:"TRAJTIMI",form_duration:"KOHËZGJATJA",form_date:"DATA E PREFERUAR",form_time:"ORA E PREFERUAR",form_notes:"DIÇKA QË DUHET TË DIMË?",form_submit:"KËRKO NJË TERMIN",form_demo:"Ky është formular demonstrues. Kërkesa nuk është dërguar realisht.",demo_note:"Kjo është një faqe konceptuale e krijuar nga ZenTR. Çdo klient real merr një dizajn unik, të ndërtuar nga zero për biznesin e tij."
+topbar:"NJË MËNYRË MË E KUJDESSHME PËR T'U NDJERË MIRË · PRISHTINË",
+navAbout:"Filozofia jonë",navServices:"Trajtimet",navSpace:"Hapësira",navTeam:"Ekipi ynë",navContact:"Kontakt",navBook:"Rezervo një seancë ↗",
+heroKicker:"ARTI I RIFILLIMIT",heroTitle:"Kthehu<br>tek <em>vetja.</em>",heroDesc:"Një luks më i qetë. Trajtime të menduara për trupin, rituale të kujdesshme dhe hapësirë për t'u rilidhur me veten.",heroButton:"Eksploro trajtimet",heroLink:"Zbulo SŌMA",stamp:"NDAL<br>RIFILLO<br>RIGJENEROHU",heroImageNote:"NJË HAPËSIRË PËR TË MARRË FRYMË — PRISHTINË",heroBottomLeft:"TRUPI · MENDJA · EKUILIBRI",heroBottomRight:"KOHA JOTE, E RIMENDUAR",
+introTag:"NJË RITËM TJETËR",introTitle:"Mirëqenia nuk është<br>një destinacion.<br><em>Është praktikë.</em>",introText1:"Jeta kërkon shumë prej nesh. Në SŌMA besojmë se kujdesi për veten nuk duhet të jetë një detyrë tjetër, por një ndjenjë kthimi në shtëpi.",introText2:"Çdo trajtim përshtatet me mënyrën si ndihesh, nevojat e trupit dhe pushimin që rrallë gjen kohë ta marrësh.",introFoot:"QASJA JONË ËSHTË E THJESHTË",introFoot2:"Më pak zhurmë. Më shumë prani.",
+photoCaption:"KUJDES NË ÇDO DETAJ",philTag:"FILOZOFIA SŌMA",philTitle:"Kujdes që shkon<br><em>përtej sipërfaqes.</em>",philText:"Bashkojmë duar profesionale, një ambient të qetë dhe një qasje individuale. Pa takime të nxituara. Pa rituale standarde. Vetëm kujdes i menduar për ty.",principle1:"Personalizuar, jo e imponuar",principle2:"Një ritëm më i ngadaltë dhe i kujdesshëm",principle3:"Ekspertizë me prekje njerëzore",
+servicesTag:"MENUJA E TRAJTIMEVE",servicesTitle:"Zgjidh mënyrën<br><em>tënde të qetësisë.</em>",servicesIntro:"Çdo seancë fillon me një bisedë. Krijojmë hapësirë për atë që të nevojitet sot.",s1:"Masazh Signature",s1d:"Trajtim i personalizuar për të liruar tensionin dhe rikthyer ekuilibrin.",s2:"Masazh Deep Tissue",s2d:"Presion i fokusuar dhe teknika të thella për tensionin muskulor.",s3:"Rituali Aroma",s3d:"Përvojë shqisore me vajra aromatikë dhe lëvizje të buta masazhi.",s4:"Terapia me Gurë të Ngrohtë",s4d:"Gurë të ngrohtë dhe presion i butë për relaksim të thellë.",s5:"Seanca Recovery",s5d:"Trajtim rigjenerues për trupat aktivë dhe rutinat intensive.",priceNote:"ÇMIME KONCEPTUALE · TRAJTIMET DHE ÇMIMET FINALE MUND TË NDRYSHOJNË",
+spaceTag:"AMBIENTI",spaceTitle:"Projektuar që<br><em>bota jashtë të zbehet.</em>",spaceText:"Tekstura të ngrohta, materiale natyrore dhe detaje të menduara. Një ambient ku vëmendja gjen qetësi.",spaceCaption1:"01 / DHOMA E TRAJTIMIT",spaceCaption2:"02 / RITUALI",spaceCaption3:"03 / DETAJET",spaceBottom1:"NJË HAPËSIRË E MENDUAR NGA FILLIMI DERI NË FUND",spaceBottom2:"SŌMA / PRISHTINË",
+teamTag:"NJERËZIT PAS PËRVOJËS",teamTitle:"Duart e duhura.<br><em>Njerëz të përkushtuar.</em>",teamIntro:"Një përvojë e menduar fillon me njerëzit që e krijojnë. Njihuni me ekipin pas çdo rituali SŌMA.",role1:"Terapiste Kryesore",role1d:"Trajtime të personalizuara dhe rigjenerim",role2:"Terapiste Masazhi",role2d:"Relaksim dhe rituale aromatike",role3:"Specialist i Trupit",role3d:"Deep tissue dhe rikuperim aktiv",
+quote:"Nuk ke pse ta fitosh të drejtën për të pushuar. Mjafton t'i krijosh hapësirë vetes.",quoteBy:"QASJA SŌMA",
+bookTag:"KRIJO HAPËSIRË PËR VETEN",bookTitle:"Koha jote<br>fillon <em>këtu.</em>",bookText:"Na trego pak se çfarë po kërkon. Ekipi ynë do të të ndihmojë të gjesh seancën e duhur.",addressLabel:"ADRESA",hoursLabel:"ORARI",phoneLabel:"TELEFONI",formTitle:"Kërko një seancë",labelName:"EMRI JUAJ",labelPhone:"NUMRI I TELEFONIT",labelTreatment:"TRAJTIMI I PREFERUAR",choose:"Zgjidh trajtimin",labelDate:"DATA E PREFERUAR",labelTime:"ORA E PREFERUAR",labelMessage:"DIÇKA QË DUHET TË DIMË?",submit:"Dërgo kërkesën",formNote:"Formular demonstrues — nuk dërgohet rezervim real.",formSuccess:"Ky është një formular demonstrues. Asnjë rezervim real nuk u dërgua.",
+footerDesc:"Një qasje e menduar ndaj kujdesit për trupin, rikuperimit dhe mirëqenies së përditshme.",footerExplore:"EKSPLORO",footerVisit:"NA GJENI",footerSocial:"NA NDIQNI",rights:"TË GJITHA TË DREJTAT E REZERVUARA.",powered:"FAQE KONCEPTUALE — POWERED BY ZenTR",demoNotice:"KJO ËSHTË NJË FAQE KONCEPTUALE NGA ZenTR STUDIO · FAQET PËR KLIENTË REALË DIZAJNOHEN NGA ZERO, PËR ÇDO BIZNES."
 },
 en:{
-announcement:"A QUIETER PLACE · A DEEPER BREATH · A BETTER YOU",
-nav_treatments:"Treatments",nav_ritual:"Experience",nav_team:"Our team",nav_space:"The space",nav_book:"Book a moment",
-hero_kicker:"A MOMENT TO RETURN TO YOURSELF",hero_text:"A space designed to slow things down. Leave the noise outside and give yourself the time you deserve.",hero_button:"BOOK YOUR MOMENT",hero_link:"EXPLORE TREATMENTS",hero_caption:"Space to breathe.",
-intro_quote:"“The art of doing nothing, beautifully.”",
-treat_kicker:"01 / OUR TREATMENTS",treat_title:"Time made<br><em>for you.</em>",treat_desc:"From deep relaxation to muscle recovery. Choose the experience that suits your needs.",treat_image_caption:"A MOMENT OF PURE CALM",
-t1:"Relaxing Massage",t1d:"Gentle pressure · Full body relaxation",t2:"Deep Tissue",t2d:"Focused pressure · Muscle tension relief",t3:"Hot Stone Ritual",t3d:"Warm stones · Deep comfort",t4:"Aromatherapy",t4d:"Essential oils · Sensory relaxation",t5:"Back & Neck Relief",t5d:"Targeted care · Everyday tension",
-ritual_kicker:"02 / THE STILL EXPERIENCE",ritual_title:"More than<br><em>a massage.</em>",ritual_desc:"Every detail is designed to create a calm, personal experience without rushing.",r1:"Leave it at the door.",r1d:"A warm welcome, relaxing tea and a few minutes to settle into the space.",r2:"Find your rhythm.",r2d:"Your therapist adapts the treatment to your preferences and needs.",r3:"Take calm with you.",r3d:"Finish without rushing and return to your day feeling more at ease.",
-team_kicker:"03 / CARING HANDS",team_title:"Meet your<br><em>therapists.</em>",team_desc:"A team dedicated to your wellbeing, with a thoughtful approach and attention to detail.",p1:"RELAXATION & WELLNESS",p2:"DEEP TISSUE",p3:"AROMATHERAPY",
-quote:"You don't have to earn rest. You deserve it simply because you are here.",
-space_kicker:"04 / THE SPACE",space_title:"A place to<br><em>exhale.</em>",space_desc:"Natural tones, soft light and an atmosphere designed to help you disconnect from everyday life.",
-booking_kicker:"05 / YOUR TIME STARTS HERE",booking_title:"Make room<br><em>for you.</em>",booking_desc:"Book your moment of calm. Send us a request and our team will contact you to confirm.",
-location:"LOCATION",working_hours:"WORKING HOURS",form_name:"YOUR NAME",form_phone:"PHONE NUMBER",form_treatment:"TREATMENT",form_duration:"DURATION",form_date:"PREFERRED DATE",form_time:"PREFERRED TIME",form_notes:"ANYTHING WE SHOULD KNOW?",form_submit:"REQUEST AN APPOINTMENT",form_demo:"This is a demo form. Your request has not actually been sent.",demo_note:"This is a concept website created by ZenTR. Every real client receives a custom design built from scratch for their business."
+topbar:"A MORE CONSIDERED WAY TO FEEL WELL · PRISHTINA",navAbout:"Our philosophy",navServices:"Treatments",navSpace:"The space",navTeam:"Our people",navContact:"Contact",navBook:"Book a session ↗",
+heroKicker:"THE ART OF RESETTING",heroTitle:"Come back<br>to <em>yourself.</em>",heroDesc:"A quieter kind of luxury. Thoughtful bodywork, considered rituals and space to reconnect with the person beneath the everyday.",heroButton:"Explore treatments",heroLink:"Discover SŌMA",stamp:"PAUSE<br>RESET<br>RESTORE",heroImageNote:"A SPACE TO EXHALE — PRISHTINA",heroBottomLeft:"BODY · MIND · BALANCE",heroBottomRight:"YOUR TIME, REIMAGINED",
+introTag:"A DIFFERENT PACE",introTitle:"Wellbeing is not<br>a destination.<br><em>It is a practice.</em>",introText1:"Life asks a lot of us. At SŌMA, we believe taking care of yourself should feel less like another task and more like coming home.",introText2:"Every treatment is shaped around how you feel, what your body needs and the kind of rest you rarely make time for.",introFoot:"OUR APPROACH IS SIMPLE",introFoot2:"Less noise. More presence.",
+photoCaption:"INTENTION IN EVERY DETAIL",philTag:"THE SŌMA PHILOSOPHY",philTitle:"Care that goes<br><em>beyond the surface.</em>",philText:"We bring together skilled hands, a calm environment and an individual approach. No rushed appointments. No one-size-fits-all rituals. Just considered care, designed around you.",principle1:"Personalised, never prescribed",principle2:"A slower, more thoughtful rhythm",principle3:"Expertise with a human touch",
+servicesTag:"THE TREATMENT MENU",servicesTitle:"Choose your<br><em>kind of stillness.</em>",servicesIntro:"Every session begins with a conversation. We make room for what you need today.",s1:"Signature Massage",s1d:"A tailored full-body treatment to release tension and restore balance.",s2:"Deep Tissue",s2d:"Focused pressure and deliberate techniques for deeper muscular tension.",s3:"Aroma Ritual",s3d:"A sensory experience with aromatic oils and flowing massage movements.",s4:"Hot Stone Therapy",s4d:"Warm stones and gentle pressure to encourage profound relaxation.",s5:"Recovery Session",s5d:"A restorative treatment for active bodies and demanding routines.",priceNote:"INDICATIVE CONCEPT PRICING · FINAL TREATMENTS AND PRICES MAY VARY",
+spaceTag:"THE ENVIRONMENT",spaceTitle:"Designed to let<br><em>the outside fade.</em>",spaceText:"Warm textures, natural materials and thoughtful details. A setting that gives your attention somewhere softer to land.",spaceCaption1:"01 / THE TREATMENT ROOM",spaceCaption2:"02 / THE RITUAL",spaceCaption3:"03 / THE DETAILS",spaceBottom1:"A THOUGHTFUL SPACE, FROM START TO FINISH",spaceBottom2:"SŌMA / PRISHTINA",
+teamTag:"THE PEOPLE BEHIND THE PRACTICE",teamTitle:"Good hands.<br><em>Grounded people.</em>",teamIntro:"A thoughtful experience begins with the people who create it. Meet the hands behind every SŌMA ritual.",role1:"Lead Therapist",role1d:"Personalised bodywork & recovery",role2:"Massage Therapist",role2d:"Relaxation & aroma rituals",role3:"Bodywork Specialist",role3d:"Deep tissue & active recovery",
+quote:"You do not have to earn your rest. You only have to make room for it.",quoteBy:"THE SŌMA APPROACH",
+bookTag:"MAKE SPACE FOR YOURSELF",bookTitle:"Your time<br>starts <em>here.</em>",bookText:"Tell us a little about what you are looking for. Our team will help you find a session that feels right.",addressLabel:"LOCATION",hoursLabel:"OPENING HOURS",phoneLabel:"PHONE",formTitle:"Request a session",labelName:"YOUR NAME",labelPhone:"PHONE NUMBER",labelTreatment:"PREFERRED TREATMENT",choose:"Choose a treatment",labelDate:"PREFERRED DATE",labelTime:"PREFERRED TIME",labelMessage:"ANYTHING WE SHOULD KNOW?",submit:"Send appointment request",formNote:"Demo form — no real appointment will be submitted.",formSuccess:"This is a demo form. No real appointment was submitted.",
+footerDesc:"A considered approach to bodywork, recovery and everyday wellbeing.",footerExplore:"EXPLORE",footerVisit:"FIND US",footerSocial:"FOLLOW ALONG",rights:"ALL RIGHTS RESERVED.",powered:"A CONCEPT WEBSITE — POWERED BY ZenTR",demoNotice:"THIS IS A DESIGN CONCEPT BY ZenTR STUDIO · REAL CLIENT WEBSITES ARE CREATED FROM SCRATCH, FOR EACH BUSINESS."
 },
 tr:{
-announcement:"DAHA SAKİN BİR YER · DAHA DERİN BİR NEFES · DAHA İYİ BİR SEN",
-nav_treatments:"Uygulamalar",nav_ritual:"Deneyim",nav_team:"Ekibimiz",nav_space:"Mekân",nav_book:"Randevu al",
-hero_kicker:"KENDİNE DÖNMEK İÇİN BİR AN",hero_text:"Yavaşlamak için tasarlanmış bir alan. Gürültüyü dışarıda bırak ve kendine hak ettiğin zamanı ayır.",hero_button:"KENDİNE ZAMAN AYIR",hero_link:"UYGULAMALARI KEŞFET",hero_caption:"Nefes alabileceğin bir alan.",
-intro_quote:"“Hiçbir şey yapmama sanatının en güzel hâli.”",
-treat_kicker:"01 / UYGULAMALARIMIZ",treat_title:"Senin için<br><em>ayrılmış zaman.</em>",treat_desc:"Derin rahatlamadan kasların toparlanmasına kadar. İhtiyacına uygun deneyimi seç.",treat_image_caption:"SAF BİR HUZUR ANI",
-t1:"Rahatlatıcı masaj",t1d:"Hafif basınç · Tüm vücut rahatlaması",t2:"Derin doku masajı",t2d:"Odaklı basınç · Kas gerginliğini azaltma",t3:"Sıcak taş ritüeli",t3d:"Sıcak taşlar · Derin rahatlama",t4:"Aromaterapi",t4d:"Uçucu yağlar · Duyusal rahatlama",t5:"Sırt ve boyun rahatlatma",t5d:"Bölgesel bakım · Günlük gerginlik",
-ritual_kicker:"02 / STILL DENEYİMİ",ritual_title:"Bir masajdan<br><em>daha fazlası.</em>",ritual_desc:"Her ayrıntı sakin, kişisel ve aceleye gelmeyen bir deneyim için tasarlandı.",r1:"Endişelerini kapıda bırak.",r1d:"Sıcak bir karşılama, rahatlatıcı çay ve mekâna alışmak için birkaç dakika.",r2:"Kendi ritmini bul.",r2d:"Terapist uygulamayı tercihlerine ve ihtiyaçlarına göre düzenler.",r3:"Huzuru yanında götür.",r3d:"Acele etmeden tamamla ve gününe daha sakin bir şekilde dön.",
-team_kicker:"03 / ÖZENLİ ELLER",team_title:"Terapistlerinle<br><em>tanış.</em>",team_desc:"Detaylara önem veren, özenli yaklaşımıyla iyi oluşuna adanmış bir ekip.",p1:"RAHATLAMA & WELLNESS",p2:"DERİN DOKU",p3:"AROMATERAPİ",
-quote:"Dinlenmeyi hak etmek için bir şey başarman gerekmiyor. Sadece burada olduğun için bunu hak ediyorsun.",
-space_kicker:"04 / MEKÂN",space_title:"Nefes alabileceğin<br><em>bir yer.</em>",space_desc:"Doğal tonlar, yumuşak ışık ve günlük hayatın temposundan uzaklaşman için tasarlanmış bir atmosfer.",
-booking_kicker:"05 / KENDİNE AYIRDIĞIN ZAMAN",booking_title:"Kendine<br><em>yer aç.</em>",booking_desc:"Huzur anını rezerve et. Talebini gönder, ekibimiz onay için seninle iletişime geçsin.",
-location:"KONUM",working_hours:"ÇALIŞMA SAATLERİ",form_name:"ADIN",form_phone:"TELEFON NUMARASI",form_treatment:"UYGULAMA",form_duration:"SÜRE",form_date:"TERCİH EDİLEN TARİH",form_time:"TERCİH EDİLEN SAAT",form_notes:"BİLMEMİZ GEREKEN BİR ŞEY VAR MI?",form_submit:"RANDEVU TALEP ET",form_demo:"Bu bir demo formudur. Talebin gerçekte gönderilmedi.",demo_note:"Bu, ZenTR tarafından hazırlanmış konsept bir web sitesidir. Gerçek müşterilerimize işletmelerine özel, sıfırdan tasarlanmış web siteleri sunuyoruz."
+topbar:"İYİ HİSSETMEK İÇİN DAHA ÖZENLİ BİR YAKLAŞIM · PRİŞTİNE",navAbout:"Felsefemiz",navServices:"Uygulamalar",navSpace:"Mekân",navTeam:"Ekibimiz",navContact:"İletişim",navBook:"Seans ayırt ↗",
+heroKicker:"YENİDEN DENGEYE DÖNME SANATI",heroTitle:"Kendine<br><em>geri dön.</em>",heroDesc:"Daha sakin bir lüks anlayışı. Özenle tasarlanmış vücut terapileri, ritüeller ve kendinle yeniden bağ kurabileceğin özel bir alan.",heroButton:"Uygulamaları keşfet",heroLink:"SŌMA'yı keşfet",stamp:"DUR<br>YENİLEN<br>CANLAN",heroImageNote:"NEFES ALABİLECEĞİN BİR ALAN — PRİŞTİNE",heroBottomLeft:"BEDEN · ZİHİN · DENGE",heroBottomRight:"YENİDEN TASARLANAN KENDİNE ZAMAN",
+introTag:"FARKLI BİR TEMPO",introTitle:"İyi hissetmek<br>bir hedef değil.<br><em>Bir alışkanlık.</em>",introText1:"Hayat bizden çok şey bekliyor. SŌMA'da kendine bakmanın başka bir görev gibi değil, eve dönmek gibi hissettirmesi gerektiğine inanıyoruz.",introText2:"Her uygulama nasıl hissettiğine, bedeninin ihtiyaçlarına ve kendine nadiren ayırabildiğin dinlenme zamanına göre şekillenir.",introFoot:"YAKLAŞIMIMIZ BASİT",introFoot2:"Daha az gürültü. Daha çok farkındalık.",
+photoCaption:"HER DETAYDA ÖZEN",philTag:"SŌMA FELSEFESİ",philTitle:"Yüzeyin<br><em>ötesine geçen bakım.</em>",philText:"Uzman elleri, sakin bir ortamı ve kişiye özel yaklaşımı bir araya getiriyoruz. Aceleye getirilmiş randevular yok. Herkese aynı ritüel yok. Sana göre tasarlanmış özenli bakım var.",principle1:"Dayatılmayan, kişiselleştirilmiş bakım",principle2:"Daha yavaş ve bilinçli bir tempo",principle3:"İnsani dokunuşla uzmanlık",
+servicesTag:"UYGULAMA MENÜSÜ",servicesTitle:"Kendi<br><em>dinginliğini seç.</em>",servicesIntro:"Her seans bir sohbetle başlar. Bugün neye ihtiyacın varsa ona yer açarız.",s1:"Signature Masaj",s1d:"Gerginliği azaltmak ve dengeyi geri kazandırmak için kişiye özel tam vücut masajı.",s2:"Derin Doku Masajı",s2d:"Derin kas gerginlikleri için odaklı basınç ve kontrollü teknikler.",s3:"Aroma Ritüeli",s3d:"Aromatik yağlar ve akıcı masaj hareketleriyle duyusal bir deneyim.",s4:"Sıcak Taş Terapisi",s4d:"Derin rahatlamayı destekleyen sıcak taşlar ve nazik basınç.",s5:"Recovery Seansı",s5d:"Aktif bedenler ve yoğun rutinler için yenileyici bakım.",priceNote:"ÖRNEK DEMO FİYATLARIDIR · GERÇEK HİZMET VE FİYATLAR DEĞİŞEBİLİR",
+spaceTag:"MEKÂN",spaceTitle:"Dış dünyanın<br><em>sesini azaltmak için.</em>",spaceText:"Sıcak dokular, doğal malzemeler ve özenli detaylar. Dikkatini bırakabileceğin daha yumuşak bir ortam.",spaceCaption1:"01 / UYGULAMA ODASI",spaceCaption2:"02 / RİTÜEL",spaceCaption3:"03 / DETAYLAR",spaceBottom1:"BAŞTAN SONA ÖZENLE TASARLANMIŞ BİR ALAN",spaceBottom2:"SŌMA / PRİŞTİNE",
+teamTag:"DENEYİMİN ARDINDAKİ İNSANLAR",teamTitle:"Doğru eller.<br><em>İşini bilen insanlar.</em>",teamIntro:"Özenli bir deneyim, onu yaratan insanlarla başlar. SŌMA ritüellerinin arkasındaki ekiple tanış.",role1:"Baş Terapist",role1d:"Kişiye özel vücut terapisi ve yenilenme",role2:"Masaj Terapisti",role2d:"Rahatlama ve aroma ritüelleri",role3:"Vücut Terapisi Uzmanı",role3d:"Derin doku ve aktif toparlanma",
+quote:"Dinlenmeyi hak etmek zorunda değilsin. Sadece kendine bunun için alan açmalısın.",quoteBy:"SŌMA YAKLAŞIMI",
+bookTag:"KENDİNE ZAMAN AYIR",bookTitle:"Kendine ayırdığın<br>zaman <em>burada.</em>",bookText:"Nasıl bir deneyim aradığını bize anlat. Ekibimiz sana uygun seansı bulmana yardımcı olsun.",addressLabel:"KONUM",hoursLabel:"ÇALIŞMA SAATLERİ",phoneLabel:"TELEFON",formTitle:"Seans talebi oluştur",labelName:"ADINIZ",labelPhone:"TELEFON NUMARASI",labelTreatment:"TERCİH EDİLEN UYGULAMA",choose:"Bir uygulama seçin",labelDate:"TERCİH EDİLEN TARİH",labelTime:"TERCİH EDİLEN SAAT",labelMessage:"BİLMEMİZ GEREKEN BİR ŞEY VAR MI?",submit:"Randevu talebi gönder",formNote:"Demo formudur — gerçek randevu oluşturulmaz.",formSuccess:"Bu bir demo formudur. Gerçek bir randevu gönderilmedi.",
+footerDesc:"Vücut bakımı, yenilenme ve günlük iyi oluş için özenli bir yaklaşım.",footerExplore:"KEŞFET",footerVisit:"BİZİ BULUN",footerSocial:"BİZİ TAKİP EDİN",rights:"TÜM HAKLARI SAKLIDIR.",powered:"KONSEPT WEB SİTESİ — POWERED BY ZenTR",demoNotice:"BU, ZenTR STUDIO TARAFINDAN HAZIRLANAN BİR TASARIM KONSEPTİDİR · GERÇEK MÜŞTERİ SİTELERİ HER İŞLETMEYE ÖZEL SIFIRDAN TASARLANIR."
 },
 sr:{
-announcement:"MIRNIJE MESTO · DUBLJI DAH · BOLJI TI",
-nav_treatments:"Tretmani",nav_ritual:"Iskustvo",nav_team:"Tim",nav_space:"Prostor",nav_book:"Zakaži termin",
-hero_kicker:"TRENUTAK DA SE VRATIŠ SEBI",hero_text:"Prostor osmišljen da uspori tempo. Ostavi buku napolju i posveti sebi vreme koje zaslužuješ.",hero_button:"REZERVIŠI SVOJ TRENUTAK",hero_link:"ISTRAŽI TRETMANE",hero_caption:"Prostor za disanje.",
-intro_quote:"„Umetnost nečinjenja, na najlepši način.”",
-treat_kicker:"01 / NAŠI TRETMANI",treat_title:"Vreme stvoreno<br><em>za tebe.</em>",treat_desc:"Od dubokog opuštanja do oporavka mišića. Izaberi iskustvo koje odgovara tvojim potrebama.",treat_image_caption:"TRENUTAK POTPUNOG MIRA",
-t1:"Relaksaciona masaža",t1d:"Blag pritisak · Opuštanje celog tela",t2:"Dubinska masaža",t2d:"Ciljani pritisak · Oslobađanje napetosti mišića",t3:"Ritual toplim kamenjem",t3d:"Toplo kamenje · Duboka udobnost",t4:"Aromaterapija",t4d:"Eterična ulja · Senzorno opuštanje",t5:"Opuštanje leđa i vrata",t5d:"Ciljana nega · Svakodnevna napetost",
-ritual_kicker:"02 / STILL ISKUSTVO",ritual_title:"Više od<br><em>masaže.</em>",ritual_desc:"Svaki detalj osmišljen je da stvori mirno, lično iskustvo bez žurbe.",r1:"Ostavi brige pred vratima.",r1d:"Topla dobrodošlica, opuštajući čaj i nekoliko minuta da se prilagodiš prostoru.",r2:"Pronađi svoj ritam.",r2d:"Terapeut prilagođava tretman tvojim željama i potrebama.",r3:"Ponesi mir sa sobom.",r3d:"Završi bez žurbe i vrati se danu sa više mira.",
-team_kicker:"03 / PAŽLJIVE RUKE",team_title:"Upoznaj svoje<br><em>terapeute.</em>",team_desc:"Tim posvećen tvom blagostanju, sa pažljivim pristupom i fokusom na detalje.",p1:"RELAKSACIJA I WELLNESS",p2:"DUBINSKA MASAŽA",p3:"AROMATERAPIJA",
-quote:"Ne moraš da zaslužiš odmor. Zaslužuješ ga jednostavno zato što si ovde.",
-space_kicker:"04 / PROSTOR",space_title:"Mesto za<br><em>predah.</em>",space_desc:"Prirodni tonovi, meko svetlo i atmosfera stvorena da se odvojiš od svakodnevnog ritma.",
-booking_kicker:"05 / TVOJE VREME POČINJE OVDE",booking_title:"Napravi prostor<br><em>za sebe.</em>",booking_desc:"Rezerviši svoj trenutak mira. Pošalji zahtev i naš tim će te kontaktirati radi potvrde.",
-location:"LOKACIJA",working_hours:"RADNO VREME",form_name:"TVOJE IME",form_phone:"BROJ TELEFONA",form_treatment:"TRETMAN",form_duration:"TRAJANJE",form_date:"ŽELJENI DATUM",form_time:"ŽELJENO VREME",form_notes:"DA LI TREBA NEŠTO DA ZNAMO?",form_submit:"ZATRAŽI TERMIN",form_demo:"Ovo je demo formular. Zahtev nije stvarno poslat.",demo_note:"Ovo je konceptualni sajt koji je izradio ZenTR. Svaki stvarni klijent dobija jedinstven sajt dizajniran od nule za svoje poslovanje."
+topbar:"PROMIŠLJENIJI NAČIN DA SE OSEĆATE DOBRO · PRIŠTINA",navAbout:"Naša filozofija",navServices:"Tretmani",navSpace:"Prostor",navTeam:"Naš tim",navContact:"Kontakt",navBook:"Zakažite termin ↗",
+heroKicker:"UMETNOST NOVOG POČETKA",heroTitle:"Vratite se<br><em>sebi.</em>",heroDesc:"Tiša vrsta luksuza. Pažljivo osmišljeni tretmani tela, rituali i prostor za ponovno povezivanje sa sobom.",heroButton:"Istražite tretmane",heroLink:"Otkrijte SŌMA",stamp:"PAUZA<br>RESET<br>OBNOVA",heroImageNote:"PROSTOR ZA PREDah — PRIŠTINA",heroBottomLeft:"TELO · UM · RAVNOTEŽA",heroBottomRight:"VAŠE VREME, NOVA PERSPEKTIVA",
+introTag:"DRUGAČIJI RITAM",introTitle:"Dobrobit nije<br>odredište.<br><em>To je praksa.</em>",introText1:"Život mnogo traži od nas. U SŌMA verujemo da briga o sebi treba da bude poput povratka kući, a ne još jedna obaveza.",introText2:"Svaki tretman prilagođavamo tome kako se osećate, potrebama vašeg tela i odmoru za koji retko pronalazite vreme.",introFoot:"NAŠ PRISTUP JE JEDNOSTAVAN",introFoot2:"Manje buke. Više prisutnosti.",
+photoCaption:"PAŽNJA U SVAKOM DETALJU",philTag:"SŌMA FILOZOFIJA",philTitle:"Nega koja ide<br><em>ispod površine.</em>",philText:"Spajamo stručne terapeute, mirno okruženje i individualan pristup. Bez žurbe. Bez istih rituala za svakoga. Samo pažljivo osmišljena nega za vas.",principle1:"Personalizovano, nikada nametnuto",principle2:"Sporiji i pažljiviji ritam",principle3:"Stručnost uz ljudski pristup",
+servicesTag:"MENI TRETMANA",servicesTitle:"Izaberite svoj<br><em>trenutak mira.</em>",servicesIntro:"Svaka sesija počinje razgovorom. Pravimo prostor za ono što vam je danas potrebno.",s1:"Signature masaža",s1d:"Prilagođen tretman celog tela za oslobađanje napetosti i vraćanje ravnoteže.",s2:"Dubinska masaža",s2d:"Usmeren pritisak i tehnike za dublju mišićnu napetost.",s3:"Aroma ritual",s3d:"Senzorno iskustvo uz aromatična ulja i nežne pokrete masaže.",s4:"Terapija toplim kamenjem",s4d:"Toplo kamenje i blag pritisak za duboku relaksaciju.",s5:"Recovery tretman",s5d:"Regenerativni tretman za aktivna tela i intenzivnu svakodnevicu.",priceNote:"OKVIRNE CENE KONCEPTA · KONAČNE USLUGE I CENE MOGU SE RAZLIKOVATI",
+spaceTag:"AMBIJENT",spaceTitle:"Osmišljeno da<br><em>spoljašnji svet utihne.</em>",spaceText:"Topli materijali, prirodne teksture i pažljivo odabrani detalji. Ambijent u kojem možete da usporite.",spaceCaption1:"01 / SALA ZA TRETMANE",spaceCaption2:"02 / RITUAL",spaceCaption3:"03 / DETALJI",spaceBottom1:"PAŽLJIVO OSMIŠLJEN PROSTOR OD POČETKA DO KRAJA",spaceBottom2:"SŌMA / PRIŠTINA",
+teamTag:"LJUDI IZA NAŠEG RADA",teamTitle:"Prave ruke.<br><em>Posvećeni ljudi.</em>",teamIntro:"Dobro iskustvo počinje ljudima koji ga stvaraju. Upoznajte tim iza svakog SŌMA rituala.",role1:"Glavni terapeut",role1d:"Individualni tretmani i oporavak",role2:"Maser terapeut",role2d:"Relaksacija i aroma rituali",role3:"Specijalista za telo",role3d:"Dubinska masaža i oporavak",
+quote:"Ne morate da zaslužite odmor. Potrebno je samo da napravite prostor za njega.",quoteBy:"SŌMA PRISTUP",
+bookTag:"NAPRAVITE VREME ZA SEBE",bookTitle:"Vaše vreme<br>počinje <em>ovde.</em>",bookText:"Recite nam šta tražite. Naš tim će vam pomoći da pronađete tretman koji vam odgovara.",addressLabel:"LOKACIJA",hoursLabel:"RADNO VREME",phoneLabel:"TELEFON",formTitle:"Zatražite termin",labelName:"VAŠE IME",labelPhone:"BROJ TELEFONA",labelTreatment:"ŽELJENI TRETMAN",choose:"Izaberite tretman",labelDate:"ŽELJENI DATUM",labelTime:"ŽELJENO VREME",labelMessage:"DA LI TREBA NEŠTO DA ZNAMO?",submit:"Pošaljite zahtev",formNote:"Demo formular — termin neće biti stvarno zakazan.",formSuccess:"Ovo je demo formular. Termin nije stvarno zakazan.",
+footerDesc:"Promišljen pristup tretmanima tela, oporavku i svakodnevnom blagostanju.",footerExplore:"ISTRAŽITE",footerVisit:"PRONAĐITE NAS",footerSocial:"PRATITE NAS",rights:"SVA PRAVA ZADRŽANA.",powered:"KONCEPT SAJT — POWERED BY ZenTR",demoNotice:"OVO JE DIZAJNERSKI KONCEPT ZenTR STUDIJA · SAJTOVI ZA STVARNE KLIJENTE DIZAJNIRAJU SE OD NULE, ZA SVAKI BIZNIS."
 },
 ru:{
-announcement:"ТИШЕ МЕСТО · ГЛУБОКИЙ ВДОХ · ЛУЧШАЯ ВЕРСИЯ ТЕБЯ",
-nav_treatments:"Процедуры",nav_ritual:"Опыт",nav_team:"Команда",nav_space:"Пространство",nav_book:"Записаться",
-hero_kicker:"МОМЕНТ, ЧТОБЫ ВЕРНУТЬСЯ К СЕБЕ",hero_text:"Пространство, созданное для замедления ритма. Оставь шум снаружи и удели себе время, которого ты заслуживаешь.",hero_button:"ЗАБРОНИРОВАТЬ МОМЕНТ",hero_link:"ПОСМОТРЕТЬ ПРОЦЕДУРЫ",hero_caption:"Пространство, чтобы дышать.",
-intro_quote:"«Искусство ничего не делать — красиво.»",
-treat_kicker:"01 / НАШИ ПРОЦЕДУРЫ",treat_title:"Время, созданное<br><em>для тебя.</em>",treat_desc:"От глубокого расслабления до восстановления мышц. Выбери процедуру, которая подходит именно тебе.",treat_image_caption:"МОМЕНТ ПОЛНОГО СПОКОЙСТВИЯ",
-t1:"Расслабляющий массаж",t1d:"Мягкое давление · Расслабление всего тела",t2:"Глубокий массаж",t2d:"Целенаправленное давление · Снятие мышечного напряжения",t3:"Ритуал с горячими камнями",t3d:"Тёплые камни · Глубокий комфорт",t4:"Ароматерапия",t4d:"Эфирные масла · Сенсорное расслабление",t5:"Массаж спины и шеи",t5d:"Целенаправленный уход · Повседневное напряжение",
-ritual_kicker:"02 / ОПЫТ STILL",ritual_title:"Больше, чем<br><em>массаж.</em>",ritual_desc:"Каждая деталь продумана для спокойного, личного отдыха без спешки.",r1:"Оставь заботы за дверью.",r1d:"Тёплый приём, расслабляющий чай и несколько минут, чтобы освоиться.",r2:"Найди свой ритм.",r2d:"Специалист адаптирует процедуру под твои предпочтения и потребности.",r3:"Забери спокойствие с собой.",r3d:"Заверши отдых без спешки и возвращайся к своему дню в гармонии.",
-team_kicker:"03 / ЗАБОТЛИВЫЕ РУКИ",team_title:"Познакомься с<br><em>мастерами.</em>",team_desc:"Команда, которая заботится о твоём самочувствии, уделяя внимание каждому нюансу.",p1:"РЕЛАКСАЦИЯ И WELLNESS",p2:"ГЛУБОКИЙ МАССАЖ",p3:"АРОМАТЕРАПИЯ",
-quote:"Не нужно заслуживать отдых. Ты достоин его просто потому, что ты здесь.",
-space_kicker:"04 / ПРОСТРАНСТВО",space_title:"Место, чтобы<br><em>выдохнуть.</em>",space_desc:"Природные оттенки, мягкий свет и атмосфера, созданная для отдыха от повседневного ритма.",
-booking_kicker:"05 / ТВОЁ ВРЕМЯ НАЧИНАЕТСЯ ЗДЕСЬ",booking_title:"Найди время<br><em>для себя.</em>",booking_desc:"Забронируй момент спокойствия. Отправь заявку, и наша команда свяжется с тобой для подтверждения.",
-location:"АДРЕС",working_hours:"ЧАСЫ РАБОТЫ",form_name:"ТВОЁ ИМЯ",form_phone:"НОМЕР ТЕЛЕФОНА",form_treatment:"ПРОЦЕДУРА",form_duration:"ДЛИТЕЛЬНОСТЬ",form_date:"ЖЕЛАЕМАЯ ДАТА",form_time:"ЖЕЛАЕМОЕ ВРЕМЯ",form_notes:"ЕСТЬ ЛИ ЧТО-ТО, ЧТО НАМ НУЖНО ЗНАТЬ?",form_submit:"ЗАПРОСИТЬ ЗАПИСЬ",form_demo:"Это демонстрационная форма. Заявка не была отправлена.",demo_note:"Это концептуальный сайт, созданный ZenTR. Для каждого реального клиента мы разрабатываем индивидуальный сайт с нуля."
+topbar:"БОЛЕЕ ОСОЗНАННЫЙ ПОДХОД К ХОРОШЕМУ САМОЧУВСТВИЮ · ПРИШТИНА",navAbout:"Наша философия",navServices:"Процедуры",navSpace:"Пространство",navTeam:"Наша команда",navContact:"Контакты",navBook:"Записаться ↗",
+heroKicker:"ИСКУССТВО ПЕРЕЗАГРУЗКИ",heroTitle:"Вернитесь<br><em>к себе.</em>",heroDesc:"Более тихая форма роскоши. Продуманный уход за телом, особые ритуалы и пространство, где можно снова почувствовать связь с собой.",heroButton:"Наши процедуры",heroLink:"Откройте SŌMA",stamp:"ПАУЗА<br>ПЕРЕЗАГРУЗКА<br>ВОССТАНОВЛЕНИЕ",heroImageNote:"ПРОСТРАНСТВО ДЛЯ ВДОХА — ПРИШТИНА",heroBottomLeft:"ТЕЛО · РАЗУМ · БАЛАНС",heroBottomRight:"ВАШЕ ВРЕМЯ ПО-НОВОМУ",
+introTag:"ДРУГОЙ РИТМ",introTitle:"Благополучие —<br>не пункт назначения.<br><em>Это практика.</em>",introText1:"Жизнь многого от нас требует. В SŌMA мы верим, что забота о себе должна ощущаться не как ещё одна задача, а как возвращение домой.",introText2:"Каждая процедура учитывает ваше состояние, потребности тела и отдых, на который редко хватает времени.",introFoot:"НАШ ПОДХОД ПРОСТ",introFoot2:"Меньше шума. Больше присутствия.",
+photoCaption:"ВНИМАНИЕ К КАЖДОЙ ДЕТАЛИ",philTag:"ФИЛОСОФИЯ SŌMA",philTitle:"Забота, которая<br><em>глубже поверхности.</em>",philText:"Мы объединяем мастерство специалистов, спокойную атмосферу и индивидуальный подход. Без спешки. Без одинаковых ритуалов для всех. Только продуманная забота о вас.",principle1:"Индивидуально, а не по шаблону",principle2:"Более спокойный и осознанный ритм",principle3:"Профессионализм с человеческим теплом",
+servicesTag:"МЕНЮ ПРОЦЕДУР",servicesTitle:"Выберите свой<br><em>момент тишины.</em>",servicesIntro:"Каждый сеанс начинается с разговора. Мы создаём пространство для того, что вам нужно сегодня.",s1:"Фирменный массаж",s1d:"Индивидуальный массаж всего тела для снятия напряжения и восстановления баланса.",s2:"Глубокотканный массаж",s2d:"Точечное давление и специальные техники для глубокого мышечного напряжения.",s3:"Арома-ритуал",s3d:"Чувственный опыт с ароматическими маслами и плавными движениями массажа.",s4:"Терапия горячими камнями",s4d:"Тёплые камни и мягкое давление для глубокого расслабления.",s5:"Восстановительный сеанс",s5d:"Восстанавливающая процедура для активного тела и насыщенного ритма жизни.",priceNote:"ОРИЕНТИРОВОЧНЫЕ ЦЕНЫ КОНЦЕПТА · ФИНАЛЬНЫЕ УСЛУГИ И ЦЕНЫ МОГУТ ОТЛИЧАТЬСЯ",
+spaceTag:"АТМОСФЕРА",spaceTitle:"Создано, чтобы<br><em>внешний мир затих.</em>",spaceText:"Тёплые фактуры, натуральные материалы и продуманные детали. Пространство, в котором можно замедлиться.",spaceCaption1:"01 / КАБИНЕТ ПРОЦЕДУР",spaceCaption2:"02 / РИТУАЛ",spaceCaption3:"03 / ДЕТАЛИ",spaceBottom1:"ПРОДУМАННОЕ ПРОСТРАНСТВО ОТ НАЧАЛА ДО КОНЦА",spaceBottom2:"SŌMA / ПРИШТИНА",
+teamTag:"ЛЮДИ, СОЗДАЮЩИЕ НАШУ ПРАКТИКУ",teamTitle:"Уверенные руки.<br><em>Внимательные люди.</em>",teamIntro:"Продуманный опыт начинается с людей, которые его создают. Познакомьтесь с командой SŌMA.",role1:"Ведущий терапевт",role1d:"Индивидуальный уход и восстановление",role2:"Массажист",role2d:"Расслабление и арома-ритуалы",role3:"Специалист по телу",role3d:"Глубокий массаж и восстановление",
+quote:"Не нужно заслуживать отдых. Нужно лишь найти для него место.",quoteBy:"ПОДХОД SŌMA",
+bookTag:"НАЙДИТЕ ВРЕМЯ ДЛЯ СЕБЯ",bookTitle:"Ваше время<br>начинается <em>здесь.</em>",bookText:"Расскажите, что вы ищете. Наша команда поможет подобрать подходящий сеанс.",addressLabel:"АДРЕС",hoursLabel:"ЧАСЫ РАБОТЫ",phoneLabel:"ТЕЛЕФОН",formTitle:"Запросить сеанс",labelName:"ВАШЕ ИМЯ",labelPhone:"НОМЕР ТЕЛЕФОНА",labelTreatment:"ПРЕДПОЧТИТАЕМАЯ ПРОЦЕДУРА",choose:"Выберите процедуру",labelDate:"ЖЕЛАЕМАЯ ДАТА",labelTime:"ЖЕЛАЕМОЕ ВРЕМЯ",labelMessage:"ЕСТЬ ЛИ ЧТО-ТО ЕЩЁ?",submit:"Отправить запрос",formNote:"Демонстрационная форма — реальная запись не выполняется.",formSuccess:"Это демонстрационная форма. Реальная запись не отправлена.",
+footerDesc:"Осознанный подход к уходу за телом, восстановлению и повседневному благополучию.",footerExplore:"РАЗДЕЛЫ",footerVisit:"МЫ ЗДЕСЬ",footerSocial:"СОЦСЕТИ",rights:"ВСЕ ПРАВА ЗАЩИЩЕНЫ.",powered:"КОНЦЕПТ САЙТА — POWERED BY ZenTR",demoNotice:"ЭТО ДИЗАЙН-КОНЦЕПТ ОТ ZenTR STUDIO · САЙТЫ ДЛЯ РЕАЛЬНЫХ КЛИЕНТОВ СОЗДАЮТСЯ С НУЛЯ ДЛЯ КАЖДОГО БИЗНЕСА."
 }
 };
 
@@ -463,30 +515,31 @@ function setLanguage(lang){
  const dict=translations[lang]||translations.sq;
  document.documentElement.lang=lang;
  document.querySelectorAll("[data-i18n]").forEach(el=>{
-  const value=dict[el.dataset.i18n];
-  if(value!==undefined)el.innerHTML=value;
+  const key=el.dataset.i18n;
+  if(dict[key]!==undefined)el.textContent=dict[key];
+ });
+ document.querySelectorAll("[data-html]").forEach(el=>{
+  const key=el.dataset.html;
+  if(dict[key]!==undefined)el.innerHTML=dict[key];
  });
  languageSelect.value=lang;
- try{localStorage.setItem("stillLanguage",lang)}catch(e){}
+ try{localStorage.setItem("soma-language",lang)}catch(e){}
 }
 let saved="sq";
-try{saved=localStorage.getItem("stillLanguage")||"sq"}catch(e){}
-setLanguage(translations[saved]?saved:"sq");
+try{saved=localStorage.getItem("soma-language")||"sq"}catch(e){}
+setLanguage(saved);
 languageSelect.addEventListener("change",e=>setLanguage(e.target.value));
 
-document.getElementById("menuBtn").addEventListener("click",()=>{
- document.getElementById("navlinks").classList.toggle("open");
+const menuToggle=document.getElementById("menuToggle");
+const navLinks=document.getElementById("navLinks");
+menuToggle.addEventListener("click",()=>{
+ const open=navLinks.classList.toggle("open");
+ menuToggle.textContent=open?"×":"☰";
 });
-document.querySelectorAll(".navlinks a").forEach(link=>{
- link.addEventListener("click",()=>document.getElementById("navlinks").classList.remove("open"));
-});
-
-document.getElementById("bookingForm").addEventListener("submit",e=>{
- e.preventDefault();
- const message=document.getElementById("formMessage");
- message.textContent=translations[languageSelect.value].form_demo;
- message.style.display="block";
-});
+navLinks.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{
+ navLinks.classList.remove("open");
+ menuToggle.textContent="☰";
+}));
 
 const observer=new IntersectionObserver(entries=>{
  entries.forEach(entry=>{
@@ -498,13 +551,16 @@ const observer=new IntersectionObserver(entries=>{
 },{threshold:.12});
 document.querySelectorAll(".reveal").forEach(el=>observer.observe(el));
 
-/* Prevent broken remote image icons if a photo source is unavailable. */
-document.querySelectorAll("img").forEach(img=>{
- img.addEventListener("error",()=>{
-  img.style.display="none";
-  img.parentElement.classList.add("image-fallback");
-  img.parentElement.style.background="linear-gradient(145deg,#c4c4b2,#858b78)";
- });
+const dateInput=document.getElementById("date");
+const today=new Date();
+const localDate=new Date(today.getTime()-today.getTimezoneOffset()*60000).toISOString().split("T")[0];
+dateInput.min=localDate;
+
+document.getElementById("bookingForm").addEventListener("submit",e=>{
+ e.preventDefault();
+ const dict=translations[languageSelect.value]||translations.sq;
+ document.getElementById("formMessage").textContent=dict.formSuccess;
+ document.getElementById("formMessage").scrollIntoView({behavior:"smooth",block:"nearest"});
 });
 </script>
 </body>
