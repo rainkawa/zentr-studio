@@ -445,5 +445,12 @@
     "a14": "ZenTR Studio bashkëpunon me biznese dhe profesionistë të pavarur në të gjithë Ballkanin.",
     "q15": "Si mund të diskutoj një projekt?",
     "a15": "Na kontaktoni përmes WhatsApp ose Instagram. Kërkesat për projekte trajtohen përmes WhatsApp."
+  },
+  "accessibility": {
+    "skipToContent": "Kalo te përmbajtja kryesore",
+    "openNavigation": "Hap navigimin",
+    "closeNavigation": "Mbyll navigimin",
+    "chooseLanguage": "Zgjidh gjuhën",
+    "mainNavigation": "Navigimi kryesor"
   }
 }

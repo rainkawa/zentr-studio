@@ -445,5 +445,12 @@
     "a14": "ZenTR Studio, Balkanlar genelindeki işletmeler ve bağımsız profesyonellerle çalışır.",
     "q15": "Projem hakkında nasıl görüşebilirim?",
     "a15": "WhatsApp veya Instagram üzerinden ulaşabilirsiniz. Proje talepleri WhatsApp üzerinden alınır."
+  },
+  "accessibility": {
+    "skipToContent": "Ana içeriğe geç",
+    "openNavigation": "Menüyü aç",
+    "closeNavigation": "Menüyü kapat",
+    "chooseLanguage": "Dil seç",
+    "mainNavigation": "Ana navigasyon"
   }
 }

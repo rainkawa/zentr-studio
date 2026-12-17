@@ -447,6 +447,58 @@ img{display:block;width:100%;height:100%;object-fit:cover}
 <div class="demo-ribbon" data-i18n="demoNotice">THIS IS A DESIGN CONCEPT BY ZenTR STUDIO · REAL CLIENT WEBSITES ARE CREATED FROM SCRATCH, FOR EACH BUSINESS.</div>
 
 <script>
+function safeTranslatedFragment(source) {
+  const parser = new DOMParser();
+  const parsed = parser.parseFromString(String(source), "text/html");
+  const fragment = document.createDocumentFragment();
+  const allowed = new Set(["BR", "SPAN", "STRONG", "EM"]);
+
+  function copyNode(node, parent) {
+    if (node.nodeType === Node.TEXT_NODE) {
+      parent.appendChild(document.createTextNode(node.nodeValue || ""));
+      return;
+    }
+
+    if (node.nodeType !== Node.ELEMENT_NODE) return;
+
+    const tag = node.tagName.toUpperCase();
+
+    if (!allowed.has(tag)) {
+      Array.from(node.childNodes).forEach(child => copyNode(child, parent));
+      return;
+    }
+
+    const clean = document.createElement(tag.toLowerCase());
+
+    if (tag !== "BR") {
+      Array.from(node.childNodes).forEach(child => copyNode(child, clean));
+    }
+
+    parent.appendChild(clean);
+  }
+
+  Array.from(parsed.body.childNodes).forEach(node => copyNode(node, fragment));
+  return fragment;
+}
+
+function safeStorageGet(key, fallback = null) {
+  try {
+    const value = window.localStorage.getItem(key);
+    return value === null ? fallback : value;
+  } catch (_) {
+    return fallback;
+  }
+}
+
+function safeStorageSet(key, value) {
+  try {
+    window.localStorage.setItem(key, value);
+    return true;
+  } catch (_) {
+    return false;
+  }
+}
+
 const translations={
 sq:{
 topbar:"NJË MËNYRË MË E KUJDESSHME PËR T'U NDJERË MIRË · PRISHTINË",
@@ -521,13 +573,13 @@ function setLanguage(lang){
  });
  document.querySelectorAll("[data-html]").forEach(el=>{
   const key=el.dataset.html;
-  if(dict[key]!==undefined)el.innerHTML=dict[key];
+  if(dict[key]!==undefined)el.replaceChildren(safeTranslatedFragment(dict[key]));
  });
  languageSelect.value=lang;
- try{localStorage.setItem("soma-language",lang)}catch(e){}
+ try{safeStorageSet("soma-language",lang)}catch(e){}
 }
 let saved="sq";
-try{saved=localStorage.getItem("soma-language")||"sq"}catch(e){}
+try{saved=safeStorageGet("soma-language")||"sq"}catch(e){}
 setLanguage(saved);
 languageSelect.addEventListener("change",e=>setLanguage(e.target.value));
 

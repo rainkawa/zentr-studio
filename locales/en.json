@@ -445,5 +445,12 @@
     "a14": "ZenTR Studio works with businesses and independent professionals across the Balkans.",
     "q15": "How can I discuss a project?",
     "a15": "Contact us through WhatsApp or Instagram. Project requests are handled through WhatsApp."
+  },
+  "accessibility": {
+    "skipToContent": "Skip to main content",
+    "openNavigation": "Open navigation",
+    "closeNavigation": "Close navigation",
+    "chooseLanguage": "Choose language",
+    "mainNavigation": "Main navigation"
   }
 }

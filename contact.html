@@ -46,6 +46,7 @@
 </style>
 </head>
 <body id="top">
+<a class="skip-link" href="#main-content" data-i18n="accessibility.skipToContent">Skip to main content</a>
 <header class="header">
 <a class="logo" href="index.html">ZenTR<span>.</span></a>
 <button class="menu-toggle" type="button" aria-label="Open navigation" aria-controls="site-navigation" aria-expanded="false"><span></span><span></span><span></span></button>
@@ -58,17 +59,17 @@
 </nav>
 <div class="header-actions">
 <div class="language-menu">
-<button id="language-button" type="button" aria-label="Choose language">🇦🇱</button>
-<div id="language-options" class="language-options">
-<button type="button" data-lang="sq">🇦🇱 Shqip</button>
-<button type="button" data-lang="en">🇬🇧 English</button>
-<button type="button" data-lang="tr">🇹🇷 Türkçe</button>
-<button type="button" data-lang="sr">🇷🇸 Српски</button>
-<button type="button" data-lang="ru">🇷🇺 Русский</button>
+<button id="language-button" type="button" aria-label="Choose language" aria-controls="language-options" aria-haspopup="menu" aria-expanded="false">🇦🇱</button>
+<div id="language-options" class="language-options" role="menu" aria-label="Choose language" hidden="hidden">
+<button type="button" data-lang="sq" role="menuitem" tabindex="-1">🇦🇱 Shqip</button>
+<button type="button" data-lang="en" role="menuitem" tabindex="-1">🇬🇧 English</button>
+<button type="button" data-lang="tr" role="menuitem" tabindex="-1">🇹🇷 Türkçe</button>
+<button type="button" data-lang="sr" role="menuitem" tabindex="-1">🇷🇸 Српски</button>
+<button type="button" data-lang="ru" role="menuitem" tabindex="-1">🇷🇺 Русский</button>
 </div></div>
 <a class="nav-button" href="contact.html" data-i18n="nav.contactPage">Contact</a>
 </div></header>
-<main>
+<main id="main-content" tabindex="-1">
 
 <section class="page-hero">
 <div class="eyebrow" data-i18n="contact.kicker">GET IN TOUCH</div>
@@ -92,7 +93,7 @@
 <div class="contact-links">
 <a href="https://wa.me/38349317381" target="_blank" rel="noopener noreferrer"><strong data-i18n="contact.whatsapp">WhatsApp</strong><span>+383 49 317 381</span></a>
 <a href="https://instagram.com/mertx.rat" target="_blank" rel="noopener noreferrer"><strong data-i18n="contact.instagram">Instagram</strong><span>@mertx.rat</span></a>
-<a href="mailto:info@zentrstudio.com"><strong>Email</strong><span>info@zentrstudio.com</span></a>
+<div class="contact-link-disabled"><strong>Email</strong><span>info@zentrstudio.com</span></div>
 </div>
 <p class="contact-note" data-i18n="contact.emailNote">Email contact will be activated when the domain goes live.</p>
 <p class="contact-note" data-i18n="contact.office">No walk-in office. Contact us online.</p>

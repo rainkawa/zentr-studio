@@ -493,6 +493,58 @@ img{display:block;width:100%;object-fit:cover}
 </footer>
 
 <script>
+function safeTranslatedFragment(source) {
+  const parser = new DOMParser();
+  const parsed = parser.parseFromString(String(source), "text/html");
+  const fragment = document.createDocumentFragment();
+  const allowed = new Set(["BR", "SPAN", "STRONG", "EM"]);
+
+  function copyNode(node, parent) {
+    if (node.nodeType === Node.TEXT_NODE) {
+      parent.appendChild(document.createTextNode(node.nodeValue || ""));
+      return;
+    }
+
+    if (node.nodeType !== Node.ELEMENT_NODE) return;
+
+    const tag = node.tagName.toUpperCase();
+
+    if (!allowed.has(tag)) {
+      Array.from(node.childNodes).forEach(child => copyNode(child, parent));
+      return;
+    }
+
+    const clean = document.createElement(tag.toLowerCase());
+
+    if (tag !== "BR") {
+      Array.from(node.childNodes).forEach(child => copyNode(child, clean));
+    }
+
+    parent.appendChild(clean);
+  }
+
+  Array.from(parsed.body.childNodes).forEach(node => copyNode(node, fragment));
+  return fragment;
+}
+
+function safeStorageGet(key, fallback = null) {
+  try {
+    const value = window.localStorage.getItem(key);
+    return value === null ? fallback : value;
+  } catch (_) {
+    return fallback;
+  }
+}
+
+function safeStorageSet(key, value) {
+  try {
+    window.localStorage.setItem(key, value);
+    return true;
+  } catch (_) {
+    return false;
+  }
+}
+
 (() => {
 "use strict";
 
@@ -694,7 +746,7 @@ function setLanguage(lang){
  });
  document.querySelectorAll("[data-i18n-html]").forEach(el=>{
   const value=get(data,el.dataset.i18nHtml);
-  if(typeof value==="string")el.innerHTML=value;
+  if(typeof value==="string")el.replaceChildren(safeTranslatedFragment(value));
  });
  document.querySelectorAll("[data-i18n-placeholder]").forEach(el=>{
   const value=get(data,el.dataset.i18nPlaceholder);
@@ -713,7 +765,7 @@ function setLanguage(lang){
   ru:"CASA OLIVA — Ресторан"
  }[lang];
 
- try{localStorage.setItem("nova-language",lang)}catch(e){}
+ try{safeStorageSet("nova-language",lang)}catch(e){}
  renderMenu(currentCategory);
 }
 
@@ -778,7 +830,7 @@ document.getElementById("year").textContent=new Date().getFullYear();
 
 let initial="sq";
 try{
- const saved=localStorage.getItem("nova-language");
+ const saved=safeStorageGet("nova-language");
  if(languages.includes(saved))initial=saved;
 }catch(e){}
 setLanguage(initial);

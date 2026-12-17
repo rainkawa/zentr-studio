@@ -836,6 +836,7 @@
 
 <body id="top" class="demos-page">
 
+<a class="skip-link" href="#main-content" data-i18n="accessibility.skipToContent">Skip to main content</a>
 <header class="header">
   <a class="logo" href="index.html">ZenTR<span>.</span></a>
 
@@ -847,7 +848,7 @@
   </button>
 
   <nav class="primary-nav" id="site-navigation" aria-label="Main navigation">
-    <a href="demos.html" data-i18n="nav.demos">Demos</a>
+    <a href="demos.html" data-i18n="nav.demos" aria-current="page">Demos</a>
     <a href="services.html" data-i18n="nav.services">Services</a>
     <a href="pricing.html" data-i18n="nav.pricing">Pricing</a>
   <a href="about.html" data-i18n="nav.about">About</a>
@@ -857,13 +858,13 @@
 
   <div class="header-actions">
     <div class="language-menu">
-      <button id="language-button" type="button" aria-label="Choose language">🇦🇱</button>
-      <div id="language-options" class="language-options">
-        <button type="button" data-lang="sq">🇦🇱 Shqip</button>
-        <button type="button" data-lang="en">🇬🇧 English</button>
-        <button type="button" data-lang="tr">🇹🇷 Türkçe</button>
-        <button type="button" data-lang="sr">🇷🇸 Српски</button>
-        <button type="button" data-lang="ru">🇷🇺 Русский</button>
+      <button id="language-button" type="button" aria-label="Choose language" aria-controls="language-options" aria-haspopup="menu" aria-expanded="false">🇦🇱</button>
+      <div id="language-options" class="language-options" role="menu" aria-label="Choose language" hidden="hidden">
+        <button type="button" data-lang="sq" role="menuitem" tabindex="-1">🇦🇱 Shqip</button>
+        <button type="button" data-lang="en" role="menuitem" tabindex="-1">🇬🇧 English</button>
+        <button type="button" data-lang="tr" role="menuitem" tabindex="-1">🇹🇷 Türkçe</button>
+        <button type="button" data-lang="sr" role="menuitem" tabindex="-1">🇷🇸 Српски</button>
+        <button type="button" data-lang="ru" role="menuitem" tabindex="-1">🇷🇺 Русский</button>
       </div>
     </div>
     <a class="nav-button" href="https://wa.me/38349317381"
@@ -873,7 +874,7 @@
   </div>
 </header>
 
-<main>
+<main id="main-content" tabindex="-1">
 
   <!-- HERO -->
 
