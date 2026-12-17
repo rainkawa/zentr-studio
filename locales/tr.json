@@ -3,7 +3,10 @@
     "demos": "Örnek Tasarımlar",
     "services": "Hizmetler",
     "pricing": "Fiyatlar",
-    "contact": "İletişime geç ↗"
+    "contact": "İletişime geç ↗",
+    "about": "Hakkımızda",
+    "faq": "SSS",
+    "contactPage": "İletişim"
   },
   "hero": {
     "eyebrow": "WEB TASARIM STÜDYOSU · ZENTR",
@@ -66,10 +69,24 @@
   },
   "contact": {
     "eyebrow": "BİRLİKTE ÇALIŞALIM",
-    "title": "Yeni web siteniz<br>burada başlıyor.",
+    "title": "Projenizi konuşalım.",
     "description": "Bize işletmenizden bahsedin. Size en uygun tasarımı bulmanıza yardımcı olalım.",
     "button": "WhatsApp üzerinden iletişim ↗",
-    "note": "ZENTR · TÜM İŞLETMELERLE ÇALIŞIYORUZ"
+    "note": "ZENTR · TÜM İŞLETMELERLE ÇALIŞIYORUZ",
+    "kicker": "İLETİŞİME GEÇİN",
+    "intro": "Ne geliştirmek istediğinizi anlatın. Size WhatsApp üzerinden dönüş yapalım.",
+    "name": "Ad soyad",
+    "email": "E-posta adresi",
+    "subject": "Konu",
+    "message": "Mesajınız",
+    "send": "WhatsApp'a devam et",
+    "whatsapp": "WhatsApp",
+    "instagram": "Instagram",
+    "emailNote": "E-posta iletişimi domain aktif olduğunda kullanılabilir olacak.",
+    "formNote": "Bu form mesajınızı WhatsApp'ta açar. Başvurular kaydedilmez veya e-posta ile gönderilmez.",
+    "office": "Fiziksel müşteri kabul ofisimiz yoktur. Online iletişim kurabilirsiniz.",
+    "validation": "Lütfen tüm alanları geçerli bir e-posta adresiyle doldurun.",
+    "success": "Mesajınız WhatsApp'ta açılıyor."
   },
   "footer": {
     "copyright": "© 2026 ZenTR Studio. Tüm hakları saklıdır.",
@@ -331,6 +348,68 @@
     "demos": [
       "Web Sitesi Tasarım Örnekleri | ZenTR Studio",
       "Restoran, berber, kafe ve yerel işletmeler için web sitesi tasarım örneklerini keşfedin."
+    ],
+    "about": [
+      "ZenTR Studio Hakkında | Dijital Tasarım ve Geliştirme",
+      "ZenTR Studio'nun yaklaşımını, ekibini ve Balkanlar genelindeki dijital hizmetlerini keşfedin."
+    ],
+    "faq": [
+      "Sıkça Sorulan Sorular | ZenTR Studio",
+      "ZenTR hizmetleri, fiyatlandırma, ödeme, teslimat ve destek hakkında yanıtlar."
+    ],
+    "contact": [
+      "İletişim | ZenTR Studio",
+      "Web tasarım, yazılım geliştirme ve dijital çözümler için ZenTR Studio ile iletişime geçin."
     ]
+  },
+  "about": {
+    "kicker": "ZENTR HAKKINDA",
+    "title": "Dijital fikirler. Amaçla tasarlanır.",
+    "intro": "ZenTR Studio, Balkanlar genelindeki işletmeler ve bağımsız profesyoneller için özel dijital deneyimler geliştirir.",
+    "storyTitle": "Geçmişi olan bir isim. Hedefi olan bir stüdyo.",
+    "story": "ZenTR adı ilk kez 2016 yılında oyun geliştirme alanında bir proje adı olarak kullanıldı. Zaman içinde aynı yazılım ekibi bu yaratıcı ve teknik altyapıyı daha kapsamlı bir dijital stüdyoya dönüştürdü. Bugün ZenTR; web tasarımı, yazılım geliştirme ve dijital marka kimliğini bir araya getiriyor.",
+    "approachTitle": "Hazır şablon yok. Gereksiz karmaşa yok.",
+    "approach": "Her proje işletmenin, müşterilerinin ve hedeflerinin ihtiyaçlarına göre tasarlanır. Açık iletişim, şeffaf fiyatlandırma, nitelikli tasarım ve işlevsel teknolojiye odaklanırız.",
+    "servicesTitle": "Neler yapıyoruz",
+    "services": "Web tasarımı ve geliştirme|E-ticaret çözümleri|Rezervasyon ve randevu sistemleri|İşletme yönetim sistemleri|Özel yazılım geliştirme|Marka kimliği tasarımı|SEO ve dijital görünürlük|Web sitesi bakım ve teknik destek",
+    "founderTitle": "Yaratıcı ve teknik yönetim",
+    "founder": "Mert (Rainkawa) Yüksel — ZenTR Studio kurucusu. Stüdyonun yaratıcı ve teknik yönetiminden sorumludur.",
+    "delivery": "Projeler, gerekli içerik ve başlangıç materyalleri müşteriden teslim alındıktan sonra en geç 1 hafta içinde tamamlanır.",
+    "cta": "Aklınızda bir proje mi var?"
+  },
+  "faq": {
+    "kicker": "YARDIM VE BİLGİ",
+    "title": "Sıkça sorulan sorular",
+    "intro": "Hizmetlerimiz, fiyatlarımız ve çalışma sürecimiz hakkında net yanıtlar.",
+    "q1": "ZenTR hangi hizmetleri sunuyor?",
+    "a1": "Kurumsal web siteleri, online mağazalar, rezervasyon sistemleri, işletme yönetim sistemleri, özel yazılım ve marka kimliği tasarlıyoruz. SEO, bakım ve teknik destek de sunuyoruz.",
+    "q2": "Web siteleri hazır şablonlarla mı hazırlanıyor?",
+    "a2": "Hayır. Her proje ilgili işletmeye özel tasarlanır ve geliştirilir. Genel kullanıma yönelik hazır şablonları yeniden satmıyoruz.",
+    "q3": "119 € web sitesi paketine neler dahil?",
+    "a3": "Özel tasarım, mobil uyumluluk, Arnavutça ve İngilizce dilleri, SEO altyapısı, WhatsApp entegrasyonu, iletişim bilgileri, Google Maps ve ilk yıl domain, hosting, SSL ve teknik destek dahildir.",
+    "q4": "269 € online mağaza paketine neler dahil?",
+    "a4": "Ürün ekleme ve düzenleme, kategoriler, ürün sayfaları, sepet, sipariş yönetimi, WhatsApp siparişi, online kart ödeme entegrasyonu, stok takibi ve yönetim paneli dahildir. İlk yıl domain, hosting, SSL ve teknik destek de dahildir. Ödeme sağlayıcısının komisyonları ve hesap koşulları müşteriye aittir.",
+    "q5": "Ek özelliklerin fiyatı nedir?",
+    "a5": "Rezervasyon sistemi tek seferlik 19 €'dur. WhatsApp sipariş entegrasyonu tek seferlik 9 €'dur. WhatsApp siparişi online mağaza paketinde ücretsizdir. Diğer özellikler ayrıca fiyatlandırılır.",
+    "q6": "Ödeme nasıl yapılıyor?",
+    "a6": "Banka havalesi ve Priştine içinde nakit ödeme kabul ediyoruz. Ödeme %30 başlangıçta, %70 teslimatta yapılır. Başlangıç ödemesi iade edilmez.",
+    "q7": "Teslimat süresi ne zaman başlar?",
+    "a7": "Çalışma, %30 ön ödeme alındığında ve gerekli tüm materyaller teslim edildiğinde başlar. Bu tarihten itibaren en geç bir hafta içinde teslim edilir.",
+    "q8": "Web sitesi metinlerini ve fotoğrafları kim sağlar?",
+    "a8": "Web sitesi metinlerini ZenTR hazırlar. İşletme fotoğraflarını müşteri sağlar veya talep edilirse uygun stok fotoğraflar kullanılabilir.",
+    "q9": "Hangi diller pakete dahil?",
+    "a9": "Standart paket Arnavutça ve İngilizceyi içerir. Diğer diller ek ücretle eklenebilir. ZenTR'nin kendi sitesi Arnavutça, İngilizce, Türkçe, Sırpça ve Rusça dillerindedir.",
+    "q10": "İlk yıldan sonra ne olur?",
+    "a10": "İlk yıl domain, hosting, SSL ve teknik destek dahildir. İkinci yıldan itibaren domain ve hosting yenileme ücretlerini müşteri öder. İlk yıldan sonraki teknik destek ihtiyaç halinde ayrıca ücretlendirilir.",
+    "q11": "İlk yıl teknik destek neleri kapsar?",
+    "a11": "Teknik hataların giderilmesi, sitenin erişilebilirliği ve çalışmasıyla ilgili sorunlar, temel güvenlik kontrolleri ve küçük teknik düzenlemeler dahildir. Yeni özellikler ve büyük tasarım değişiklikleri dahil değildir.",
+    "q12": "Değişiklik talep edebilir miyim?",
+    "a12": "Üzerinde anlaşılan proje kapsamındaki değişiklikler dahildir. Yeni özellikler, ek sistemler veya kapsam dışı işler başlamadan önce ayrıca fiyatlandırılır.",
+    "q13": "Online kart ödemesi nasıl çalışır?",
+    "a13": "Seçilen ödeme sağlayıcısını entegre ederiz. Sağlayıcı komisyonları, işlem ücretleri ve hesap gereklilikleri müşteriye aittir.",
+    "q14": "ZenTR hangi bölgede hizmet veriyor?",
+    "a14": "ZenTR Studio, Balkanlar genelindeki işletmeler ve bağımsız profesyonellerle çalışır.",
+    "q15": "Projem hakkında nasıl görüşebilirim?",
+    "a15": "WhatsApp veya Instagram üzerinden ulaşabilirsiniz. Proje talepleri WhatsApp üzerinden alınır."
   }
 }

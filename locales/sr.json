@@ -3,7 +3,10 @@
     "demos": "Primeri dizajna",
     "services": "Usluge",
     "pricing": "Cene",
-    "contact": "Kontaktirajte nas ↗"
+    "contact": "Kontaktirajte nas ↗",
+    "about": "O nama",
+    "faq": "Česta pitanja",
+    "contactPage": "Kontakt"
   },
   "hero": {
     "eyebrow": "STUDIO ZA WEB DIZAJN · ZENTR",
@@ -66,10 +69,24 @@
   },
   "contact": {
     "eyebrow": "HAJDE DA SARAĐUJEMO",
-    "title": "Vaš novi sajt<br>počinje ovde.",
+    "title": "Razgovarajmo o vašem projektu.",
     "description": "Recite nam nešto o svom poslovanju. Pomoći ćemo vam da pronađete dizajn koji vam najviše odgovara.",
     "button": "Kontakt putem WhatsApp-a ↗",
-    "note": "ZENTR · SARAĐUJEMO SA SVIM VRSTAMA BIZNISA"
+    "note": "ZENTR · SARAĐUJEMO SA SVIM VRSTAMA BIZNISA",
+    "kicker": "KONTAKT",
+    "intro": "Recite nam šta želite da izgradite. Odgovorićemo vam putem WhatsApp-a.",
+    "name": "Ime i prezime",
+    "email": "Email adresa",
+    "subject": "Tema",
+    "message": "Vaša poruka",
+    "send": "Nastavite na WhatsApp",
+    "whatsapp": "WhatsApp",
+    "instagram": "Instagram",
+    "emailNote": "Email kontakt biće aktiviran kada domen bude aktivan.",
+    "formNote": "Ovaj obrazac otvara WhatsApp sa vašom porukom. Prijave se ne čuvaju niti šalju emailom.",
+    "office": "Nemamo fizičku kancelariju za prijem. Kontaktirajte nas online.",
+    "validation": "Popunite sva polja i unesite ispravnu email adresu.",
+    "success": "WhatsApp se otvara sa vašom porukom."
   },
   "footer": {
     "copyright": "© 2026 ZenTR Studio. Sva prava zadržana.",
@@ -331,6 +348,68 @@
     "demos": [
       "Primeri Dizajna Sajtova | ZenTR Studio",
       "Pogledajte primere sajtova za restorane, berbernice, kafiće i lokalne firme."
+    ],
+    "about": [
+      "O ZenTR Studio | Digitalni dizajn i razvoj",
+      "Upoznajte ZenTR Studio, naš pristup i digitalne usluge širom Balkana."
+    ],
+    "faq": [
+      "Česta pitanja | ZenTR Studio",
+      "Odgovori o uslugama, cenama, plaćanju, isporuci i podršci ZenTR studija."
+    ],
+    "contact": [
+      "Kontakt | ZenTR Studio",
+      "Kontaktirajte ZenTR Studio za web dizajn, razvoj softvera i digitalna rešenja."
     ]
+  },
+  "about": {
+    "kicker": "O ZENTR",
+    "title": "Digitalne ideje. Sa jasnom svrhom.",
+    "intro": "ZenTR Studio kreira prilagođena digitalna iskustva za preduzeća i nezavisne profesionalce širom Balkana.",
+    "storyTitle": "Ime sa istorijom. Studio sa pravcem.",
+    "story": "ZenTR se prvi put pojavio kao naziv projekta u razvoju video-igara 2016. godine. Vremenom je isti softverski tim proširio tu kreativnu i tehničku osnovu u širi digitalni studio. Danas ZenTR objedinjuje web dizajn, razvoj softvera i digitalni identitet brenda.",
+    "approachTitle": "Bez generičkih šablona. Bez nepotrebne složenosti.",
+    "approach": "Svaki projekat se oblikuje prema poslovanju, njegovim klijentima i ciljevima. Fokusiramo se na jasnu komunikaciju, transparentne cene, promišljen dizajn i praktičnu tehnologiju.",
+    "servicesTitle": "Čime se bavimo",
+    "services": "Dizajn i razvoj web sajtova|E-commerce rešenja|Sistemi za rezervacije i zakazivanje|Sistemi za upravljanje poslovanjem|Razvoj prilagođenog softvera|Dizajn identiteta brenda|SEO i digitalna vidljivost|Održavanje sajtova i tehnička podrška",
+    "founderTitle": "Kreativno i tehničko vođstvo",
+    "founder": "Mert (Rainkawa) Yüksel — osnivač ZenTR Studio. Zadužen za kreativno i tehničko usmeravanje studija.",
+    "delivery": "Projekti se završavaju u roku od najviše jedne nedelje nakon što klijent dostavi sav potreban sadržaj i početne materijale.",
+    "cta": "Imate projekat na umu?"
+  },
+  "faq": {
+    "kicker": "POMOĆ I INFORMACIJE",
+    "title": "Često postavljana pitanja",
+    "intro": "Jasni odgovori o uslugama, cenama i načinu rada.",
+    "q1": "Koje usluge ZenTR pruža?",
+    "a1": "Dizajniramo poslovne sajtove, online prodavnice, sisteme za rezervacije, poslovne sisteme, prilagođeni softver i identitete brendova. Pružamo i SEO, održavanje i tehničku podršku.",
+    "q2": "Da li su sajtovi napravljeni od gotovih šablona?",
+    "a2": "Ne. Svaki projekat se dizajnira i razvija prema konkretnom poslovanju. Ne preprodajemo generičke gotove šablone.",
+    "q3": "Šta uključuje paket sajta od 119 €?",
+    "a3": "Prilagođeni dizajn, responzivan prikaz, albanski i engleski jezik, SEO osnove, WhatsApp integraciju, kontakt podatke, Google Maps i prvu godinu domena, hostinga, SSL-a i tehničke podrške.",
+    "q4": "Šta uključuje online prodavnica od 269 €?",
+    "a4": "Dodavanje i uređivanje proizvoda, kategorije, stranice proizvoda, korpu, upravljanje porudžbinama, WhatsApp poručivanje, integraciju kartičnog plaćanja, praćenje zaliha i administrativni panel. Uključena je prva godina domena, hostinga, SSL-a i tehničke podrške. Naknade i uslovi pružaoca plaćanja su odgovornost klijenta.",
+    "q5": "Koliko koštaju dodatne funkcije?",
+    "a5": "Sistem za rezervacije je jednokratno 19 €. WhatsApp integracija za porudžbine je jednokratno 9 €. WhatsApp poručivanje je već uključeno bez dodatne naknade u paketu online prodavnice. Ostale funkcije se posebno naplaćuju.",
+    "q6": "Kako funkcioniše plaćanje?",
+    "a6": "Prihvatamo bankovni transfer i gotovinu u Prištini. Plaćanje je 30% unapred i 70% po isporuci. Avans se ne vraća.",
+    "q7": "Kada počinje rok isporuke?",
+    "a7": "Rad počinje nakon prijema avansa od 30% i svih potrebnih materijala. Isporuka je u roku od najviše jedne nedelje od tog trenutka.",
+    "q8": "Ko obezbeđuje tekstove i fotografije?",
+    "a8": "ZenTR priprema tekstove sajta. Klijent dostavlja fotografije poslovanja ili, na zahtev, možemo koristiti odgovarajuće stock fotografije.",
+    "q9": "Koji jezici su uključeni?",
+    "a9": "Standardni paket uključuje albanski i engleski. Dodatni jezici se naplaćuju posebno. ZenTR sajt je dostupan na albanskom, engleskom, turskom, srpskom i ruskom.",
+    "q10": "Šta se dešava nakon prve godine?",
+    "a10": "Prva godina domena, hostinga, SSL-a i tehničke podrške je uključena. Od druge godine klijent plaća obnovu domena i hostinga. Tehnička podrška nakon prve godine se naplaćuje po potrebi.",
+    "q11": "Šta pokriva tehnička podrška tokom prve godine?",
+    "a11": "Obuhvata tehničke greške, dostupnost i rad sajta, osnovne bezbednosne provere i manje tehničke izmene. Nove funkcije i velike dizajnerske izmene nisu uključene.",
+    "q12": "Mogu li da tražim izmene?",
+    "a12": "Izmene u okviru dogovorenog obima projekta su uključene. Nove funkcije, dodatni sistemi i rad van dogovorenog obima posebno se naplaćuju uz prethodnu potvrdu.",
+    "q13": "Kako funkcioniše online plaćanje karticom?",
+    "a13": "Integrisaćemo izabranog pružaoca plaćanja. Provizije, transakcione naknade i uslovi naloga su odgovornost klijenta.",
+    "q14": "Gde ZenTR pruža usluge?",
+    "a14": "ZenTR Studio sarađuje sa preduzećima i nezavisnim profesionalcima širom Balkana.",
+    "q15": "Kako mogu da razgovaram o projektu?",
+    "a15": "Kontaktirajte nas putem WhatsApp-a ili Instagrama. Zahtevi za projekte obrađuju se putem WhatsApp-a."
   }
 }

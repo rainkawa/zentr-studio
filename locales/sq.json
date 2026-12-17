@@ -3,7 +3,10 @@
     "demos": "Dizajnet",
     "services": "Shërbimet",
     "pricing": "Çmimet",
-    "contact": "Na kontaktoni ↗"
+    "contact": "Na kontaktoni ↗",
+    "about": "Rreth nesh",
+    "faq": "Pyetje",
+    "contactPage": "Kontakt"
   },
   "hero": {
     "eyebrow": "STUDIO E DIZAJNIT TË FAQEVE · ZENTR",
@@ -66,10 +69,24 @@
   },
   "contact": {
     "eyebrow": "LE TË PUNOJMË SË BASHKU",
-    "title": "Uebfaqja juaj e re<br>fillon këtu.",
+    "title": "Le të flasim për projektin tuaj.",
     "description": "Na tregoni për biznesin tuaj. Ne do t'ju ndihmojmë të gjeni dizajnin më të përshtatshëm.",
     "button": "Na kontaktoni në WhatsApp ↗",
-    "note": "ZENTR · PUNOJMË ME BIZNESE TË TË GJITHA LLOJEVE"
+    "note": "ZENTR · PUNOJMË ME BIZNESE TË TË GJITHA LLOJEVE",
+    "kicker": "NA KONTAKTONI",
+    "intro": "Na tregoni çfarë dëshironi të ndërtoni. Do t'ju përgjigjemi përmes WhatsApp.",
+    "name": "Emri i plotë",
+    "email": "Adresa e emailit",
+    "subject": "Subjekti",
+    "message": "Mesazhi juaj",
+    "send": "Vazhdoni në WhatsApp",
+    "whatsapp": "WhatsApp",
+    "instagram": "Instagram",
+    "emailNote": "Kontakti me email aktivizohet kur domeni të jetë funksional.",
+    "formNote": "Ky formular hap WhatsApp me mesazhin tuaj. Të dhënat nuk ruhen dhe nuk dërgohen me email.",
+    "office": "Nuk kemi zyrë për pritje. Na kontaktoni online.",
+    "validation": "Plotësoni të gjitha fushat dhe vendosni një email të vlefshëm.",
+    "success": "WhatsApp po hapet me mesazhin tuaj."
   },
   "footer": {
     "copyright": "© 2026 ZenTR Studio. Të gjitha të drejtat e rezervuara.",
@@ -331,6 +348,68 @@
     "demos": [
       "Shembuj të Web Dizajnit | ZenTR Studio",
       "Shikoni konceptet e website-ve për restorante, berberë, kafene dhe biznese lokale."
+    ],
+    "about": [
+      "Rreth ZenTR Studio | Dizajn dhe Zhvillim Digjital",
+      "Njihuni me ZenTR Studio, ekipin, qasjen dhe shërbimet tona digjitale në Ballkan."
+    ],
+    "faq": [
+      "Pyetje të shpeshta | ZenTR Studio",
+      "Përgjigje për çmimet, shërbimet, pagesat dhe procesin e punës me ZenTR."
+    ],
+    "contact": [
+      "Kontakt | ZenTR Studio",
+      "Kontaktoni ZenTR Studio për web dizajn, zhvillim softueri dhe zgjidhje digjitale."
     ]
+  },
+  "about": {
+    "kicker": "RRETH ZENTR",
+    "title": "Ide digjitale. Të ndërtuara me qëllim.",
+    "intro": "ZenTR Studio krijon përvoja digjitale të personalizuara për biznese dhe profesionistë të pavarur në Ballkan.",
+    "storyTitle": "Një emër me histori. Një studio me drejtim.",
+    "story": "ZenTR u shfaq për herë të parë si emër projekti në zhvillimin e lojërave në vitin 2016. Me kalimin e kohës, i njëjti ekip softuerik e zgjeroi këtë bazë krijuese dhe teknike në një studio më të gjerë digjitale. Sot ZenTR bashkon dizajnin e faqeve, zhvillimin e softuerit dhe identitetin digjital të markës.",
+    "approachTitle": "Pa shabllone gjenerike. Pa kompleksitet të panevojshëm.",
+    "approach": "Çdo projekt ndërtohet sipas biznesit, klientëve dhe synimeve të tij. Përqendrohemi në komunikim të qartë, çmime transparente, dizajn të menduar dhe teknologji praktike.",
+    "servicesTitle": "Çfarë bëjmë",
+    "services": "Dizajn dhe zhvillim faqesh interneti|Zgjidhje për tregti elektronike|Sisteme rezervimi dhe takimesh|Sisteme menaxhimi biznesi|Zhvillim softueri të personalizuar|Dizajn identiteti të markës|SEO dhe dukshmëri digjitale|Mirëmbajtje dhe mbështetje teknike",
+    "founderTitle": "Drejtimi kreativ dhe teknik",
+    "founder": "Mert (Rainkawa) Yüksel — Themelues i ZenTR Studio. Përgjegjës për drejtimin kreativ dhe teknik të studios.",
+    "delivery": "Projektet përfundojnë brenda maksimumi një jave pasi klienti të ketë dorëzuar të gjithë përmbajtjen dhe materialet fillestare të nevojshme.",
+    "cta": "Keni një projekt në mendje?"
+  },
+  "faq": {
+    "kicker": "NDIHMË DHE INFORMACION",
+    "title": "Pyetje të shpeshta",
+    "intro": "Përgjigje të qarta për shërbimet, çmimet dhe procesin tonë.",
+    "q1": "Çfarë shërbimesh ofron ZenTR?",
+    "a1": "Ne krijojmë faqe biznesi, dyqane online, sisteme rezervimi, sisteme menaxhimi, softuer të personalizuar dhe identitete markash. Ofrojmë gjithashtu SEO, mirëmbajtje dhe mbështetje teknike.",
+    "q2": "A ndërtohen faqet me shabllone?",
+    "a2": "Jo. Çdo projekt projektohet dhe zhvillohet sipas biznesit përkatës. Nuk rishesim thjesht shabllone të gatshme gjenerike.",
+    "q3": "Çfarë përfshin paketa e faqes prej 119 €?",
+    "a3": "Dizajn i personalizuar, përshtatje për celularë, gjuhët shqip dhe anglisht, bazat e SEO, integrim WhatsApp, kontaktet, Google Maps dhe viti i parë i domenit, hostimit, SSL-së dhe mbështetjes teknike.",
+    "q4": "Çfarë përfshin dyqani online prej 269 €?",
+    "a4": "Krijim dhe redaktim produktesh, kategori, faqe produktesh, shportë, menaxhim porosish, porosi me WhatsApp, integrim pagese me kartë, ndjekje stoku dhe panel menaxhimi. Përfshihet viti i parë i domenit, hostimit, SSL-së dhe mbështetjes teknike. Tarifat dhe kushtet e ofruesit të pagesave i mbulon klienti.",
+    "q5": "Sa kushtojnë veçoritë shtesë?",
+    "a5": "Sistemi i rezervimeve kushton një herë 19 €. Integrimi i porosive me WhatsApp kushton një herë 9 €. Porositë me WhatsApp përfshihen pa pagesë shtesë në paketën e dyqanit online. Veçoritë e tjera vlerësohen veçmas.",
+    "q6": "Si funksionon pagesa?",
+    "a6": "Pranojmë transfertë bankare dhe pagesë me para në dorë në Prishtinë. Pagesa bëhet 30% paraprakisht dhe 70% në dorëzim. Pagesa paraprake nuk kthehet.",
+    "q7": "Kur fillon afati i dorëzimit?",
+    "a7": "Puna fillon pasi të pranohet pagesa paraprake prej 30% dhe të dorëzohen të gjitha materialet e nevojshme. Dorëzimi bëhet brenda maksimumi një jave nga ai moment.",
+    "q8": "Kush i përgatit tekstet dhe fotografitë?",
+    "a8": "ZenTR përgatit tekstet e faqes. Klienti siguron fotografitë e biznesit ose, me kërkesën e tij, mund të përdorim fotografi të përshtatshme stock.",
+    "q9": "Cilat gjuhë përfshihen?",
+    "a9": "Paketa standarde përfshin shqip dhe anglisht. Gjuhët e tjera shtohen me pagesë. Vetë faqja e ZenTR është në shqip, anglisht, turqisht, serbisht dhe rusisht.",
+    "q10": "Çfarë ndodh pas vitit të parë?",
+    "a10": "Viti i parë i domenit, hostimit, SSL-së dhe mbështetjes teknike përfshihet. Nga viti i dytë, klienti paguan rinovimin e domenit dhe hostimit. Mbështetja teknike pas vitit të parë tarifohet veçmas sipas nevojës.",
+    "q11": "Çfarë përfshin mbështetja teknike e vitit të parë?",
+    "a11": "Përfshin rregullimin e gabimeve teknike, problemet e qasjes dhe funksionimit të faqes, kontrolle bazë sigurie dhe përshtatje të vogla teknike. Veçoritë e reja dhe ndryshimet e mëdha të dizajnit nuk përfshihen.",
+    "q12": "A mund të kërkoj ndryshime?",
+    "a12": "Ndryshimet brenda fushës së dakorduar përfshihen. Veçoritë e reja, sistemet shtesë ose puna jashtë fushës së dakorduar mund të kenë pagesë shtesë, e cila konfirmohet para fillimit.",
+    "q13": "Si funksionon pagesa me kartë online?",
+    "a13": "Ne integrojmë ofruesin e zgjedhur të pagesave. Komisionet, tarifat e transaksioneve dhe kushtet e llogarisë i mbulon klienti.",
+    "q14": "Ku punon ZenTR?",
+    "a14": "ZenTR Studio bashkëpunon me biznese dhe profesionistë të pavarur në të gjithë Ballkanin.",
+    "q15": "Si mund të diskutoj një projekt?",
+    "a15": "Na kontaktoni përmes WhatsApp ose Instagram. Kërkesat për projekte trajtohen përmes WhatsApp."
   }
 }

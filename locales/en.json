@@ -3,7 +3,10 @@
     "demos": "Designs",
     "services": "Services",
     "pricing": "Pricing",
-    "contact": "Get in touch ↗"
+    "contact": "Get in touch ↗",
+    "about": "About",
+    "faq": "FAQ",
+    "contactPage": "Contact"
   },
   "hero": {
     "eyebrow": "WEB DESIGN STUDIO · ZENTR",
@@ -66,10 +69,24 @@
   },
   "contact": {
     "eyebrow": "LET'S WORK TOGETHER",
-    "title": "Your new website<br>starts here.",
+    "title": "Let's talk about your project.",
     "description": "Tell us about your business. We'll help you find the design that suits you best.",
     "button": "Contact via WhatsApp ↗",
-    "note": "ZENTR · WE WORK WITH BUSINESSES OF ALL TYPES"
+    "note": "ZENTR · WE WORK WITH BUSINESSES OF ALL TYPES",
+    "kicker": "GET IN TOUCH",
+    "intro": "Tell us what you are building. We will get back to you through WhatsApp.",
+    "name": "Full name",
+    "email": "Email address",
+    "subject": "Subject",
+    "message": "Your message",
+    "send": "Continue to WhatsApp",
+    "whatsapp": "WhatsApp",
+    "instagram": "Instagram",
+    "emailNote": "Email contact will be activated when the domain goes live.",
+    "formNote": "This form opens WhatsApp with your message. It does not store or email submissions.",
+    "office": "No walk-in office. Contact us online.",
+    "validation": "Please complete all fields with a valid email address.",
+    "success": "WhatsApp is opening with your message."
   },
   "footer": {
     "copyright": "© 2026 ZenTR Studio. All rights reserved.",
@@ -331,6 +348,68 @@
     "demos": [
       "Website Design Examples | ZenTR Studio",
       "Explore website design concepts for restaurants, barbershops, cafés and local businesses."
+    ],
+    "about": [
+      "About ZenTR Studio | Digital Design & Development",
+      "Meet ZenTR Studio, our approach, team and digital services across the Balkans."
+    ],
+    "faq": [
+      "Frequently Asked Questions | ZenTR Studio",
+      "Answers about ZenTR services, pricing, payments, delivery and support."
+    ],
+    "contact": [
+      "Contact ZenTR Studio | Start a Project",
+      "Contact ZenTR Studio about web design, software development and digital solutions."
     ]
+  },
+  "about": {
+    "kicker": "ABOUT ZENTR",
+    "title": "Digital ideas. Built with purpose.",
+    "intro": "ZenTR Studio creates custom digital experiences for businesses and independent professionals across the Balkans.",
+    "storyTitle": "A name with a history. A studio with a direction.",
+    "story": "ZenTR first appeared as a project name in game development in 2016. Over time, the same software team expanded that creative and technical foundation into a wider digital studio. Today, ZenTR brings together web design, software development and digital brand identity.",
+    "approachTitle": "No generic templates. No unnecessary complexity.",
+    "approach": "Every project is designed around the business, its customers and its goals. We focus on clear communication, transparent pricing, thoughtful design and practical technology.",
+    "servicesTitle": "What we do",
+    "services": "Website design and development|E-commerce solutions|Booking and appointment systems|Business management systems|Custom software development|Brand identity design|SEO and digital visibility|Website maintenance and technical support",
+    "founderTitle": "Creative and technical direction",
+    "founder": "Mert (Rainkawa) Yüksel — Founder of ZenTR Studio. Responsible for the creative and technical direction of the studio.",
+    "delivery": "Projects are completed within a maximum of one week after all required content and initial materials have been received from the client.",
+    "cta": "Have a project in mind?"
+  },
+  "faq": {
+    "kicker": "HELP & INFORMATION",
+    "title": "Frequently asked questions",
+    "intro": "Straight answers about our services, pricing and process.",
+    "q1": "What services does ZenTR provide?",
+    "a1": "We design and develop business websites, online stores, booking systems, business management systems, custom software and brand identities. We also provide SEO, maintenance and technical support.",
+    "q2": "Are your websites built from templates?",
+    "a2": "No. Each project is designed and developed around the individual business. We do not simply resell generic ready-made templates.",
+    "q3": "What is included in the €119 website package?",
+    "a3": "Custom design, responsive layout, Albanian and English languages, SEO foundations, WhatsApp integration, contact details, Google Maps, and the first year of domain, hosting, SSL and technical support.",
+    "q4": "What is included in the €269 online store?",
+    "a4": "Product creation and editing, categories, product pages, shopping cart, order management, WhatsApp ordering, online card payment integration, stock tracking and a management panel. The first year of domain, hosting, SSL and technical support is included. Payment provider fees and account requirements are the customer's responsibility.",
+    "q5": "How much do additional features cost?",
+    "a5": "The booking system is a one-time €19 add-on. WhatsApp ordering integration is a one-time €9 add-on. WhatsApp ordering is already included at no extra charge in the online store package. Other features are quoted separately.",
+    "q6": "How does payment work?",
+    "a6": "We accept bank transfer and cash payments within Prishtina. The payment schedule is 30% upfront and 70% when the project is delivered. The upfront payment is non-refundable.",
+    "q7": "When does the delivery period begin?",
+    "a7": "Work starts after the 30% upfront payment has been received and all required materials have been supplied. Delivery is within a maximum of one week from that point.",
+    "q8": "Who provides the website text and photos?",
+    "a8": "ZenTR prepares the website text. The client supplies business photos, or we can use suitable stock photography at the client's request.",
+    "q9": "Which languages are included?",
+    "a9": "The standard website package includes Albanian and English. Additional languages can be added for an extra fee. The ZenTR website itself is available in Albanian, English, Turkish, Serbian and Russian.",
+    "q10": "What happens after the first year?",
+    "a10": "The first year of domain, hosting, SSL and technical support is included. From the second year, the customer pays domain and hosting renewal costs. Further technical support is charged separately when needed.",
+    "q11": "What does first-year technical support cover?",
+    "a11": "It covers technical bugs, website availability and operation issues, basic security checks and small technical adjustments. New features and major design changes are not included.",
+    "q12": "Can I request changes?",
+    "a12": "Changes within the agreed project scope are included. New features, additional systems or work outside the agreed scope may require an additional fee, confirmed before work begins.",
+    "q13": "How does online card payment work?",
+    "a13": "We integrate the selected payment provider. Provider commissions, transaction fees and account requirements are the customer's responsibility.",
+    "q14": "Where does ZenTR work?",
+    "a14": "ZenTR Studio works with businesses and independent professionals across the Balkans.",
+    "q15": "How can I discuss a project?",
+    "a15": "Contact us through WhatsApp or Instagram. Project requests are handled through WhatsApp."
   }
 }
