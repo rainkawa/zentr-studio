@@ -1253,3 +1253,269 @@ footer>a:last-child:hover { color:var(--accent); }
   footer { flex-wrap:wrap;padding:25px 6%; }
 }
 
+
+/* =========================================
+   HOMEPAGE VISUAL CONSISTENCY FIX
+   Services page design language
+========================================= */
+
+/* Global readable text */
+body {
+  background: var(--bg);
+  color: var(--text);
+}
+
+h1, h2, h3, h4 {
+  color: var(--text);
+}
+
+/* Header */
+.header {
+  background: #101114;
+}
+
+nav {
+  color: #c4c5c9;
+}
+
+.nav-button {
+  color: var(--text);
+  border-color: var(--border);
+}
+
+.nav-button:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+/* Hero */
+.hero {
+  background:
+    radial-gradient(ellipse at 80% 45%, #a4f06b13, transparent 38%),
+    var(--bg);
+}
+
+.hero h1 {
+  color: var(--text);
+}
+
+.hero-content > p {
+  color: #b6b7bd;
+}
+
+/* FIX: dark text on dark mockup */
+.art-window {
+  background: #191a1f;
+  color: var(--text);
+  border: 1px solid #a4f06b55;
+}
+
+.art-content {
+  color: var(--text);
+  background:
+    radial-gradient(ellipse at 85% 80%, #a4f06b25, transparent 45%),
+    #191a1f;
+}
+
+.art-brand {
+  color: var(--accent);
+}
+
+.art-heading {
+  color: #f5f5f2;
+}
+
+.art-heading em {
+  color: var(--accent);
+}
+
+.art-button {
+  color: var(--accent);
+  border-color: #a4f06b80;
+}
+
+.window-top {
+  background: #191a1f;
+}
+
+.window-top span {
+  color: #b6b7bd;
+}
+
+/* Trust strip */
+.trust-strip {
+  background: #15161a;
+  color: #aeb0b7;
+  border-color: var(--border);
+}
+
+/* Main sections */
+.section {
+  background-color: var(--bg);
+}
+
+.section-head h2,
+.services h2,
+.pricing h2 {
+  color: var(--text);
+}
+
+.section-head p {
+  color: #b0b1b8;
+}
+
+.count {
+  color: var(--accent);
+}
+
+/* Portfolio cards */
+.demo-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.showcase-card {
+  min-width: 0;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  transition: border-color .25s, transform .25s;
+}
+
+.showcase-card:hover {
+  border-color: var(--accent);
+  transform: translateY(-4px);
+}
+
+.showcase-info {
+  background: var(--panel);
+}
+
+.showcase-info h3 {
+  color: var(--text);
+}
+
+.showcase-info p {
+  color: #b0b1b8;
+}
+
+/* Services */
+.services {
+  background: #15161a;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.service-grid article {
+  background: linear-gradient(145deg, #1b1c21, #141519);
+  border: 1px solid var(--border);
+  padding: 28px;
+  min-height: 220px;
+}
+
+.service-grid article:hover {
+  border-color: var(--accent);
+}
+
+.service-grid h3 {
+  color: var(--text);
+}
+
+.service-grid p {
+  color: #b0b1b8;
+}
+
+/* Pricing */
+.pricing {
+  background: var(--bg);
+}
+
+.price-card {
+  background:
+    radial-gradient(ellipse at 0 0, #a4f06b0d, transparent 50%),
+    #191a1f;
+  border: 1px solid #a4f06b65;
+  border-radius: 0;
+}
+
+.price-card p,
+.price-card small {
+  color: #b0b1b8;
+}
+
+.price-card li {
+  color: #d0d1d5;
+}
+
+/* Contact: remove old bright-green section */
+.contact {
+  background:
+    radial-gradient(ellipse at 50% 100%, #a4f06b12, transparent 55%),
+    #15161a;
+  color: var(--text);
+  border-top: 1px solid var(--border);
+  text-align: center;
+}
+
+.contact h2 {
+  color: #f5f5f2;
+}
+
+.contact .eyebrow {
+  color: var(--accent);
+}
+
+.contact > p {
+  color: #b6b7bd;
+}
+
+.contact .button.primary {
+  background: var(--accent);
+  color: #101114;
+}
+
+.contact-note {
+  color: #96979f;
+}
+
+/* Footer */
+footer {
+  background: #101114;
+  color: #96979f;
+  border-top: 1px solid var(--border);
+}
+
+footer .logo {
+  color: #f5f5f2;
+}
+
+/* Mobile */
+@media(max-width: 700px) {
+  .demo-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .showcase-preview {
+    height: 230px;
+  }
+
+  .service-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .service-grid article {
+    min-height: 190px;
+  }
+
+  .price-card {
+    padding: 24px;
+  }
+
+  .hero h1 {
+    letter-spacing: -3px;
+  }
+
+  .contact h2 {
+    font-size: 43px;
+  }
+}
+
