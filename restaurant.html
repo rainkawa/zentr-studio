@@ -3,213 +3,269 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#f7f5ef">
-<meta name="description" content="CASA OLIVA — Restaurant demo website by ZenTR Studio.">
+<meta name="theme-color" content="#171d17">
+<meta name="description" content="CASA OLIVA — A modern Mediterranean dining experience.">
 <title>CASA OLIVA — Restaurant</title>
-<link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+<link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
 
 <style>
 :root{
-  --paper:#f7f5ef;
-  --white:#fffefa;
-  --ink:#252a20;
-  --muted:#77796d;
-  --green:#344b36;
-  --green2:#526b4d;
-  --olive:#a2a77a;
-  --line:#deded2;
-  --rust:#b66b4d;
-  --serif:'Playfair Display',Georgia,serif;
-  --sans:'DM Sans',Arial,sans-serif;
+  --bg:#f3f0e8;
+  --paper:#eae6dc;
+  --dark:#171d17;
+  --dark2:#202920;
+  --green:#667b53;
+  --lime:#c5d09b;
+  --copper:#b77b55;
+  --text:#252a22;
+  --muted:#77796f;
+  --line:#d8d4c9;
+  --white:#faf9f5;
+  --sans:'DM Sans',sans-serif;
+  --display:'Manrope',sans-serif;
+  --serif:'Playfair Display',serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:90px}
-body{background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.6}
+body{font-family:var(--sans);background:var(--bg);color:var(--text);overflow-x:hidden}
 a{color:inherit;text-decoration:none}
-button,input,textarea{font:inherit}
+button,input,select,textarea{font:inherit}
 button{cursor:pointer}
 img{display:block;width:100%;object-fit:cover}
-.container{width:min(1160px,calc(100% - 48px));margin:auto}
-.eyebrow{font-size:10px;letter-spacing:2.5px;font-weight:700;color:var(--rust);text-transform:uppercase}
-.section{padding:110px 0}
-.section-heading{max-width:620px;margin-bottom:48px}
-.section-heading h2{font:500 clamp(38px,5vw,60px)/1.12 var(--serif);margin:14px 0}
-.section-heading p{color:var(--muted);max-width:490px;font-size:14px}
-.top-note{background:var(--green);color:#f7f5ef;text-align:center;padding:8px 15px;font-size:10px;letter-spacing:1.4px}
-.header{height:82px;display:flex;align-items:center;justify-content:space-between;padding:0 max(24px,calc((100% - 1160px)/2));background:rgba(247,245,239,.96);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
-.logo{font:600 26px var(--serif);letter-spacing:-1px}
-.logo span{color:var(--rust)}
-.nav{display:flex;align-items:center;gap:34px}
-.nav a{font-size:12px;color:#55594e;transition:.2s}
-.nav a:hover{color:var(--rust)}
-.header-right{display:flex;align-items:center;gap:20px}
-.nav-cta{background:var(--green);color:white;padding:12px 18px;font-size:11px;letter-spacing:.5px}
-.language-menu{position:relative}
-.language-button{border:1px solid var(--line);background:transparent;padding:9px 11px;font-size:13px;min-width:48px}
-.language-options{display:none;position:absolute;right:0;top:calc(100% + 10px);width:155px;background:var(--white);border:1px solid var(--line);box-shadow:0 12px 35px #00000012;padding:6px;z-index:40}
-.language-options.open{display:block}
-.language-options button{display:block;width:100%;border:0;background:transparent;text-align:left;padding:10px;font-size:12px;color:var(--ink)}
-.language-options button:hover,.language-options button.active{background:#eeeee5}
-.menu-toggle{display:none;background:none;border:0;width:36px;height:36px}
-.menu-toggle span{display:block;height:1px;background:var(--ink);margin:6px 0;width:24px}
-.hero{min-height:650px;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:55px;padding:75px 0 90px}
-.hero-copy{padding:20px 0}
-.hero h1{font:500 clamp(54px,6.5vw,82px)/1.04 var(--serif);letter-spacing:-2px;margin:22px 0}
-.hero h1 em{color:var(--green2);font-weight:400}
-.hero-copy>p{color:var(--muted);font-size:14px;max-width:420px;line-height:1.9}
-.hero-actions{display:flex;align-items:center;gap:25px;margin-top:34px}
-.button{display:inline-flex;align-items:center;justify-content:center;background:var(--green);color:white;padding:15px 23px;font-size:11px;letter-spacing:.8px;border:1px solid var(--green);transition:.25s}
-.button:hover{background:var(--rust);border-color:var(--rust)}
-.text-link{font-size:11px;border-bottom:1px solid var(--ink);padding-bottom:5px}
-.hero-meta{display:flex;gap:28px;margin-top:60px;padding-top:22px;border-top:1px solid var(--line)}
-.hero-meta div{font-size:10px;color:var(--muted);letter-spacing:1px}
-.hero-meta strong{display:block;color:var(--ink);font:500 19px var(--serif);letter-spacing:0;margin-bottom:3px}
-.hero-image{height:540px;position:relative}
-.hero-image img{height:100%}
-.image-label{position:absolute;bottom:22px;left:-28px;background:var(--white);padding:17px 23px;box-shadow:0 8px 30px #00000012}
-.image-label span{display:block;font-size:9px;letter-spacing:2px;color:var(--rust)}
-.image-label strong{font:500 20px var(--serif)}
-.intro{background:var(--green);color:var(--paper);padding:82px 0}
-.intro-grid{display:grid;grid-template-columns:1fr 1.5fr;gap:80px;align-items:center}
-.intro .eyebrow{color:#c6b28a}
-.intro h2{font:500 clamp(34px,4vw,49px)/1.2 var(--serif);max-width:370px}
-.intro p{color:#e0e2d8;font-size:14px;line-height:2;max-width:580px}
-.intro .signature{font:italic 24px var(--serif);color:#d1c49d;margin-top:18px}
-.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:90px;align-items:center}
-.about-image{height:490px}
-.about-image img{height:100%}
-.about-copy h2{font:500 clamp(38px,4.5vw,57px)/1.12 var(--serif);margin:15px 0 22px}
-.about-copy p{font-size:13px;color:var(--muted);line-height:2;margin-bottom:18px}
-.about-points{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:32px}
-.about-point{border-top:1px solid var(--line);padding-top:14px;font-size:11px}
-.about-point strong{display:block;font:500 20px var(--serif);margin-bottom:4px}
-.menu-section{background:#eeeee5}
-.menu-top{display:flex;justify-content:space-between;align-items:end;gap:30px}
-.menu-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:45px}
-.menu-tab{border:1px solid #d1d2c5;background:transparent;padding:10px 16px;font-size:10px;color:#55594e}
-.menu-tab.active,.menu-tab:hover{background:var(--green);border-color:var(--green);color:white}
-.menu-grid{display:grid;grid-template-columns:1fr 1fr;column-gap:60px}
-.menu-item{display:flex;gap:18px;padding:22px 0;border-bottom:1px solid #d8d9ce}
-.menu-item img{width:100px;height:100px;flex-shrink:0}
-.menu-info{flex:1}
-.menu-info h3{font:500 20px var(--serif);margin:4px 0}
-.menu-info p{font-size:11px;color:var(--muted);line-height:1.7}
-.menu-price{font:500 17px var(--serif);color:var(--rust);white-space:nowrap}
-.menu-footnote{font-size:10px;color:var(--muted);margin-top:25px}
-.feature{display:grid;grid-template-columns:1.1fr .9fr;background:var(--green);color:white;min-height:460px}
-.feature-image img{height:100%;min-height:460px}
-.feature-copy{padding:70px clamp(30px,6vw,85px);display:flex;flex-direction:column;justify-content:center}
-.feature-copy .eyebrow{color:#c7b78f}
-.feature-copy h2{font:500 clamp(37px,4vw,53px)/1.15 var(--serif);margin:17px 0}
-.feature-copy p{font-size:13px;line-height:2;color:#e0e2d8}
-.feature-copy .button{align-self:flex-start;margin-top:27px;background:transparent;border-color:#aeb69e}
-.gallery-grid{display:grid;grid-template-columns:1.2fr .8fr .8fr;grid-template-rows:220px 220px;gap:14px}
-.gallery-grid img{height:100%}
-.gallery-grid img:first-child{grid-row:span 2}
-.gallery-grid img:last-child{grid-column:2 / 4}
-.reservation{background:#eeeee5}
-.reservation-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:85px;align-items:start}
-.reservation-copy h2{font:500 clamp(40px,4.5vw,57px)/1.1 var(--serif);margin:15px 0 20px}
-.reservation-copy p{font-size:13px;color:var(--muted);line-height:2}
-.contact-lines{margin-top:35px;display:grid;gap:18px}
-.contact-line{border-top:1px solid var(--line);padding-top:12px}
-.contact-line span{display:block;font-size:9px;letter-spacing:1.5px;color:var(--muted)}
-.contact-line strong{font:500 18px var(--serif)}
-.booking-form{background:var(--white);padding:38px}
-.form-title{font:500 26px var(--serif);margin-bottom:25px}
-.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-.field{display:flex;flex-direction:column;gap:7px}
+::selection{background:var(--lime);color:var(--dark)}
+.container{width:min(1320px,calc(100% - 80px));margin:auto}
+.kicker{font-size:10px;letter-spacing:3px;text-transform:uppercase;font-weight:700}
+.section{padding:125px 0}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:35px;margin-bottom:55px}
+.section-head h2{font:500 clamp(42px,5vw,72px)/1.04 var(--display);letter-spacing:-3px;margin-top:16px}
+.section-head p{max-width:350px;color:var(--muted);font-size:13px;line-height:1.9}
+.eyebrow{color:var(--copper)}
+.button{display:inline-flex;align-items:center;justify-content:center;gap:20px;background:var(--lime);color:var(--dark);padding:17px 23px;font-size:10px;letter-spacing:1.2px;font-weight:700;text-transform:uppercase;border:1px solid var(--lime);transition:.3s}
+.button:hover{background:transparent;color:var(--lime)}
+.button .arrow{font-size:17px;transition:transform .3s}
+.button:hover .arrow{transform:translate(4px,-3px)}
+.button.dark{background:var(--dark);border-color:var(--dark);color:var(--white)}
+.button.dark:hover{background:transparent;color:var(--dark)}
+/* HEADER */
+.header{position:absolute;z-index:50;top:0;left:0;width:100%;height:100px;padding:0 5.5%;display:flex;align-items:center;justify-content:space-between;color:white;border-bottom:1px solid #ffffff24}
+.brand{font:500 27px var(--display);letter-spacing:-1.7px;line-height:1}
+.brand span{color:var(--lime)}
+.brand small{display:block;font:700 8px var(--sans);letter-spacing:4px;margin-top:7px;color:#ffffff9c}
+.nav{display:flex;align-items:center;gap:36px}
+.nav a{font-size:11px;color:#ffffffc9;transition:.2s}
+.nav a:hover{color:var(--lime)}
+.header-actions{display:flex;align-items:center;gap:19px}
+.lang-wrap{position:relative}
+.lang-trigger{background:transparent;color:white;border:1px solid #ffffff50;padding:10px 12px;font-size:12px}
+.lang-list{display:none;position:absolute;top:calc(100% + 12px);right:0;width:155px;background:var(--white);padding:7px;box-shadow:0 15px 45px #0004;color:var(--dark)}
+.lang-list.open{display:block}
+.lang-list button{width:100%;display:block;text-align:left;border:0;background:transparent;padding:11px;font-size:12px;color:var(--dark)}
+.lang-list button:hover,.lang-list button.active{background:#e9eadf}
+.header-book{font-size:10px;letter-spacing:1px;padding:14px 17px;border:1px solid #ffffff75}
+.header-book:hover{background:var(--lime);border-color:var(--lime);color:var(--dark)}
+.menu-toggle{display:none;background:none;border:0;color:white;width:38px}
+.menu-toggle span{display:block;width:25px;height:1px;background:white;margin:7px auto}
+/* HERO */
+.hero{min-height:790px;background:var(--dark);color:white;position:relative;overflow:hidden;display:flex;align-items:center}
+.hero-bg{position:absolute;inset:0;background:linear-gradient(90deg,#111811 0%,#111811ed 32%,#11181180 66%,#11181135 100%),url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=2000&q=90') center/cover}
+.hero-bg:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#111811a8,transparent 40%)}
+.hero-content{position:relative;z-index:2;width:min(1320px,calc(100% - 80px));margin:auto;padding-top:95px}
+.hero-label{display:flex;align-items:center;gap:13px;color:var(--lime);font-size:10px;letter-spacing:3px;text-transform:uppercase}
+.hero-label:before{content:"";width:35px;height:1px;background:var(--lime)}
+.hero h1{font:500 clamp(70px,10vw,142px)/.94 var(--display);letter-spacing:-8px;margin:35px 0 25px;max-width:900px}
+.hero h1 em{font:italic 400 .93em var(--serif);color:var(--lime);letter-spacing:-5px}
+.hero-description{font-size:14px;line-height:1.9;color:#ffffffb8;max-width:430px}
+.hero-actions{display:flex;align-items:center;gap:28px;margin-top:36px}
+.hero-text-link{font-size:11px;color:#ffffffc9;border-bottom:1px solid #ffffff80;padding-bottom:6px}
+.hero-bottom{position:absolute;z-index:2;bottom:35px;left:5.5%;right:5.5%;display:flex;align-items:end;justify-content:space-between}
+.hero-stat{display:flex;gap:42px}
+.hero-stat div{border-left:1px solid #ffffff45;padding-left:15px}
+.hero-stat strong{display:block;font:500 24px var(--display);color:var(--lime)}
+.hero-stat span{font-size:9px;letter-spacing:1.5px;color:#ffffffa0}
+.hero-scroll{font-size:9px;letter-spacing:2px;color:#ffffffa5;writing-mode:vertical-rl}
+/* MARQUEE */
+.marquee{overflow:hidden;background:var(--lime);padding:17px 0;color:var(--dark)}
+.marquee-track{display:flex;width:max-content;animation:marquee 35s linear infinite}
+.marquee-track span{font:500 13px var(--display);letter-spacing:2px;text-transform:uppercase;padding:0 30px}
+.marquee-track b{font-size:15px;color:var(--copper)}
+@keyframes marquee{to{transform:translateX(-50%)}}
+/* STORY */
+.story{display:grid;grid-template-columns:1fr 1fr;gap:100px;align-items:center}
+.story-visual{position:relative;padding:0 50px 45px 0}
+.story-visual img{height:580px}
+.story-stamp{position:absolute;right:0;bottom:0;background:var(--green);color:white;width:180px;height:180px;display:flex;align-items:center;justify-content:center;text-align:center;border:9px solid var(--bg)}
+.story-stamp div{font:italic 23px var(--serif);line-height:1.3}
+.story-stamp span{display:block;font:700 8px var(--sans);letter-spacing:2px;margin-top:9px;color:var(--lime)}
+.story-copy .kicker{color:var(--copper)}
+.story-copy h2{font:500 clamp(42px,5vw,68px)/1.07 var(--display);letter-spacing:-3px;margin:20px 0 25px}
+.story-copy h2 em{font:italic 400 1em var(--serif);color:var(--green)}
+.story-copy p{font-size:13px;line-height:2;color:var(--muted);margin-bottom:17px;max-width:490px}
+.story-link{display:inline-flex;align-items:center;gap:15px;margin-top:18px;font-size:10px;font-weight:700;letter-spacing:1px;border-bottom:1px solid var(--text);padding-bottom:8px}
+/* VALUES */
+.values{background:var(--dark);color:white;padding:75px 0}
+.values-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:50px}
+.value{border-left:1px solid #ffffff30;padding-left:25px}
+.value-number{font:500 13px var(--serif);color:var(--lime)}
+.value h3{font:500 23px var(--display);margin:16px 0 9px}
+.value p{font-size:11px;line-height:1.9;color:#ffffff85;max-width:280px}
+/* MENU */
+.menu-section{background:var(--paper)}
+.menu-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:35px}
+.menu-tab{background:transparent;border:1px solid var(--line);padding:12px 18px;font-size:10px;color:var(--muted);transition:.2s}
+.menu-tab.active,.menu-tab:hover{background:var(--dark);border-color:var(--dark);color:white}
+.menu-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.menu-card{display:grid;grid-template-columns:155px 1fr;background:var(--bg);min-height:155px;transition:transform .3s}
+.menu-card:hover{transform:translateY(-4px)}
+.menu-card img{height:100%;min-height:155px}
+.menu-card-content{padding:22px 20px;display:flex;flex-direction:column;justify-content:center}
+.menu-card-top{display:flex;align-items:start;justify-content:space-between;gap:12px}
+.menu-card h3{font:500 20px var(--serif)}
+.menu-price{font:600 14px var(--display);color:var(--copper);white-space:nowrap}
+.menu-card p{font-size:11px;color:var(--muted);line-height:1.7;margin-top:9px}
+.menu-bottom{display:flex;align-items:center;justify-content:space-between;margin-top:32px;padding-top:20px;border-top:1px solid var(--line)}
+.menu-note{font-size:10px;color:var(--muted)}
+/* FEATURE */
+.experience{min-height:570px;background:var(--dark);color:white;display:grid;grid-template-columns:1fr 1fr}
+.experience-image{min-height:570px;position:relative}
+.experience-image img{height:100%;position:absolute;inset:0}
+.experience-copy{padding:90px clamp(35px,8vw,115px);display:flex;flex-direction:column;justify-content:center}
+.experience-copy .kicker{color:var(--lime)}
+.experience-copy h2{font:500 clamp(43px,5vw,68px)/1.06 var(--display);letter-spacing:-3px;margin:20px 0}
+.experience-copy h2 em{font:italic 400 1em var(--serif);color:var(--lime)}
+.experience-copy p{font-size:13px;color:#ffffffa5;line-height:2;max-width:410px}
+.experience-copy .button{align-self:flex-start;margin-top:32px}
+/* GALLERY */
+.gallery-grid{display:grid;grid-template-columns:1.3fr .8fr .8fr;grid-template-rows:240px 240px;gap:13px}
+.gallery-grid figure{overflow:hidden;position:relative}
+.gallery-grid figure:first-child{grid-row:span 2}
+.gallery-grid figure:last-child{grid-column:2 / 4}
+.gallery-grid img{height:100%;transition:transform .7s}
+.gallery-grid figure:hover img{transform:scale(1.06)}
+/* RESERVATION */
+.reservation{background:var(--green);color:white;padding:110px 0}
+.reservation-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:85px;align-items:start}
+.reservation-copy .kicker{color:var(--lime)}
+.reservation-copy h2{font:500 clamp(48px,5.5vw,75px)/1.03 var(--display);letter-spacing:-4px;margin:22px 0}
+.reservation-copy h2 em{font:italic 400 1em var(--serif);color:var(--lime)}
+.reservation-copy>p{font-size:13px;line-height:2;color:#ffffffb0;max-width:390px}
+.contact-info{margin-top:42px;display:grid;gap:20px}
+.contact-info div{border-top:1px solid #ffffff42;padding-top:13px}
+.contact-info span{display:block;font-size:9px;letter-spacing:2px;color:#ffffff8c;margin-bottom:5px}
+.contact-info strong{font:500 18px var(--serif)}
+.booking-card{background:var(--bg);color:var(--text);padding:40px}
+.booking-card h3{font:500 29px var(--display);letter-spacing:-1px;margin-bottom:8px}
+.booking-card>p{font-size:11px;color:var(--muted);margin-bottom:27px}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:19px}
+.field{display:flex;flex-direction:column;gap:8px}
 .field.full{grid-column:1/-1}
-.field label{font-size:10px;letter-spacing:.7px;color:#66695e}
-.field input,.field textarea,.field select{border:1px solid var(--line);background:transparent;padding:13px;font-size:12px;outline:none;width:100%;color:var(--ink)}
-.field input:focus,.field textarea:focus,.field select:focus{border-color:var(--green)}
-.field textarea{min-height:85px;resize:vertical}
-.booking-form .button{width:100%;margin-top:22px}
-.form-message{font-size:11px;color:var(--green);margin-top:14px;display:none}
-.demo-note{background:#e5e5d9;text-align:center;padding:14px 20px;font-size:10px;color:#626658;letter-spacing:.3px}
-.footer{background:#242c23;color:#f7f5ef;padding:65px 0 25px}
-.footer-top{display:flex;justify-content:space-between;align-items:start;gap:30px;padding-bottom:50px}
-.footer .logo{font-size:30px}
-.footer p{font-size:11px;color:#b8bdaf;max-width:270px;margin-top:12px}
-.footer-links{display:flex;gap:30px;flex-wrap:wrap}
-.footer-links a{font-size:11px;color:#d7d9cf}
-.footer-bottom{border-top:1px solid #465044;padding-top:20px;display:flex;justify-content:space-between;gap:15px;font-size:10px;color:#aeb5a7}
-.footer-bottom a{color:#d8c9a1}
-@media(max-width:900px){
- .header{padding:0 24px}
- .nav{gap:18px}
- .hero{gap:30px;min-height:570px}
- .hero-image{height:460px}
- .intro-grid{gap:35px}
- .about-grid{gap:45px}
+.field label{font-size:9px;letter-spacing:1.4px;color:var(--muted);font-weight:700}
+.field input,.field select,.field textarea{width:100%;border:1px solid var(--line);background:transparent;padding:14px 12px;outline:none;font-size:12px;color:var(--text);border-radius:0}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--green)}
+.field textarea{height:90px;resize:vertical}
+.booking-card .button{width:100%;margin-top:22px}
+.form-message{display:none;color:var(--green);font-size:11px;margin-top:14px;line-height:1.6}
+/* FOOTER */
+.footer{background:var(--dark);color:white;padding:75px 0 25px}
+.footer-main{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:70px;padding-bottom:65px}
+.footer-brand p{font-size:11px;color:#ffffff80;max-width:290px;line-height:1.9;margin-top:20px}
+.footer-col h4{font-size:10px;letter-spacing:2px;color:var(--lime);margin-bottom:20px}
+.footer-col a,.footer-col span{display:block;color:#ffffffa5;font-size:11px;margin:12px 0}
+.footer-bottom{border-top:1px solid #ffffff28;padding-top:22px;display:flex;justify-content:space-between;gap:20px;color:#ffffff75;font-size:10px}
+.footer-bottom a{color:var(--lime)}
+.demo-notice{text-align:center;background:#252e24;color:#ffffffa8;font-size:10px;padding:13px 18px;line-height:1.7}
+/* RESPONSIVE */
+@media(max-width:1000px){
+ .container{width:calc(100% - 50px)}
+ .header{padding:0 25px}
+ .nav{gap:20px}
+ .story{gap:45px}
  .reservation-grid{gap:35px}
+ .experience-copy{padding:65px 40px}
+ .hero h1{letter-spacing:-5px}
 }
-@media(max-width:700px){
- .container{width:calc(100% - 36px)}
- .section{padding:78px 0}
- .top-note{font-size:8px}
- .header{height:70px;padding:0 18px}
+@media(max-width:760px){
+ .container{width:calc(100% - 38px)}
+ .section{padding:85px 0}
+ .header{height:76px;padding:0 19px}
  .menu-toggle{display:block;order:3}
- .header-right{gap:10px;margin-left:auto;margin-right:14px}
- .nav-cta{display:none}
- .nav{display:none;position:absolute;top:70px;left:0;right:0;background:var(--paper);padding:20px 24px 25px;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:20px}
+ .header-actions{margin-left:auto;margin-right:15px;gap:10px}
+ .header-book{display:none}
+ .nav{display:none;position:absolute;top:76px;left:0;right:0;background:var(--dark);padding:25px 25px 30px;flex-direction:column;align-items:flex-start;gap:22px}
  .header.menu-open .nav{display:flex}
- .hero{grid-template-columns:1fr;padding:55px 0 65px;gap:35px}
- .hero h1{font-size:58px}
- .hero-meta{margin-top:40px}
- .hero-image{height:390px;margin-left:15px}
- .image-label{left:-15px}
- .intro-grid,.about-grid,.reservation-grid{grid-template-columns:1fr;gap:30px}
- .intro{padding:65px 0}
- .about-image{height:360px;order:2}
- .menu-top{display:block}
+ .hero{min-height:740px}
+ .hero-content{width:calc(100% - 42px);padding-top:50px}
+ .hero h1{font-size:clamp(61px,12vw,94px);letter-spacing:-5px}
+ .hero-description{font-size:13px;max-width:360px}
+ .hero-bottom{left:22px;right:22px;bottom:25px}
+ .hero-stat{gap:17px}
+ .hero-stat strong{font-size:19px}
+ .hero-stat span{font-size:7px;letter-spacing:1px}
+ .hero-scroll{display:none}
+ .story{grid-template-columns:1fr;gap:45px}
+ .story-visual{padding-right:25px}
+ .story-visual img{height:430px}
+ .story-stamp{width:145px;height:145px}
+ .values-grid{grid-template-columns:1fr;gap:32px}
+ .value{padding:0 0 0 20px}
+ .section-head{display:block}
+ .section-head p{margin-top:20px}
+ .section-head h2{letter-spacing:-2px}
  .menu-grid{grid-template-columns:1fr}
- .menu-tabs{margin-bottom:25px}
- .feature{grid-template-columns:1fr}
- .feature-image img{min-height:280px;height:280px}
- .feature-copy{padding:50px 28px}
- .gallery-grid{grid-template-columns:1fr 1fr;grid-template-rows:180px 180px 180px}
- .gallery-grid img:first-child{grid-row:span 2}
- .gallery-grid img:last-child{grid-column:auto}
- .booking-form{padding:25px 18px}
- .footer-top{flex-direction:column}
- .footer-bottom{flex-direction:column}
+ .experience{grid-template-columns:1fr}
+ .experience-image{min-height:340px}
+ .experience-copy{padding:65px 25px}
+ .gallery-grid{grid-template-columns:1fr 1fr;grid-template-rows:190px 190px 190px}
+ .gallery-grid figure:first-child{grid-row:span 2}
+ .gallery-grid figure:last-child{grid-column:auto}
+ .reservation{padding:80px 0}
+ .reservation-grid{grid-template-columns:1fr;gap:45px}
+ .reservation-copy h2{font-size:58px}
+ .booking-card{padding:28px 20px}
+ .footer-main{grid-template-columns:1fr 1fr;gap:35px}
+ .footer-brand{grid-column:1/-1}
 }
-@media(max-width:420px){
- .hero h1{font-size:49px}
- .hero-actions{gap:15px}
- .hero-meta{gap:15px}
- .hero-meta strong{font-size:16px}
+@media(max-width:440px){
+ .hero{min-height:700px}
+ .hero h1{font-size:57px;letter-spacing:-4px}
+ .hero-actions{gap:17px;flex-wrap:wrap}
+ .hero-stat{gap:11px}
+ .hero-stat div{padding-left:9px}
+ .hero-stat strong{font-size:17px}
+ .hero-stat span{font-size:6px}
+ .menu-card{grid-template-columns:110px 1fr;min-height:130px}
+ .menu-card img{min-height:130px}
+ .menu-card-content{padding:13px}
+ .menu-card h3{font-size:17px}
+ .menu-card p{font-size:10px}
+ .menu-price{font-size:12px}
  .form-grid{grid-template-columns:1fr}
  .field.full{grid-column:auto}
- .menu-item img{width:82px;height:88px}
- .menu-info h3{font-size:17px}
- .menu-price{font-size:15px}
+ .gallery-grid{grid-template-rows:145px 145px 145px}
+ .footer-main{grid-template-columns:1fr 1fr;gap:25px}
+ .footer-bottom{flex-direction:column}
 }
 </style>
 </head>
 
-<body id="top">
+<body>
 
-<div class="top-note" data-i18n="topnote">FRESH INGREDIENTS · LOCAL FLAVOURS · MEMORABLE MOMENTS</div>
+<header class="header" id="header">
+  <a href="#home" class="brand">CASA<span>OLIVA</span><small>MEDITERRANEAN KITCHEN</small></a>
 
-<header class="header">
-  <a href="#top" class="logo">casa <span>oliva.</span></a>
-
-  <nav class="nav" id="site-navigation">
-    <a href="#about" data-i18n="nav.about">Rreth nesh</a>
-    <a href="#menu" data-i18n="nav.menu">Menuja</a>
-    <a href="#gallery" data-i18n="nav.gallery">Galeria</a>
-    <a href="#contact" data-i18n="nav.contact">Kontakti</a>
+  <nav class="nav" id="navigation">
+    <a href="#story" data-i18n="nav.story">HISTORIA JONË</a>
+    <a href="#menu" data-i18n="nav.menu">MENUJA</a>
+    <a href="#gallery" data-i18n="nav.gallery">GALERIA</a>
+    <a href="#contact" data-i18n="nav.contact">KONTAKTI</a>
   </nav>
 
-  <div class="header-right">
-    <div class="language-menu">
-      <button class="language-button" id="language-button" aria-label="Choose language" aria-expanded="false">🇦🇱</button>
-      <div class="language-options" id="language-options">
+  <div class="header-actions">
+    <div class="lang-wrap">
+      <button class="lang-trigger" id="lang-trigger" aria-label="Language" aria-expanded="false">🇦🇱</button>
+      <div class="lang-list" id="lang-list">
         <button data-lang="sq">🇦🇱 Shqip</button>
         <button data-lang="en">🇬🇧 English</button>
         <button data-lang="tr">🇹🇷 Türkçe</button>
@@ -217,197 +273,220 @@ img{display:block;width:100%;object-fit:cover}
         <button data-lang="ru">🇷🇺 Русский</button>
       </div>
     </div>
-    <a href="#reservation" class="nav-cta" data-i18n="nav.book">REZERVO TAVOLINË</a>
+    <a href="#reservation" class="header-book" data-i18n="nav.book">REZERVO TAVOLINË ↗</a>
   </div>
 
-  <button class="menu-toggle" id="menu-toggle" aria-label="Open menu" aria-expanded="false">
+  <button class="menu-toggle" id="menu-toggle" aria-label="Menu" aria-expanded="false">
     <span></span><span></span><span></span>
   </button>
 </header>
 
 <main>
-
-<section class="container hero">
-  <div class="hero-copy">
-    <div class="eyebrow" data-i18n="hero.eyebrow">NJË SHIJE E VEÇANTË</div>
-    <h1 data-i18n-html="hero.title">Food made<br>with <em>love.</em><br>Served with soul.</h1>
-    <p data-i18n="hero.desc">Një përvojë e veçantë gastronomike, ku përbërësit e freskët, shijet sezonale dhe mikpritja bashkohen në çdo pjatë.</p>
+<section class="hero" id="home">
+  <div class="hero-bg"></div>
+  <div class="hero-content">
+    <div class="hero-label" data-i18n="hero.label">A MODERN MEDITERRANEAN EXPERIENCE</div>
+    <h1 data-i18n-html="hero.title">A taste of<br><em>something</em><br>beautiful.</h1>
+    <p class="hero-description" data-i18n="hero.desc">Një udhëtim mesdhetar përmes shijeve autentike, përbërësve të freskët dhe momenteve që ia vlen të ndahen.</p>
     <div class="hero-actions">
-      <a href="#menu" class="button" data-i18n="hero.button">ZBULO MENUNË ↗</a>
-      <a href="#about" class="text-link" data-i18n="hero.link">Historia jonë</a>
-    </div>
-    <div class="hero-meta">
-      <div><strong>01</strong><span data-i18n="hero.meta1">PËRBËRËS TË FRESKËT</span></div>
-      <div><strong>02</strong><span data-i18n="hero.meta2">SHIJE SEZONALE</span></div>
-      <div><strong>03</strong><span data-i18n="hero.meta3">MIKPRITJE E NGROHTË</span></div>
+      <a href="#menu" class="button"><span data-i18n="hero.button">EXPLORE THE MENU</span><span class="arrow">↗</span></a>
+      <a href="#story" class="hero-text-link" data-i18n="hero.link">ZBULO HISTORINË TONË</a>
     </div>
   </div>
-
-  <div class="hero-image">
-    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1200&q=85" alt="Elegant restaurant dining table">
-    <div class="image-label">
-      <span data-i18n="hero.label">GATUAR ME KUJDES</span>
-      <strong data-i18n="hero.label2">Çdo detaj ka rëndësi.</strong>
+  <div class="hero-bottom">
+    <div class="hero-stat">
+      <div><strong>01</strong><span data-i18n="hero.stat1">FRESH DAILY</span></div>
+      <div><strong>02</strong><span data-i18n="hero.stat2">MADE WITH CARE</span></div>
+      <div><strong>03</strong><span data-i18n="hero.stat3">ALWAYS SEASONAL</span></div>
     </div>
+    <div class="hero-scroll" data-i18n="hero.scroll">SCROLL TO DISCOVER ↓</div>
   </div>
 </section>
 
-<section class="intro">
-  <div class="container intro-grid">
-    <div>
-      <div class="eyebrow" data-i18n="intro.eyebrow">FILLOJMË ME CILËSINË</div>
-      <h2 data-i18n="intro.title">A little taste of the Mediterranean.</h2>
-    </div>
-    <div>
-      <p data-i18n="intro.desc">Ne besojmë se ushqimi i mirë nuk ka nevojë për shumë fjalë. Përbërës cilësorë, receta të menduara me kujdes dhe një atmosferë ku çdo mysafir ndihet i mirëpritur.</p>
-      <div class="signature">Casa Oliva</div>
-    </div>
+<div class="marquee">
+  <div class="marquee-track" aria-hidden="true">
+    <span>GOOD FOOD <b>✳</b> GOOD PEOPLE <b>✳</b> GOOD MOMENTS <b>✳</b> CASA OLIVA <b>✳</b></span>
+    <span>GOOD FOOD <b>✳</b> GOOD PEOPLE <b>✳</b> GOOD MOMENTS <b>✳</b> CASA OLIVA <b>✳</b></span>
   </div>
-</section>
+</div>
 
-<section class="section container" id="about">
-  <div class="about-grid">
-    <div class="about-image">
-      <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1000&q=85" alt="Restaurant interior">
-    </div>
-    <div class="about-copy">
-      <div class="eyebrow" data-i18n="about.eyebrow">RRETH CASA OLIVA</div>
-      <h2 data-i18n="about.title">More than a meal. A moment to enjoy.</h2>
-      <p data-i18n="about.desc1">Casa Oliva është një koncept restoranti i frymëzuar nga shijet mesdhetare dhe kënaqësia e të ngrënit së bashku.</p>
-      <p data-i18n="about.desc2">Nga përzgjedhja e përbërësve deri te prezantimi i pjatave, çdo element është menduar për të krijuar një përvojë të këndshme.</p>
-      <div class="about-points">
-        <div class="about-point"><strong data-i18n="about.point1">Të freskëta</strong><span data-i18n="about.point1sub">Përbërës sezonalë</span></div>
-        <div class="about-point"><strong data-i18n="about.point2">Me kujdes</strong><span data-i18n="about.point2sub">Përgatitje e përditshme</span></div>
+<section class="section">
+  <div class="container story" id="story">
+    <div class="story-visual">
+      <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1100&q=90" alt="Casa Oliva restaurant interior" loading="lazy">
+      <div class="story-stamp">
+        <div>Made with<br>love.<span>CASA OLIVA · EST. 2026</span></div>
       </div>
+    </div>
+    <div class="story-copy">
+      <div class="kicker" data-i18n="story.kicker">THE STORY BEHIND THE TASTE</div>
+      <h2 data-i18n-html="story.title">Not just food.<br><em>A feeling.</em></h2>
+      <p data-i18n="story.p1">Casa Oliva është frymëzuar nga mënyra mesdhetare e të jetuarit: ushqim i mirë, njerëz të dashur dhe kohë për të shijuar momentin.</p>
+      <p data-i18n="story.p2">Ne e shohim çdo pjatë si një kombinim të përbërësve të zgjedhur, kreativitetit dhe pasionit për gastronominë.</p>
+      <a href="#menu" class="story-link"><span data-i18n="story.link">DISCOVER OUR PHILOSOPHY</span> ↗</a>
+    </div>
+  </div>
+</section>
+
+<section class="values">
+  <div class="container values-grid">
+    <div class="value">
+      <span class="value-number">01 /</span>
+      <h3 data-i18n="values.one">Fresh by nature.</h3>
+      <p data-i18n="values.onep">Përbërës të përzgjedhur me kujdes dhe produkte sezonale që sjellin shije autentike.</p>
+    </div>
+    <div class="value">
+      <span class="value-number">02 /</span>
+      <h3 data-i18n="values.two">Made with passion.</h3>
+      <p data-i18n="values.twop">Çdo recetë përgatitet me vëmendje, kreativitet dhe respekt për përbërësit.</p>
+    </div>
+    <div class="value">
+      <span class="value-number">03 /</span>
+      <h3 data-i18n="values.three">Moments that matter.</h3>
+      <p data-i18n="values.threep">Një atmosferë e krijuar për biseda të mira, shoqëri dhe kujtime të bukura.</p>
     </div>
   </div>
 </section>
 
 <section class="section menu-section" id="menu">
   <div class="container">
-    <div class="menu-top">
-      <div class="section-heading">
-        <div class="eyebrow" data-i18n="menu.eyebrow">ZBULO SHIJET</div>
-        <h2 data-i18n="menu.title">Our signature menu.</h2>
-        <p data-i18n="menu.desc">Një përzgjedhje pjatash të përgatitura me përbërës cilësorë dhe vëmendje ndaj çdo detaji.</p>
+    <div class="section-head">
+      <div>
+        <div class="kicker eyebrow" data-i18n="menu.kicker">A LITTLE SOMETHING FOR EVERYONE</div>
+        <h2 data-i18n="menu.title">The menu.</h2>
       </div>
+      <p data-i18n="menu.desc">Nga pjatat e lehta deri te specialitetet tona, çdo shije ka historinë e vet.</p>
     </div>
 
     <div class="menu-tabs" id="menu-tabs">
-      <button class="menu-tab active" data-category="all" data-i18n="menu.all">Të gjitha</button>
-      <button class="menu-tab" data-category="starter" data-i18n="menu.starters">Antipasta</button>
-      <button class="menu-tab" data-category="main" data-i18n="menu.mains">Pjatat kryesore</button>
-      <button class="menu-tab" data-category="dessert" data-i18n="menu.desserts">Ëmbëlsira</button>
+      <button class="menu-tab active" data-category="all" data-i18n="menu.all">TË GJITHA</button>
+      <button class="menu-tab" data-category="starter" data-i18n="menu.starters">ANTIPASTA</button>
+      <button class="menu-tab" data-category="main" data-i18n="menu.mains">PIJAT KRYESORE</button>
+      <button class="menu-tab" data-category="dessert" data-i18n="menu.desserts">ËMBËLSIRA</button>
     </div>
 
     <div class="menu-grid" id="menu-grid"></div>
-    <p class="menu-footnote" data-i18n="menu.note">* Menuja dhe çmimet janë shembuj ilustrues për këtë demonstrim.</p>
+
+    <div class="menu-bottom">
+      <span class="menu-note" data-i18n="menu.note">* Artikujt dhe çmimet janë shembuj ilustrues.</span>
+      <span class="kicker" data-i18n="menu.currency">PRICES IN EUR</span>
+    </div>
   </div>
 </section>
 
-<section class="feature">
-  <div class="feature-image">
-    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=85" alt="Warm restaurant atmosphere">
+<section class="experience">
+  <div class="experience-image">
+    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=90" alt="Restaurant dining atmosphere" loading="lazy">
   </div>
-  <div class="feature-copy">
-    <div class="eyebrow" data-i18n="feature.eyebrow">ATMOSFERË E VEÇANTË</div>
-    <h2 data-i18n="feature.title">Good food deserves good company.</h2>
-    <p data-i18n="feature.desc">Një darkë romantike, një takim me miqtë apo një rast i veçantë. Këtu çdo moment meriton të shijohet.</p>
-    <a href="#reservation" class="button" data-i18n="feature.button">REZERVO TANI ↗</a>
-  </div>
-</section>
-
-<section class="section container" id="gallery">
-  <div class="section-heading">
-    <div class="eyebrow" data-i18n="gallery.eyebrow">MOMENTE NGA CASA OLIVA</div>
-    <h2 data-i18n="gallery.title">A closer look.</h2>
-    <p data-i18n="gallery.desc">Shije, atmosferë dhe detaje që e bëjnë çdo vizitë të veçantë.</p>
-  </div>
-  <div class="gallery-grid">
-    <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1000&q=85" alt="Fresh food">
-    <img src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?auto=format&fit=crop&w=800&q=85" alt="Restaurant dish">
-    <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=800&q=85" alt="Fresh ingredients">
-    <img src="https://images.unsplash.com/photo-1515003197210-e0cd7184f8b5?auto=format&fit=crop&w=1000&q=85" alt="Food presentation">
+  <div class="experience-copy">
+    <div class="kicker" data-i18n="experience.kicker">MORE THAN A DINNER</div>
+    <h2 data-i18n-html="experience.title">Stay for the<br><em>experience.</em></h2>
+    <p data-i18n="experience.desc">Një darkë e veçantë, një takim i rëndësishëm apo thjesht një mbrëmje pa arsye. Casa Oliva është vendi për t'i shijuar të gjitha.</p>
+    <a href="#reservation" class="button"><span data-i18n="experience.button">MAKE A RESERVATION</span><span class="arrow">↗</span></a>
   </div>
 </section>
 
-<section class="section reservation" id="reservation">
+<section class="section" id="gallery">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <div class="kicker eyebrow" data-i18n="gallery.kicker">A GLIMPSE INTO OUR WORLD</div>
+        <h2 data-i18n="gallery.title">The atmosphere.</h2>
+      </div>
+      <p data-i18n="gallery.desc">Detajet e vogla, pjatat e bukura dhe atmosfera që e bëjnë çdo vizitë të veçantë.</p>
+    </div>
+    <div class="gallery-grid">
+      <figure><img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1100&q=85" alt="Freshly prepared food" loading="lazy"></figure>
+      <figure><img src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?auto=format&fit=crop&w=800&q=85" alt="Restaurant dish" loading="lazy"></figure>
+      <figure><img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=800&q=85" alt="Fresh ingredients" loading="lazy"></figure>
+      <figure><img src="https://images.unsplash.com/photo-1515003197210-e0cd7184f8b5?auto=format&fit=crop&w=1000&q=85" alt="Food presentation" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="reservation" id="reservation">
   <div class="container reservation-grid">
     <div class="reservation-copy" id="contact">
-      <div class="eyebrow" data-i18n="reservation.eyebrow">NA VIZITONI</div>
-      <h2 data-i18n="reservation.title">Your table is waiting.</h2>
-      <p data-i18n="reservation.desc">Planifikoni vizitën tuaj dhe kaloni një mbrëmje të këndshme në Casa Oliva.</p>
-      <div class="contact-lines">
-        <div class="contact-line"><span data-i18n="reservation.addresslabel">ADRESA</span><strong data-i18n="reservation.address">Prishtinë, Kosovë</strong></div>
-        <div class="contact-line"><span data-i18n="reservation.hourslabel">ORARI</span><strong data-i18n="reservation.hours">Hënë – Diel · 10:00 – 23:00</strong></div>
-        <div class="contact-line"><span data-i18n="reservation.phoneLabel">TELEFONI</span><strong>+383 00 000 000</strong></div>
+      <div class="kicker" data-i18n="reservation.kicker">YOUR TABLE IS WAITING</div>
+      <h2 data-i18n-html="reservation.title">Let's make<br><em>it special.</em></h2>
+      <p data-i18n="reservation.desc">Planifikoni vizitën tuaj dhe lëreni pjesën tjetër në duart tona. Ju presim në Casa Oliva.</p>
+      <div class="contact-info">
+        <div><span data-i18n="reservation.addresslabel">ADDRESS</span><strong data-i18n="reservation.address">Prishtinë, Kosovë</strong></div>
+        <div><span data-i18n="reservation.hourslabel">OPENING HOURS</span><strong data-i18n="reservation.hours">E Hënë – E Diel · 10:00 – 23:00</strong></div>
+        <div><span data-i18n="reservation.phoneLabel">PHONE</span><strong>+383 00 000 000</strong></div>
       </div>
     </div>
 
-    <form class="booking-form" id="booking-form">
-      <h3 class="form-title" data-i18n="form.title">Request a reservation.</h3>
+    <form class="booking-card" id="booking-form">
+      <h3 data-i18n="form.title">Reserve your table.</h3>
+      <p data-i18n="form.desc">Na tregoni detajet e vizitës suaj.</p>
       <div class="form-grid">
         <div class="field">
-          <label for="guest-name" data-i18n="form.name">EMRI I PLOTË</label>
-          <input id="guest-name" name="name" required placeholder="Your name">
+          <label for="guest-name" data-i18n="form.name">FULL NAME</label>
+          <input id="guest-name" name="name" required autocomplete="name">
         </div>
         <div class="field">
-          <label for="guest-phone" data-i18n="form.phone">TELEFONI</label>
-          <input id="guest-phone" name="phone" type="tel" required placeholder="+383 ...">
+          <label for="guest-phone" data-i18n="form.phone">PHONE NUMBER</label>
+          <input id="guest-phone" name="phone" type="tel" required>
         </div>
         <div class="field">
-          <label for="guest-date" data-i18n="form.date">DATA</label>
+          <label for="guest-date" data-i18n="form.date">DATE</label>
           <input id="guest-date" name="date" type="date" required>
         </div>
         <div class="field">
-          <label for="guest-time" data-i18n="form.time">ORA</label>
+          <label for="guest-time" data-i18n="form.time">TIME</label>
           <select id="guest-time" name="time" required>
-            <option value="" data-i18n="form.chooseTime">Zgjidhni orën</option>
+            <option value="" data-i18n="form.choose">Choose time</option>
             <option>12:00</option><option>13:00</option><option>14:00</option>
             <option>17:00</option><option>18:00</option><option>19:00</option>
             <option>20:00</option><option>21:00</option>
           </select>
         </div>
         <div class="field">
-          <label for="guest-count" data-i18n="form.guests">NUMRI I PERSONAVE</label>
-          <select id="guest-count" name="guests" required>
+          <label for="guest-count" data-i18n="form.guests">GUESTS</label>
+          <select id="guest-count" name="guests">
             <option value="1">1</option><option value="2" selected>2</option>
             <option value="3">3</option><option value="4">4</option>
             <option value="5">5</option><option value="6">6+</option>
           </select>
         </div>
         <div class="field full">
-          <label for="guest-message" data-i18n="form.message">SHËNIM SHTESË</label>
-          <textarea id="guest-message" name="message" data-i18n-placeholder="form.placeholder" placeholder="Any special requests?"></textarea>
+          <label for="guest-message" data-i18n="form.message">SPECIAL REQUESTS</label>
+          <textarea id="guest-message" name="message" data-i18n-placeholder="form.placeholder"></textarea>
         </div>
       </div>
-      <button type="submit" class="button" data-i18n="form.submit">DËRGO KËRKESËN ↗</button>
-      <p class="form-message" id="form-message" data-i18n="form.demo">Ky është një formular demonstrues. Rezervimi nuk është dërguar.</p>
+      <button class="button dark" type="submit"><span data-i18n="form.submit">SEND REQUEST</span><span class="arrow">↗</span></button>
+      <div class="form-message" id="form-message" data-i18n="form.demo">Ky është një formular demonstrues. Nuk është dërguar rezervim real.</div>
     </form>
   </div>
 </section>
 
-<div class="demo-note" data-i18n="demo.note">Kjo faqe është një demonstrim i ZenTR Studio. Përmbajtja dhe të dhënat janë ilustruese. Çdo biznes merr dizajn të personalizuar.</div>
-
+<div class="demo-notice" data-i18n="demo.notice">Kjo faqe është demonstrim i ZenTR Studio. Përmbajtja, çmimet dhe të dhënat janë ilustruese. Bizneset reale marrin dizajn të krijuar posaçërisht për to.</div>
 </main>
 
 <footer class="footer">
   <div class="container">
-    <div class="footer-top">
-      <div>
-        <a href="#top" class="logo">casa <span>oliva.</span></a>
-        <p data-i18n="footer.desc">Shije të veçanta. Momente të paharrueshme.</p>
+    <div class="footer-main">
+      <div class="footer-brand">
+        <a href="#home" class="brand">CASA<span>OLIVA</span><small>MEDITERRANEAN KITCHEN</small></a>
+        <p data-i18n="footer.desc">Shije autentike, atmosferë e veçantë dhe momente që mbeten në kujtesë.</p>
       </div>
-      <div class="footer-links">
-        <a href="#about" data-i18n="nav.about">Rreth nesh</a>
+      <div class="footer-col">
+        <h4 data-i18n="footer.explore">EXPLORE</h4>
+        <a href="#story" data-i18n="nav.story">Historia jonë</a>
         <a href="#menu" data-i18n="nav.menu">Menuja</a>
         <a href="#gallery" data-i18n="nav.gallery">Galeria</a>
-        <a href="#reservation" data-i18n="nav.contact">Kontakti</a>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer.visit">FIND US</h4>
+        <span data-i18n="reservation.address">Prishtinë, Kosovë</span>
+        <span>+383 00 000 000</span>
+        <a href="#reservation" data-i18n="nav.book">Rezervo tavolinë ↗</a>
       </div>
     </div>
     <div class="footer-bottom">
-      <span>© <span id="year"></span> CASA OLIVA. <span data-i18n="footer.rights">Të gjitha të drejtat e rezervuara.</span></span>
-      <a href="index.html">Powered by ZenTR ↗</a>
+      <span>© <span id="year"></span> CASA OLIVA. <span data-i18n="footer.rights">All rights reserved.</span></span>
+      <a href="index.html">POWERED BY ZenTR ↗</a>
     </div>
   </div>
 </footer>
@@ -416,325 +495,292 @@ img{display:block;width:100%;object-fit:cover}
 (() => {
 "use strict";
 
-const languages = ["sq","en","tr","sr","ru"];
-const defaultLanguage = "sq";
-const flags = {sq:"🇦🇱",en:"🇬🇧",tr:"🇹🇷",sr:"🇷🇸",ru:"🇷🇺"};
+const languages=["sq","en","tr","sr","ru"];
+const flags={sq:"🇦🇱",en:"🇬🇧",tr:"🇹🇷",sr:"🇷🇸",ru:"🇷🇺"};
 
-const translations = {
+const translations={
 sq:{
-topnote:"PËRBËRËS TË FRESKËT · SHIJE LOKALE · MOMENTE TË PAHARRUESHME",
-nav:{about:"Rreth nesh",menu:"Menuja",gallery:"Galeria",contact:"Kontakti",book:"REZERVO TAVOLINË"},
-hero:{eyebrow:"NJË SHIJE E VEÇANTË",title:"Ushqim i bërë<br>me <em>dashuri.</em><br>Shërbyer me shpirt.",desc:"Një përvojë e veçantë gastronomike, ku përbërësit e freskët, shijet sezonale dhe mikpritja bashkohen në çdo pjatë.",button:"ZBULO MENUNË ↗",link:"Historia jonë",meta1:"PËRBËRËS TË FRESKËT",meta2:"SHIJE SEZONALE",meta3:"MIKPRITJE E NGROHTË",label:"GATUAR ME KUJDES",label2:"Çdo detaj ka rëndësi."},
-intro:{eyebrow:"FILLOJMË ME CILËSINË",title:"Një shije e vogël e Mesdheut.",desc:"Ne besojmë se ushqimi i mirë nuk ka nevojë për shumë fjalë. Përbërës cilësorë, receta të menduara me kujdes dhe një atmosferë ku çdo mysafir ndihet i mirëpritur."},
-about:{eyebrow:"RRETH CASA OLIVA",title:"Më shumë se një vakt. Një moment për t'u shijuar.",desc1:"Casa Oliva është një koncept restoranti i frymëzuar nga shijet mesdhetare dhe kënaqësia e të ngrënit së bashku.",desc2:"Nga përzgjedhja e përbërësve deri te prezantimi i pjatave, çdo element është menduar për të krijuar një përvojë të këndshme.",point1:"Të freskëta",point1sub:"Përbërës sezonalë",point2:"Me kujdes",point2sub:"Përgatitje e përditshme"},
-menu:{eyebrow:"ZBULO SHIJET",title:"Menuja jonë speciale.",desc:"Një përzgjedhje pjatash të përgatitura me përbërës cilësorë dhe vëmendje ndaj çdo detaji.",all:"Të gjitha",starters:"Antipasta",mains:"Pjatat kryesore",desserts:"Ëmbëlsira",note:"* Menuja dhe çmimet janë shembuj ilustrues për këtë demonstrim.",items:[
-["Bruschetta klasike","Bukë e thekur, domate të freskëta, borzilok dhe vaj ulliri.","starter","€6"],
-["Burrata & domate","Burrata kremoze, domate sezonale dhe pesto e freskët.","starter","€9"],
-["Sallatë mesdhetare","Perime të freskëta, ullinj, djathë feta dhe vaj ulliri.","starter","€8"],
-["Karkaleca me hudhër","Karkaleca të freskët me hudhër, limon dhe majdanoz.","starter","€12"],
+nav:{story:"HISTORIA JONË",menu:"MENUJA",gallery:"GALERIA",contact:"KONTAKTI",book:"REZERVO TAVOLINË ↗"},
+hero:{label:"NJË PËRVOJË MODERNE MESDHETARE",title:"Një shije<br><em>ndryshe</em><br>dhe e bukur.",desc:"Një udhëtim mesdhetar përmes shijeve autentike, përbërësve të freskët dhe momenteve që ia vlen të ndahen.",button:"ZBULO MENUNË",link:"ZBULO HISTORINË TONË",stat1:"TË FRESKËTA ÇDO DITË",stat2:"PËRGATITUR ME KUJDES",stat3:"GJITHMONË SEZONALE",scroll:"ZBRIT PËR TË ZBULUAR ↓"},
+story:{kicker:"HISTORIA PAS SHIJES",title:"Jo vetëm ushqim.<br><em>Një ndjesi.</em>",p1:"Casa Oliva është frymëzuar nga mënyra mesdhetare e të jetuarit: ushqim i mirë, njerëz të dashur dhe kohë për të shijuar momentin.",p2:"Ne e shohim çdo pjatë si një kombinim të përbërësve të zgjedhur, kreativitetit dhe pasionit për gastronominë.",link:"ZBULO FILOZOFINË TONË"},
+values:{one:"Të freskëta nga natyra.",onep:"Përbërës të përzgjedhur me kujdes dhe produkte sezonale që sjellin shije autentike.",two:"Përgatitur me pasion.",twop:"Çdo recetë përgatitet me vëmendje, kreativitet dhe respekt për përbërësit.",three:"Momente që kanë rëndësi.",threep:"Një atmosferë e krijuar për biseda të mira, shoqëri dhe kujtime të bukura."},
+menu:{kicker:"DIÇKA E MIRË PËR TË GJITHË",title:"Menuja.",desc:"Nga pjatat e lehta deri te specialitetet tona, çdo shije ka historinë e vet.",all:"TË GJITHA",starters:"ANTIPASTA",mains:"PIJAT KRYESORE",desserts:"ËMBËLSIRA",note:"* Artikujt dhe çmimet janë shembuj ilustrues.",currency:"ÇMIMET NË EUR",items:[
+["Bruschetta klasike","Bukë e thekur, domate, borzilok dhe vaj ulliri.","starter","€6"],
+["Burrata & domate","Burrata kremoze, domate sezonale dhe pesto.","starter","€9"],
+["Sallatë mesdhetare","Perime të freskëta, ullinj dhe djathë feta.","starter","€8"],
+["Karkaleca me hudhër","Karkaleca, hudhër, limon dhe majdanoz.","starter","€12"],
 ["Pasta me tartuf","Pasta të freskëta me krem tartufi dhe parmixhano.","main","€16"],
-["Salmon i pjekur","Salmon i pjekur, perime sezonale dhe salcë limoni.","main","€19"],
-["Risotto me kërpudha","Oriz kremoz me kërpudha të freskëta dhe parmixhano.","main","€15"],
+["Salmon i pjekur","Salmon, perime sezonale dhe salcë limoni.","main","€19"],
+["Risotto me kërpudha","Oriz kremoz me kërpudha dhe parmixhano.","main","€15"],
 ["Biftek i shtëpisë","Biftek i pjekur me patate dhe salcë speciale.","main","€23"],
-["Tiramisu","Krem mascarpone, kafe dhe kakao.","dessert","€7"],
+["Tiramisu","Mascarpone, kafe dhe kakao.","dessert","€7"],
 ["Cheesecake","Cheesecake kremoz me fruta të freskëta.","dessert","€7"],
 ["Panna cotta","Ëmbëlsirë italiane me vanilje dhe fruta pylli.","dessert","€6"],
-["Tortë me çokollatë","Tortë e pasur me çokollatë të zezë.","dessert","€7"]
+["Tortë çokollate","Tortë e pasur me çokollatë të zezë.","dessert","€7"]
 ]},
-feature:{eyebrow:"ATMOSFERË E VEÇANTË",title:"Ushqimi i mirë meriton shoqëri të mirë.",desc:"Një darkë romantike, një takim me miqtë apo një rast i veçantë. Këtu çdo moment meriton të shijohet.",button:"REZERVO TANI ↗"},
-gallery:{eyebrow:"MOMENTE NGA CASA OLIVA",title:"Një vështrim më nga afër.",desc:"Shije, atmosferë dhe detaje që e bëjnë çdo vizitë të veçantë."},
-reservation:{eyebrow:"NA VIZITONI",title:"Tavolina juaj po ju pret.",desc:"Planifikoni vizitën tuaj dhe kaloni një mbrëmje të këndshme në Casa Oliva.",addresslabel:"ADRESA",address:"Prishtinë, Kosovë",hourslabel:"ORARI",hours:"Hënë – Diel · 10:00 – 23:00",phoneLabel:"TELEFONI"},
-form:{title:"Kërkesë për rezervim.",name:"EMRI I PLOTË",phone:"TELEFONI",date:"DATA",time:"ORA",chooseTime:"Zgjidhni orën",guests:"NUMRI I PERSONAVE",message:"SHËNIM SHTESË",placeholder:"Keni ndonjë kërkesë të veçantë?",submit:"DËRGO KËRKESËN ↗",demo:"Ky është një formular demonstrues. Rezervimi nuk është dërguar."},
-demo:{note:"Kjo faqe është një demonstrim i ZenTR Studio. Përmbajtja dhe të dhënat janë ilustruese. Çdo biznes merr dizajn të personalizuar."},
-footer:{desc:"Shije të veçanta. Momente të paharrueshme.",rights:"Të gjitha të drejtat e rezervuara."}
+experience:{kicker:"MË SHUMË SE NJË DARKË",title:"Qëndro për<br><em>përvojën.</em>",desc:"Një darkë e veçantë, një takim i rëndësishëm apo thjesht një mbrëmje pa arsye. Casa Oliva është vendi për t'i shijuar të gjitha.",button:"BËJ NJË REZERVIM"},
+gallery:{kicker:"NJË VËSHTRIM NË BOTËN TONË",title:"Atmosfera.",desc:"Detajet e vogla, pjatat e bukura dhe atmosfera që e bëjnë çdo vizitë të veçantë."},
+reservation:{kicker:"TAVOLINA JUAJ PO JU PRET",title:"Ta bëjmë<br><em>të veçantë.</em>",desc:"Planifikoni vizitën tuaj dhe lëreni pjesën tjetër në duart tona. Ju presim në Casa Oliva.",addresslabel:"ADRESA",address:"Prishtinë, Kosovë",hourslabel:"ORARI",hours:"E Hënë – E Diel · 10:00 – 23:00",phoneLabel:"TELEFONI"},
+form:{title:"Rezervo tavolinën.",desc:"Na tregoni detajet e vizitës suaj.",name:"EMRI I PLOTË",phone:"NUMRI I TELEFONIT",date:"DATA",time:"ORA",choose:"Zgjidhni orën",guests:"PERSONAT",message:"KËRKESA TË VEÇANTA",placeholder:"A keni ndonjë kërkesë të veçantë?",submit:"DËRGO KËRKESËN",demo:"Ky është një formular demonstrues. Nuk është dërguar rezervim real."},
+demo:{notice:"Kjo faqe është demonstrim i ZenTR Studio. Përmbajtja, çmimet dhe të dhënat janë ilustruese. Bizneset reale marrin dizajn të krijuar posaçërisht për to."},
+footer:{desc:"Shije autentike, atmosferë e veçantë dhe momente që mbeten në kujtesë.",explore:"EKSPLORO",visit:"NA GJENI",rights:"Të gjitha të drejtat e rezervuara."}
 },
-
 en:{
-topnote:"FRESH INGREDIENTS · LOCAL FLAVOURS · MEMORABLE MOMENTS",
-nav:{about:"About",menu:"Menu",gallery:"Gallery",contact:"Contact",book:"BOOK A TABLE"},
-hero:{eyebrow:"A TASTE TO REMEMBER",title:"Food made<br>with <em>love.</em><br>Served with soul.",desc:"A distinctive dining experience where fresh ingredients, seasonal flavours and warm hospitality come together on every plate.",button:"EXPLORE MENU ↗",link:"Our story",meta1:"FRESH INGREDIENTS",meta2:"SEASONAL FLAVOURS",meta3:"WARM HOSPITALITY",label:"MADE WITH CARE",label2:"Every detail matters."},
-intro:{eyebrow:"QUALITY COMES FIRST",title:"A little taste of the Mediterranean.",desc:"We believe great food needs no complicated words. Quality ingredients, thoughtfully prepared recipes and an atmosphere where every guest feels welcome."},
-about:{eyebrow:"ABOUT CASA OLIVA",title:"More than a meal. A moment to enjoy.",desc1:"Casa Oliva is a restaurant concept inspired by Mediterranean flavours and the pleasure of sharing good food.",desc2:"From ingredient selection to the presentation of every dish, each detail is considered to create an enjoyable experience.",point1:"Fresh",point1sub:"Seasonal ingredients",point2:"Thoughtful",point2sub:"Prepared daily"},
-menu:{eyebrow:"DISCOVER THE FLAVOURS",title:"Our signature menu.",desc:"A selection of dishes prepared with quality ingredients and attention to every detail.",all:"All",starters:"Starters",mains:"Main courses",desserts:"Desserts",note:"* Menu items and prices are illustrative examples for this demo.",items:[
-["Classic bruschetta","Toasted bread, fresh tomatoes, basil and olive oil.","starter","€6"],
-["Burrata & tomatoes","Creamy burrata, seasonal tomatoes and fresh pesto.","starter","€9"],
-["Mediterranean salad","Fresh vegetables, olives, feta cheese and olive oil.","starter","€8"],
-["Garlic prawns","Fresh prawns with garlic, lemon and parsley.","starter","€12"],
+nav:{story:"OUR STORY",menu:"MENU",gallery:"GALLERY",contact:"CONTACT",book:"BOOK A TABLE ↗"},
+hero:{label:"A MODERN MEDITERRANEAN EXPERIENCE",title:"A taste of<br><em>something</em><br>beautiful.",desc:"A Mediterranean journey through authentic flavours, fresh ingredients and moments worth sharing.",button:"EXPLORE THE MENU",link:"DISCOVER OUR STORY",stat1:"FRESH EVERY DAY",stat2:"MADE WITH CARE",stat3:"ALWAYS SEASONAL",scroll:"SCROLL TO DISCOVER ↓"},
+story:{kicker:"THE STORY BEHIND THE TASTE",title:"Not just food.<br><em>A feeling.</em>",p1:"Casa Oliva is inspired by the Mediterranean way of living: good food, good people and time to enjoy the moment.",p2:"We see every dish as a combination of carefully selected ingredients, creativity and a passion for gastronomy.",link:"DISCOVER OUR PHILOSOPHY"},
+values:{one:"Fresh by nature.",onep:"Carefully selected ingredients and seasonal produce that bring authentic flavours.",two:"Made with passion.",twop:"Every recipe is prepared with attention, creativity and respect for ingredients.",three:"Moments that matter.",threep:"An atmosphere designed for great conversations, good company and beautiful memories."},
+menu:{kicker:"A LITTLE SOMETHING FOR EVERYONE",title:"The menu.",desc:"From light bites to our signature dishes, every flavour has its own story.",all:"ALL",starters:"STARTERS",mains:"MAIN COURSES",desserts:"DESSERTS",note:"* Menu items and prices are illustrative examples.",currency:"PRICES IN EUR",items:[
+["Classic bruschetta","Toasted bread, tomatoes, basil and olive oil.","starter","€6"],
+["Burrata & tomatoes","Creamy burrata, seasonal tomatoes and pesto.","starter","€9"],
+["Mediterranean salad","Fresh vegetables, olives and feta cheese.","starter","€8"],
+["Garlic prawns","Prawns, garlic, lemon and parsley.","starter","€12"],
 ["Truffle pasta","Fresh pasta with truffle cream and parmesan.","main","€16"],
-["Grilled salmon","Grilled salmon, seasonal vegetables and lemon sauce.","main","€19"],
-["Mushroom risotto","Creamy rice with fresh mushrooms and parmesan.","main","€15"],
+["Grilled salmon","Salmon, seasonal vegetables and lemon sauce.","main","€19"],
+["Mushroom risotto","Creamy rice with mushrooms and parmesan.","main","€15"],
 ["House steak","Grilled steak with potatoes and house sauce.","main","€23"],
-["Tiramisu","Mascarpone cream, coffee and cocoa.","dessert","€7"],
+["Tiramisu","Mascarpone, coffee and cocoa.","dessert","€7"],
 ["Cheesecake","Creamy cheesecake with fresh fruit.","dessert","€7"],
 ["Panna cotta","Italian vanilla dessert with forest berries.","dessert","€6"],
 ["Chocolate cake","Rich cake made with dark chocolate.","dessert","€7"]
 ]},
-feature:{eyebrow:"A SPECIAL ATMOSPHERE",title:"Good food deserves good company.",desc:"A romantic dinner, a get-together with friends or a special occasion. Every moment deserves to be enjoyed.",button:"BOOK NOW ↗"},
-gallery:{eyebrow:"MOMENTS AT CASA OLIVA",title:"A closer look.",desc:"Flavours, atmosphere and details that make every visit special."},
-reservation:{eyebrow:"COME VISIT US",title:"Your table is waiting.",desc:"Plan your visit and enjoy a lovely evening at Casa Oliva.",addresslabel:"ADDRESS",address:"Prishtina, Kosovo",hourslabel:"OPENING HOURS",hours:"Monday – Sunday · 10:00 – 23:00",phoneLabel:"PHONE"},
-form:{title:"Reservation request.",name:"FULL NAME",phone:"PHONE",date:"DATE",time:"TIME",chooseTime:"Choose a time",guests:"NUMBER OF GUESTS",message:"ADDITIONAL NOTE",placeholder:"Any special requests?",submit:"SEND REQUEST ↗",demo:"This is a demonstration form. No reservation has been sent."},
-demo:{note:"This website is a ZenTR Studio demonstration. Content and details are illustrative. Every business receives a custom design."},
-footer:{desc:"Distinctive flavours. Unforgettable moments.",rights:"All rights reserved."}
+experience:{kicker:"MORE THAN A DINNER",title:"Stay for the<br><em>experience.</em>",desc:"A special dinner, an important meeting or simply an evening without a reason. Casa Oliva is the place to enjoy it all.",button:"MAKE A RESERVATION"},
+gallery:{kicker:"A GLIMPSE INTO OUR WORLD",title:"The atmosphere.",desc:"Little details, beautiful dishes and an atmosphere that makes every visit special."},
+reservation:{kicker:"YOUR TABLE IS WAITING",title:"Let's make<br><em>it special.</em>",desc:"Plan your visit and leave the rest in our hands. We look forward to welcoming you.",addresslabel:"ADDRESS",address:"Prishtina, Kosovo",hourslabel:"OPENING HOURS",hours:"Monday – Sunday · 10:00 – 23:00",phoneLabel:"PHONE"},
+form:{title:"Reserve your table.",desc:"Tell us the details of your visit.",name:"FULL NAME",phone:"PHONE NUMBER",date:"DATE",time:"TIME",choose:"Choose time",guests:"GUESTS",message:"SPECIAL REQUESTS",placeholder:"Any special requests?",submit:"SEND REQUEST",demo:"This is a demo form. No real reservation has been sent."},
+demo:{notice:"This website is a ZenTR Studio demonstration. Content, prices and details are illustrative. Real businesses receive individually designed websites."},
+footer:{desc:"Authentic flavours, a special atmosphere and moments worth remembering.",explore:"EXPLORE",visit:"FIND US",rights:"All rights reserved."}
 },
-
 tr:{
-topnote:"TAZE MALZEMELER · YEREL LEZZETLER · UNUTULMAZ ANLAR",
-nav:{about:"Hakkımızda",menu:"Menü",gallery:"Galeri",contact:"İletişim",book:"MASA REZERVASYONU"},
-hero:{eyebrow:"UNUTULMAZ BİR LEZZET",title:"Sevgiyle<br>hazırlanan <em>yemek.</em><br>Özenle sunulur.",desc:"Taze malzemelerin, mevsimsel lezzetlerin ve sıcak misafirperverliğin her tabakta buluştuğu özel bir yemek deneyimi.",button:"MENÜYÜ KEŞFET ↗",link:"Hikâyemiz",meta1:"TAZE MALZEMELER",meta2:"MEVSİMSEL LEZZETLER",meta3:"SICAK MİSAFİRPERVERLİK",label:"ÖZENLE HAZIRLANDI",label2:"Her detay önemlidir."},
-intro:{eyebrow:"ÖNCELİĞİMİZ KALİTE",title:"Akdeniz'den küçük bir lezzet.",desc:"İyi yemeklerin uzun açıklamalara ihtiyacı olmadığına inanıyoruz. Kaliteli malzemeler, özenle hazırlanan tarifler ve herkesin kendini hoş karşılanmış hissettiği bir atmosfer."},
-about:{eyebrow:"CASA OLIVA HAKKINDA",title:"Bir yemekten fazlası. Tadını çıkaracağınız bir an.",desc1:"Casa Oliva, Akdeniz lezzetlerinden ve birlikte yemek yemenin keyfinden ilham alan bir restoran konseptidir.",desc2:"Malzeme seçiminden yemeklerin sunumuna kadar her ayrıntı keyifli bir deneyim oluşturmak için düşünülmüştür.",point1:"Taze",point1sub:"Mevsimsel malzemeler",point2:"Özenli",point2sub:"Günlük hazırlık"},
-menu:{eyebrow:"LEZZETLERİ KEŞFET",title:"Özel menümüz.",desc:"Kaliteli malzemeler ve her ayrıntıya gösterilen özenle hazırlanan yemekler.",all:"Tümü",starters:"Başlangıçlar",mains:"Ana yemekler",desserts:"Tatlılar",note:"* Menü ve fiyatlar bu demo için örnek olarak hazırlanmıştır.",items:[
-["Klasik bruschetta","Kızarmış ekmek, taze domates, fesleğen ve zeytinyağı.","starter","€6"],
-["Burrata ve domates","Kremalı burrata, mevsimlik domates ve taze pesto.","starter","€9"],
-["Akdeniz salatası","Taze sebzeler, zeytin, feta peyniri ve zeytinyağı.","starter","€8"],
-["Sarımsaklı karides","Sarımsak, limon ve maydanozla hazırlanan taze karides.","starter","€12"],
+nav:{story:"HİKÂYEMİZ",menu:"MENÜ",gallery:"GALERİ",contact:"İLETİŞİM",book:"MASA REZERVASYONU ↗"},
+hero:{label:"MODERN BİR AKDENİZ DENEYİMİ",title:"Güzel bir<br><em>şeylerin</em><br>tadına var.",desc:"Otantik lezzetler, taze malzemeler ve paylaşmaya değer anlarla Akdeniz'e doğru bir yolculuk.",button:"MENÜYÜ KEŞFET",link:"HİKÂYEMİZİ KEŞFET",stat1:"HER GÜN TAZE",stat2:"ÖZENLE HAZIRLANIR",stat3:"MEVSİMİNDE",scroll:"KEŞFETMEK İÇİN KAYDIR ↓"},
+story:{kicker:"LEZZETİN ARDINDAKİ HİKÂYE",title:"Sadece yemek değil.<br><em>Bir his.</em>",p1:"Casa Oliva; güzel yemeklerin, sevilen insanların ve anın tadını çıkarmak için ayrılan zamanın buluştuğu Akdeniz yaşam tarzından ilham alır.",p2:"Her tabağı özenle seçilmiş malzemelerin, yaratıcılığın ve gastronomi tutkusunun birleşimi olarak görüyoruz.",link:"FELSEFEMİZİ KEŞFET"},
+values:{one:"Doğası gereği taze.",onep:"Otantik lezzetler sunan özenle seçilmiş malzemeler ve mevsimlik ürünler.",two:"Tutkuyla hazırlanır.",twop:"Her tarif dikkat, yaratıcılık ve malzemelere saygıyla hazırlanır.",three:"Değerli anlar.",threep:"Güzel sohbetler, iyi dostluklar ve unutulmaz anılar için tasarlanmış atmosfer."},
+menu:{kicker:"HERKES İÇİN KÜÇÜK BİR LEZZET",title:"Menü.",desc:"Hafif başlangıçlardan özel yemeklerimize kadar her lezzetin kendine ait bir hikâyesi var.",all:"TÜMÜ",starters:"BAŞLANGIÇLAR",mains:"ANA YEMEKLER",desserts:"TATLILAR",note:"* Menü ve fiyatlar örnek amaçlıdır.",currency:"FİYATLAR EUR",items:[
+["Klasik bruschetta","Kızarmış ekmek, domates, fesleğen ve zeytinyağı.","starter","€6"],
+["Burrata ve domates","Kremalı burrata, mevsimlik domates ve pesto.","starter","€9"],
+["Akdeniz salatası","Taze sebzeler, zeytin ve feta peyniri.","starter","€8"],
+["Sarımsaklı karides","Karides, sarımsak, limon ve maydanoz.","starter","€12"],
 ["Trüflü makarna","Trüf kreması ve parmesanlı taze makarna.","main","€16"],
-["Izgara somon","Izgara somon, mevsim sebzeleri ve limon sosu.","main","€19"],
-["Mantarlı risotto","Taze mantar ve parmesanlı kremalı risotto.","main","€15"],
-["Şefin bifteği","Patates ve özel sosla servis edilen ızgara biftek.","main","€23"],
-["Tiramisu","Mascarpone kreması, kahve ve kakao.","dessert","€7"],
+["Izgara somon","Somon, mevsim sebzeleri ve limon sosu.","main","€19"],
+["Mantarlı risotto","Mantarlı ve parmesanlı kremalı risotto.","main","€15"],
+["Özel biftek","Patates ve özel sosla servis edilen ızgara biftek.","main","€23"],
+["Tiramisu","Mascarpone, kahve ve kakao.","dessert","€7"],
 ["Cheesecake","Taze meyveli kremalı cheesecake.","dessert","€7"],
 ["Panna cotta","Orman meyveli İtalyan vanilyalı tatlısı.","dessert","€6"],
 ["Çikolatalı kek","Bitter çikolatayla hazırlanan yoğun lezzetli kek.","dessert","€7"]
 ]},
-feature:{eyebrow:"ÖZEL BİR ATMOSFER",title:"İyi yemek, iyi dostlarla güzeldir.",desc:"Romantik bir akşam yemeği, arkadaşlarla buluşma veya özel bir kutlama. Her anın tadını çıkarmaya değer.",button:"ŞİMDİ REZERVASYON ↗"},
-gallery:{eyebrow:"CASA OLIVA'DAN ANLAR",title:"Yakından bir bakış.",desc:"Her ziyareti özel kılan lezzetler, atmosfer ve detaylar."},
-reservation:{eyebrow:"SİZİ BEKLİYORUZ",title:"Masanız sizi bekliyor.",desc:"Ziyaretinizi planlayın ve Casa Oliva'da keyifli bir akşam geçirin.",addresslabel:"ADRES",address:"Priştine, Kosova",hourslabel:"ÇALIŞMA SAATLERİ",hours:"Pazartesi – Pazar · 10:00 – 23:00",phoneLabel:"TELEFON"},
-form:{title:"Rezervasyon talebi.",name:"AD SOYAD",phone:"TELEFON",date:"TARİH",time:"SAAT",chooseTime:"Saat seçin",guests:"KİŞİ SAYISI",message:"EK NOT",placeholder:"Özel bir isteğiniz var mı?",submit:"TALEP GÖNDER ↗",demo:"Bu bir demo formudur. Gerçek rezervasyon gönderilmedi."},
-demo:{note:"Bu web sitesi ZenTR Studio demosudur. İçerik ve bilgiler örnek amaçlıdır. Her işletmeye özel tasarım hazırlanır."},
-footer:{desc:"Özel lezzetler. Unutulmaz anlar.",rights:"Tüm hakları saklıdır."}
+experience:{kicker:"BİR AKŞAM YEMEĞİNDEN FAZLASI",title:"Bu <br><em>deneyim için</em><br>biraz kal.",desc:"Özel bir akşam yemeği, önemli bir buluşma ya da sadece güzel bir akşam. Casa Oliva tüm bunların tadını çıkarmak için doğru yer.",button:"REZERVASYON YAP"},
+gallery:{kicker:"DÜNYAMIZDAN BİR KESİT",title:"Atmosfer.",desc:"Küçük detaylar, güzel tabaklar ve her ziyareti özel kılan bir atmosfer."},
+reservation:{kicker:"MASANIZ SİZİ BEKLİYOR",title:"Bu anı<br><em>özel kılalım.</em>",desc:"Ziyaretinizi planlayın, gerisini bize bırakın. Casa Oliva'da sizi bekliyoruz.",addresslabel:"ADRES",address:"Priştine, Kosova",hourslabel:"ÇALIŞMA SAATLERİ",hours:"Pazartesi – Pazar · 10:00 – 23:00",phoneLabel:"TELEFON"},
+form:{title:"Masanızı ayırtın.",desc:"Ziyaretinizin ayrıntılarını bize iletin.",name:"AD SOYAD",phone:"TELEFON NUMARASI",date:"TARİH",time:"SAAT",choose:"Saat seçin",guests:"KİŞİ SAYISI",message:"ÖZEL İSTEKLER",placeholder:"Özel bir isteğiniz var mı?",submit:"TALEP GÖNDER",demo:"Bu bir demo formudur. Gerçek rezervasyon gönderilmedi."},
+demo:{notice:"Bu web sitesi ZenTR Studio demosudur. İçerik, fiyatlar ve bilgiler örnek amaçlıdır. Gerçek işletmelere özel tasarım hazırlanır."},
+footer:{desc:"Otantik lezzetler, özel bir atmosfer ve hatırlanmaya değer anlar.",explore:"KEŞFET",visit:"BİZİ BULUN",rights:"Tüm hakları saklıdır."}
 },
-
 sr:{
-topnote:"SVEŽI SASTOJCI · LOKALNI UKUSI · NEZABORAVNI TRENuci",
-nav:{about:"O nama",menu:"Meni",gallery:"Galerija",contact:"Kontakt",book:"REZERVIŠITE STO"},
-hero:{eyebrow:"UKUS ZA PAMĆENJE",title:"Hrana pripremljena<br>s <em>ljubavlju.</em><br>Poslužena s dušom.",desc:"Posebno gastronomsko iskustvo u kojem se sveži sastojci, sezonski ukusi i toplo gostoprimstvo susreću na svakom tanjiru.",button:"POGLEDAJTE MENI ↗",link:"Naša priča",meta1:"SVEŽI SASTOJCI",meta2:"SEZONSKI UKUSI",meta3:"TOPLO GOSTOPRIMSTVO",label:"PRIPREMLJENO S PAŽNJOM",label2:"Svaki detalj je važan."},
-intro:{eyebrow:"KVALITET JE NA PRVOM MESTU",title:"Mali ukus Mediterana.",desc:"Verujemo da dobra hrana ne zahteva mnogo reči. Kvalitetni sastojci, pažljivo pripremljeni recepti i atmosfera u kojoj se svaki gost oseća dobrodošlo."},
-about:{eyebrow:"O CASA OLIVA",title:"Više od obroka. Trenutak za uživanje.",desc1:"Casa Oliva je koncept restorana inspirisan mediteranskim ukusima i zadovoljstvom zajedničkog obedovanja.",desc2:"Od izbora sastojaka do prezentacije jela, svaki detalj je osmišljen kako bi stvorio prijatno iskustvo.",point1:"Sveže",point1sub:"Sezonski sastojci",point2:"Pažljivo",point2sub:"Svakodnevna priprema"},
-menu:{eyebrow:"OTKRIJTE UKUSE",title:"Naš poseban meni.",desc:"Izbor jela pripremljenih od kvalitetnih sastojaka uz pažnju posvećenu svakom detalju.",all:"Sve",starters:"Predjela",mains:"Glavna jela",desserts:"Deserti",note:"* Stavke menija i cene su ilustrativni primeri za ovu demonstraciju.",items:[
-["Klasična brusketa","Tostirani hleb, svež paradajz, bosiljak i maslinovo ulje.","starter","€6"],
-["Burata i paradajz","Kremasta burata, sezonski paradajz i svež pesto.","starter","€9"],
-["Mediteranska salata","Sveže povrće, masline, feta sir i maslinovo ulje.","starter","€8"],
-["Škampi sa belim lukom","Sveži škampi sa belim lukom, limunom i peršunom.","starter","€12"],
+nav:{story:"NAŠA PRIČA",menu:"MENI",gallery:"GALERIJA",contact:"KONTAKT",book:"REZERVIŠITE STO ↗"},
+hero:{label:"MODERNO MEDITERANSKO ISKUSTVO",title:"Ukus nečeg<br><em>posebnog</em><br>i lepog.",desc:"Mediteransko putovanje kroz autentične ukuse, sveže sastojke i trenutke vredne deljenja.",button:"POGLEDAJTE MENI",link:"OTKRIJTE NAŠU PRIČU",stat1:"SVAKOG DANA SVEŽE",stat2:"PRIPREMLJENO S PAŽNJOM",stat3:"UVEK SEZONSKI",scroll:"POMERITE ZA VIŠE ↓"},
+story:{kicker:"PRIČA IZA UKUSA",title:"Ne samo hrana.<br><em>Osećaj.</em>",p1:"Casa Oliva je inspirisana mediteranskim načinom života: dobrom hranom, dragim ljudima i vremenom za uživanje u trenutku.",p2:"Svako jelo vidimo kao spoj pažljivo odabranih sastojaka, kreativnosti i strasti prema gastronomiji.",link:"OTKRIJTE NAŠU FILOZOFIJU"},
+values:{one:"Sveže po prirodi.",onep:"Pažljivo odabrani sastojci i sezonski proizvodi koji donose autentične ukuse.",two:"Pripremljeno sa strašću.",twop:"Svaki recept se priprema uz pažnju, kreativnost i poštovanje sastojaka.",three:"Trenuci koji znače.",threep:"Atmosfera stvorena za dobre razgovore, društvo i lepe uspomene."},
+menu:{kicker:"PONEŠTO ZA SVAKOGA",title:"Meni.",desc:"Od laganih zalogaja do naših specijaliteta, svaki ukus ima svoju priču.",all:"SVE",starters:"PREDJELA",mains:"GLAVNA JELA",desserts:"DESERTI",note:"* Stavke i cene su ilustrativni primeri.",currency:"CENE U EUR",items:[
+["Klasična brusketa","Tostirani hleb, paradajz, bosiljak i maslinovo ulje.","starter","€6"],
+["Burata i paradajz","Kremasta burata, sezonski paradajz i pesto.","starter","€9"],
+["Mediteranska salata","Sveže povrće, masline i feta sir.","starter","€8"],
+["Škampi sa belim lukom","Škampi, beli luk, limun i peršun.","starter","€12"],
 ["Pasta sa tartufima","Sveža pasta sa kremom od tartufa i parmezanom.","main","€16"],
-["Pečeni losos","Pečeni losos, sezonsko povrće i sos od limuna.","main","€19"],
-["Rižoto sa pečurkama","Kremasti pirinač sa svežim pečurkama i parmezanom.","main","€15"],
+["Pečeni losos","Losos, sezonsko povrće i sos od limuna.","main","€19"],
+["Rižoto sa pečurkama","Kremasti pirinač sa pečurkama i parmezanom.","main","€15"],
 ["Kućni biftek","Pečeni biftek sa krompirom i posebnim sosom.","main","€23"],
-["Tiramisu","Maskarpone krem, kafa i kakao.","dessert","€7"],
+["Tiramisu","Maskarpone, kafa i kakao.","dessert","€7"],
 ["Čizkejk","Kremasti čizkejk sa svežim voćem.","dessert","€7"],
 ["Pana kota","Italijanski desert od vanile sa šumskim voćem.","dessert","€6"],
 ["Čokoladna torta","Bogata torta od tamne čokolade.","dessert","€7"]
 ]},
-feature:{eyebrow:"POSEBNA ATMOSFERA",title:"Dobra hrana zaslužuje dobro društvo.",desc:"Romantična večera, druženje s prijateljima ili posebna prilika. Svaki trenutak zaslužuje da se u njemu uživa.",button:"REZERVIŠITE SADA ↗"},
-gallery:{eyebrow:"TRENuci U CASA OLIVA",title:"Pogled izbliza.",desc:"Ukusi, atmosfera i detalji koji svaku posetu čine posebnom."},
-reservation:{eyebrow:"POSЕTITE NAS",title:"Vaš sto vas čeka.",desc:"Isplanirajte posetu i provedite prijatno veče u Casa Oliva.",addresslabel:"ADRESA",address:"Priština, Kosovo",hourslabel:"RADNO VREME",hours:"Ponedeljak – Nedelja · 10:00 – 23:00",phoneLabel:"TELEFON"},
-form:{title:"Zahtev za rezervaciju.",name:"IME I PREZIME",phone:"TELEFON",date:"DATUM",time:"VREME",chooseTime:"Izaberite vreme",guests:"BROJ GOSTIJU",message:"DODATNA NAPOMENA",placeholder:"Imate li posebne zahteve?",submit:"POŠALJITE ZAHTEV ↗",demo:"Ovo je demonstracioni formular. Rezervacija nije poslata."},
-demo:{note:"Ova stranica je demonstracija ZenTR Studio. Sadržaj i podaci su ilustrativni. Svaki biznis dobija prilagođen dizajn."},
-footer:{desc:"Posebni ukusi. Nezaboravni trenuci.",rights:"Sva prava zadržana."}
+experience:{kicker:"VIŠE OD VEČERE",title:"Ostanite zbog<br><em>doživljaja.</em>",desc:"Posebna večera, važan sastanak ili jednostavno veče bez posebnog razloga. Casa Oliva je pravo mesto za uživanje.",button:"REZERVIŠITE STO"},
+gallery:{kicker:"ZAVIRITE U NAŠ SVET",title:"Atmosfera.",desc:"Mali detalji, prelepa jela i atmosfera koja svaku posetu čini posebnom."},
+reservation:{kicker:"VAŠ STO VAS ČEKA",title:"Učinimo<br><em>to posebnim.</em>",desc:"Isplanirajte posetu, a ostalo prepustite nama. Radujemo se vašem dolasku.",addresslabel:"ADRESA",address:"Priština, Kosovo",hourslabel:"RADNO VREME",hours:"Ponedeljak – Nedelja · 10:00 – 23:00",phoneLabel:"TELEFON"},
+form:{title:"Rezervišite sto.",desc:"Recite nam detalje vaše posete.",name:"IME I PREZIME",phone:"BROJ TELEFONA",date:"DATUM",time:"VREME",choose:"Izaberite vreme",guests:"BROJ GOSTIJU",message:"POSEBNI ZAHTEVI",placeholder:"Imate li posebne zahteve?",submit:"POŠALJITE ZAHTEV",demo:"Ovo je demonstracioni formular. Prava rezervacija nije poslata."},
+demo:{notice:"Ova stranica je demonstracija ZenTR Studio. Sadržaj, cene i podaci su ilustrativni. Svaki pravi biznis dobija poseban dizajn."},
+footer:{desc:"Autentični ukusi, posebna atmosfera i trenuci za pamćenje.",explore:"ISTRAŽITE",visit:"PRONAĐITE NAS",rights:"Sva prava zadržana."}
 },
-
 ru:{
-topnote:"СВЕЖИЕ ИНГРЕДИЕНТЫ · МЕСТНЫЕ ВКУСЫ · НЕЗАБЫВАЕМЫЕ МОМЕНТЫ",
-nav:{about:"О нас",menu:"Меню",gallery:"Галерея",contact:"Контакты",book:"ЗАБРОНИРОВАТЬ СТОЛ"},
-hero:{eyebrow:"ВКУС, КОТОРЫЙ ЗАПОМНИТСЯ",title:"Еда, приготовленная<br>с <em>любовью.</em><br>Поданная с душой.",desc:"Особенная гастрономическая атмосфера, где свежие ингредиенты, сезонные вкусы и тёплое гостеприимство встречаются в каждом блюде.",button:"СМОТРЕТЬ МЕНЮ ↗",link:"Наша история",meta1:"СВЕЖИЕ ИНГРЕДИЕНТЫ",meta2:"СЕЗОННЫЕ ВКУСЫ",meta3:"ТЁПЛОЕ ГОСТЕПРИИМСТВО",label:"ПРИГОТОВЛЕНО С ЗАБОТОЙ",label2:"Каждая деталь важна."},
-intro:{eyebrow:"КАЧЕСТВО ПРЕЖДЕ ВСЕГО",title:"Немного средиземноморского вкуса.",desc:"Мы верим, что хорошая еда не нуждается в лишних словах. Качественные ингредиенты, продуманные рецепты и атмосфера, в которой каждый гость чувствует себя желанным."},
-about:{eyebrow:"О CASA OLIVA",title:"Больше, чем еда. Момент для наслаждения.",desc1:"Casa Oliva — концепция ресторана, вдохновлённая средиземноморскими вкусами и удовольствием от совместной трапезы.",desc2:"От выбора ингредиентов до подачи каждого блюда — каждая деталь продумана для приятного впечатления.",point1:"Свежесть",point1sub:"Сезонные ингредиенты",point2:"Забота",point2sub:"Ежедневное приготовление"},
-menu:{eyebrow:"ОТКРОЙТЕ ДЛЯ СЕБЯ ВКУСЫ",title:"Наше фирменное меню.",desc:"Подборка блюд из качественных ингредиентов с вниманием к каждой детали.",all:"Всё",starters:"Закуски",mains:"Основные блюда",desserts:"Десерты",note:"* Блюда и цены приведены в качестве примеров для демонстрации.",items:[
-["Классическая брускетта","Поджаренный хлеб, свежие помидоры, базилик и оливковое масло.","starter","€6"],
-["Буррата с томатами","Нежная буррата, сезонные томаты и свежий песто.","starter","€9"],
-["Средиземноморский салат","Свежие овощи, оливки, сыр фета и оливковое масло.","starter","€8"],
-["Креветки с чесноком","Свежие креветки с чесноком, лимоном и петрушкой.","starter","€12"],
+nav:{story:"НАША ИСТОРИЯ",menu:"МЕНЮ",gallery:"ГАЛЕРЕЯ",contact:"КОНТАКТЫ",book:"ЗАБРОНИРОВАТЬ СТОЛ ↗"},
+hero:{label:"СОВРЕМЕННАЯ СРЕДИЗЕМНОМОРСКАЯ КУХНЯ",title:"Вкус чего-то<br><em>особенного</em><br>и прекрасного.",desc:"Путешествие по Средиземноморью через аутентичные вкусы, свежие ингредиенты и моменты, которыми хочется делиться.",button:"СМОТРЕТЬ МЕНЮ",link:"УЗНАТЬ НАШУ ИСТОРИЮ",stat1:"СВЕЖЕЕ КАЖДЫЙ ДЕНЬ",stat2:"ПРИГОТОВЛЕНО С ЗАБОТОЙ",stat3:"СЕЗОННЫЕ ПРОДУКТЫ",scroll:"ЛИСТАЙТЕ НИЖЕ ↓"},
+story:{kicker:"ИСТОРИЯ ЗА ВКУСОМ",title:"Не просто еда.<br><em>Ощущение.</em>",p1:"Casa Oliva вдохновлена средиземноморским образом жизни: вкусной едой, близкими людьми и временем, чтобы наслаждаться моментом.",p2:"Мы видим каждое блюдо как сочетание тщательно отобранных ингредиентов, творчества и любви к гастрономии.",link:"НАША ФИЛОСОФИЯ"},
+values:{one:"Свежесть от природы.",onep:"Тщательно отобранные ингредиенты и сезонные продукты с аутентичным вкусом.",two:"Приготовлено с душой.",twop:"Каждый рецепт создаётся с вниманием, творчеством и уважением к ингредиентам.",three:"Моменты, которые важны.",threep:"Атмосфера для приятных бесед, хорошей компании и красивых воспоминаний."},
+menu:{kicker:"ЧТО-ТО ДЛЯ КАЖДОГО",title:"Меню.",desc:"От лёгких закусок до фирменных блюд — у каждого вкуса своя история.",all:"ВСЁ",starters:"ЗАКУСКИ",mains:"ОСНОВНЫЕ БЛЮДА",desserts:"ДЕСЕРТЫ",note:"* Блюда и цены указаны в качестве примера.",currency:"ЦЕНЫ В EUR",items:[
+["Классическая брускетта","Поджаренный хлеб, помидоры, базилик и оливковое масло.","starter","€6"],
+["Буррата с томатами","Нежная буррата, сезонные томаты и песто.","starter","€9"],
+["Средиземноморский салат","Свежие овощи, оливки и сыр фета.","starter","€8"],
+["Креветки с чесноком","Креветки, чеснок, лимон и петрушка.","starter","€12"],
 ["Паста с трюфелем","Свежая паста с трюфельным кремом и пармезаном.","main","€16"],
-["Запечённый лосось","Запечённый лосось, сезонные овощи и лимонный соус.","main","€19"],
-["Ризотто с грибами","Кремовый рис со свежими грибами и пармезаном.","main","€15"],
+["Запечённый лосось","Лосось, сезонные овощи и лимонный соус.","main","€19"],
+["Ризотто с грибами","Кремовый рис с грибами и пармезаном.","main","€15"],
 ["Фирменный стейк","Стейк на гриле с картофелем и фирменным соусом.","main","€23"],
-["Тирамису","Крем маскарпоне, кофе и какао.","dessert","€7"],
+["Тирамису","Маскарпоне, кофе и какао.","dessert","€7"],
 ["Чизкейк","Нежный чизкейк со свежими фруктами.","dessert","€7"],
 ["Панна-котта","Итальянский ванильный десерт с лесными ягодами.","dessert","€6"],
 ["Шоколадный торт","Насыщенный десерт из тёмного шоколада.","dessert","€7"]
 ]},
-feature:{eyebrow:"ОСОБЕННАЯ АТМОСФЕРА",title:"Хорошая еда заслуживает хорошей компании.",desc:"Романтический ужин, встреча с друзьями или особенное событие. Каждый момент стоит того, чтобы им наслаждаться.",button:"ЗАБРОНИРОВАТЬ ↗"},
-gallery:{eyebrow:"МОМЕНТЫ CASA OLIVA",title:"Взгляд поближе.",desc:"Вкусы, атмосфера и детали, которые делают каждый визит особенным."},
-reservation:{eyebrow:"ЖДЁМ ВАС",title:"Ваш столик уже ждёт.",desc:"Запланируйте визит и проведите приятный вечер в Casa Oliva.",addresslabel:"АДРЕС",address:"Приштина, Косово",hourslabel:"ЧАСЫ РАБОТЫ",hours:"Понедельник – Воскресенье · 10:00 – 23:00",phoneLabel:"ТЕЛЕФОН"},
-form:{title:"Запрос на бронирование.",name:"ИМЯ И ФАМИЛИЯ",phone:"ТЕЛЕФОН",date:"ДАТА",time:"ВРЕМЯ",chooseTime:"Выберите время",guests:"КОЛИЧЕСТВО ГОСТЕЙ",message:"ДОПОЛНИТЕЛЬНОЕ ПРИМЕЧАНИЕ",placeholder:"Есть особые пожелания?",submit:"ОТПРАВИТЬ ЗАПРОС ↗",demo:"Это демонстрационная форма. Бронирование не отправлено."},
-demo:{note:"Эта страница — демонстрация ZenTR Studio. Содержание и данные приведены для примера. Для каждого бизнеса создаётся индивидуальный дизайн."},
-footer:{desc:"Особенные вкусы. Незабываемые моменты.",rights:"Все права защищены."}
+experience:{kicker:"БОЛЬШЕ, ЧЕМ УЖИН",title:"Останьтесь ради<br><em>впечатлений.</em>",desc:"Особенный ужин, важная встреча или просто приятный вечер без повода. Casa Oliva — место, где можно наслаждаться моментом.",button:"ЗАБРОНИРОВАТЬ"},
+gallery:{kicker:"ЗАГЛЯНИТЕ В НАШ МИР",title:"Атмосфера.",desc:"Маленькие детали, красивые блюда и атмосфера, которая делает каждый визит особенным."},
+reservation:{kicker:"ВАШ СТОЛИК ВАС ЖДЁТ",title:"Сделаем этот<br><em>вечер особенным.</em>",desc:"Запланируйте визит, а остальное оставьте нам. Будем рады видеть вас в Casa Oliva.",addresslabel:"АДРЕС",address:"Приштина, Косово",hourslabel:"ЧАСЫ РАБОТЫ",hours:"Понедельник – Воскресенье · 10:00 – 23:00",phoneLabel:"ТЕЛЕФОН"},
+form:{title:"Забронируйте столик.",desc:"Расскажите нам о деталях вашего визита.",name:"ИМЯ И ФАМИЛИЯ",phone:"НОМЕР ТЕЛЕФОНА",date:"ДАТА",time:"ВРЕМЯ",choose:"Выберите время",guests:"КОЛИЧЕСТВО ГОСТЕЙ",message:"ПОЖЕЛАНИЯ",placeholder:"Есть особые пожелания?",submit:"ОТПРАВИТЬ ЗАПРОС",demo:"Это демонстрационная форма. Реальное бронирование не отправлено."},
+demo:{notice:"Эта страница — демонстрация ZenTR Studio. Содержание, цены и данные приведены для примера. Для каждого бизнеса создаётся индивидуальный дизайн."},
+footer:{desc:"Аутентичные вкусы, особенная атмосфера и незабываемые моменты.",explore:"РАЗДЕЛЫ",visit:"НАЙДИТЕ НАС",rights:"Все права защищены."}
 }
 };
 
-const images = [
-"https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=300&q=80",
-"https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=300&q=80",
-"https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=300&q=80",
-"https://images.unsplash.com/photo-1565680018434-b513d5e5fd47?auto=format&fit=crop&w=300&q=80",
-"https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=300&q=80",
-"https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=300&q=80",
-"https://images.unsplash.com/photo-1476124369491-e7addf5db371?auto=format&fit=crop&w=300&q=80",
-"https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=300&q=80",
-"https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?auto=format&fit=crop&w=300&q=80",
-"https://images.unsplash.com/photo-1533134242443-d4fd215305ad?auto=format&fit=crop&w=300&q=80",
-"https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=300&q=80",
-"https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=300&q=80"
+const photos=[
+"https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=450&q=85",
+"https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=450&q=85",
+"https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=450&q=85",
+"https://images.unsplash.com/photo-1565680018434-b513d5e5fd47?auto=format&fit=crop&w=450&q=85",
+"https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=450&q=85",
+"https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=450&q=85",
+"https://images.unsplash.com/photo-1476124369491-e7addf5db371?auto=format&fit=crop&w=450&q=85",
+"https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=450&q=85",
+"https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?auto=format&fit=crop&w=450&q=85",
+"https://images.unsplash.com/photo-1533134242443-d4fd215305ad?auto=format&fit=crop&w=450&q=85",
+"https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=450&q=85",
+"https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=450&q=85"
 ];
 
-const getValue = (obj,path) => path.split(".").reduce((v,k)=>v && v[k] !== undefined ? v[k] : undefined,obj);
-
-function applyLanguage(lang){
-  const selected = languages.includes(lang) ? lang : defaultLanguage;
-  const data = translations[selected];
-
-  document.documentElement.lang = selected;
-
-  document.querySelectorAll("[data-i18n]").forEach(el=>{
-    const value = getValue(data,el.dataset.i18n);
-    if(typeof value === "string") el.textContent = value;
-  });
-
-  document.querySelectorAll("[data-i18n-html]").forEach(el=>{
-    const value = getValue(data,el.dataset.i18nHtml);
-    if(typeof value === "string") el.innerHTML = value;
-  });
-
-  document.querySelectorAll("[data-i18n-placeholder]").forEach(el=>{
-    const value = getValue(data,el.dataset.i18nPlaceholder);
-    if(typeof value === "string") el.placeholder = value;
-  });
-
-  const button = document.getElementById("language-button");
-  button.textContent = flags[selected];
-  button.setAttribute("aria-label",selected);
-  document.querySelectorAll("[data-lang]").forEach(el=>{
-    el.classList.toggle("active",el.dataset.lang === selected);
-    el.setAttribute("aria-pressed",String(el.dataset.lang === selected));
-  });
-
-  document.title = selected === "sq" ? "CASA OLIVA — Restorant" :
-    selected === "tr" ? "CASA OLIVA — Restoran" :
-    selected === "sr" ? "CASA OLIVA — Restoran" :
-    selected === "ru" ? "CASA OLIVA — Ресторан" : "CASA OLIVA — Restaurant";
-
-  try{localStorage.setItem("nova-language",selected)}catch(e){}
-  renderMenu(activeCategory);
-}
-
-let activeCategory = "all";
+const get=(obj,path)=>path.split(".").reduce((v,k)=>v&&v[k]!==undefined?v[k]:undefined,obj);
+let currentCategory="all";
 
 function renderMenu(category){
-  activeCategory = category;
-  const lang = document.documentElement.lang || defaultLanguage;
-  const items = translations[lang].menu.items;
-  const grid = document.getElementById("menu-grid");
-  grid.replaceChildren();
+ currentCategory=category;
+ const lang=document.documentElement.lang;
+ const data=translations[lang].menu.items;
+ const grid=document.getElementById("menu-grid");
+ grid.replaceChildren();
 
-  items.forEach((item,index)=>{
-    if(category !== "all" && item[2] !== category) return;
-
-    const article = document.createElement("article");
-    article.className = "menu-item";
-
-    const img = document.createElement("img");
-    img.src = images[index];
-    img.alt = item[0];
-    img.loading = "lazy";
-
-    const info = document.createElement("div");
-    info.className = "menu-info";
-
-    const title = document.createElement("h3");
-    title.textContent = item[0];
-
-    const desc = document.createElement("p");
-    desc.textContent = item[1];
-
-    const price = document.createElement("span");
-    price.className = "menu-price";
-    price.textContent = item[3];
-
-    info.append(title,desc);
-    article.append(img,info,price);
-    grid.append(article);
-  });
-
-  document.querySelectorAll(".menu-tab").forEach(btn=>{
-    btn.classList.toggle("active",btn.dataset.category === category);
-  });
+ data.forEach((item,index)=>{
+  if(category!=="all"&&item[2]!==category)return;
+  const card=document.createElement("article");
+  card.className="menu-card";
+  const img=document.createElement("img");
+  img.src=photos[index];img.alt=item[0];img.loading="lazy";
+  const content=document.createElement("div");
+  content.className="menu-card-content";
+  const top=document.createElement("div");
+  top.className="menu-card-top";
+  const title=document.createElement("h3");
+  title.textContent=item[0];
+  const price=document.createElement("span");
+  price.className="menu-price";price.textContent=item[3];
+  const desc=document.createElement("p");
+  desc.textContent=item[1];
+  top.append(title,price);
+  content.append(top,desc);
+  card.append(img,content);
+  grid.append(card);
+ });
+ document.querySelectorAll(".menu-tab").forEach(btn=>{
+  btn.classList.toggle("active",btn.dataset.category===category);
+ });
 }
 
-document.getElementById("menu-tabs").addEventListener("click",event=>{
-  const button = event.target.closest("[data-category]");
-  if(!button) return;
-  renderMenu(button.dataset.category);
+function setLanguage(lang){
+ if(!languages.includes(lang))lang="sq";
+ const data=translations[lang];
+ document.documentElement.lang=lang;
+
+ document.querySelectorAll("[data-i18n]").forEach(el=>{
+  const value=get(data,el.dataset.i18n);
+  if(typeof value==="string")el.textContent=value;
+ });
+ document.querySelectorAll("[data-i18n-html]").forEach(el=>{
+  const value=get(data,el.dataset.i18nHtml);
+  if(typeof value==="string")el.innerHTML=value;
+ });
+ document.querySelectorAll("[data-i18n-placeholder]").forEach(el=>{
+  const value=get(data,el.dataset.i18nPlaceholder);
+  if(typeof value==="string")el.placeholder=value;
+ });
+
+ document.getElementById("lang-trigger").textContent={sq:"🇦🇱",en:"🇬🇧",tr:"🇹🇷",sr:"🇷🇸",ru:"🇷🇺"}[lang];
+ document.querySelectorAll("[data-lang]").forEach(btn=>{
+  btn.classList.toggle("active",btn.dataset.lang===lang);
+ });
+ document.title={
+  sq:"CASA OLIVA — Restorant",
+  en:"CASA OLIVA — Restaurant",
+  tr:"CASA OLIVA — Restoran",
+  sr:"CASA OLIVA — Restoran",
+  ru:"CASA OLIVA — Ресторан"
+ }[lang];
+
+ try{localStorage.setItem("nova-language",lang)}catch(e){}
+ renderMenu(currentCategory);
+}
+
+document.getElementById("menu-tabs").addEventListener("click",e=>{
+ const btn=e.target.closest("[data-category]");
+ if(btn)renderMenu(btn.dataset.category);
 });
 
-const languageButton = document.getElementById("language-button");
-const languageOptions = document.getElementById("language-options");
+const langTrigger=document.getElementById("lang-trigger");
+const langList=document.getElementById("lang-list");
 
-languageButton.addEventListener("click",event=>{
-  event.stopPropagation();
-  const open = languageOptions.classList.toggle("open");
-  languageButton.setAttribute("aria-expanded",String(open));
+langTrigger.addEventListener("click",e=>{
+ e.stopPropagation();
+ const open=langList.classList.toggle("open");
+ langTrigger.setAttribute("aria-expanded",String(open));
+});
+langList.addEventListener("click",e=>{
+ const btn=e.target.closest("[data-lang]");
+ if(!btn)return;
+ setLanguage(btn.dataset.lang);
+ langList.classList.remove("open");
+ langTrigger.setAttribute("aria-expanded","false");
+});
+document.addEventListener("click",e=>{
+ if(!e.target.closest(".lang-wrap")){
+  langList.classList.remove("open");
+  langTrigger.setAttribute("aria-expanded","false");
+ }
 });
 
-languageOptions.addEventListener("click",event=>{
-  const button = event.target.closest("[data-lang]");
-  if(!button) return;
-  applyLanguage(button.dataset.lang);
-  languageOptions.classList.remove("open");
-  languageButton.setAttribute("aria-expanded","false");
+const header=document.getElementById("header");
+const toggle=document.getElementById("menu-toggle");
+toggle.addEventListener("click",()=>{
+ const open=header.classList.toggle("menu-open");
+ toggle.setAttribute("aria-expanded",String(open));
+});
+document.querySelectorAll("#navigation a").forEach(a=>{
+ a.addEventListener("click",()=>{
+  header.classList.remove("menu-open");
+  toggle.setAttribute("aria-expanded","false");
+ });
+});
+document.addEventListener("keydown",e=>{
+ if(e.key==="Escape"){
+  langList.classList.remove("open");
+  header.classList.remove("menu-open");
+  langTrigger.setAttribute("aria-expanded","false");
+  toggle.setAttribute("aria-expanded","false");
+ }
 });
 
-document.addEventListener("click",event=>{
-  if(!event.target.closest(".language-menu")){
-    languageOptions.classList.remove("open");
-    languageButton.setAttribute("aria-expanded","false");
-  }
+const date=document.getElementById("guest-date");
+const now=new Date();
+date.min=new Date(now.getTime()-now.getTimezoneOffset()*60000).toISOString().slice(0,10);
+
+document.getElementById("booking-form").addEventListener("submit",e=>{
+ e.preventDefault();
+ document.getElementById("form-message").style.display="block";
 });
 
-const header = document.querySelector(".header");
-const menuToggle = document.getElementById("menu-toggle");
-const nav = document.getElementById("site-navigation");
+document.getElementById("year").textContent=new Date().getFullYear();
 
-menuToggle.addEventListener("click",()=>{
-  const open = header.classList.toggle("menu-open");
-  menuToggle.setAttribute("aria-expanded",String(open));
-});
-
-nav.querySelectorAll("a").forEach(link=>{
-  link.addEventListener("click",()=>{
-    header.classList.remove("menu-open");
-    menuToggle.setAttribute("aria-expanded","false");
-  });
-});
-
-document.addEventListener("keydown",event=>{
-  if(event.key === "Escape"){
-    languageOptions.classList.remove("open");
-    header.classList.remove("menu-open");
-    languageButton.setAttribute("aria-expanded","false");
-    menuToggle.setAttribute("aria-expanded","false");
-  }
-});
-
-const dateInput = document.getElementById("guest-date");
-const today = new Date();
-const localToday = new Date(today.getTime()-today.getTimezoneOffset()*60000).toISOString().split("T")[0];
-dateInput.min = localToday;
-
-document.getElementById("booking-form").addEventListener("submit",event=>{
-  event.preventDefault();
-  const message = document.getElementById("form-message");
-  message.style.display = "block";
-});
-
-document.getElementById("year").textContent = new Date().getFullYear();
-
-let initialLanguage = defaultLanguage;
+let initial="sq";
 try{
-  const saved = localStorage.getItem("nova-language");
-  if(languages.includes(saved)) initialLanguage = saved;
+ const saved=localStorage.getItem("nova-language");
+ if(languages.includes(saved))initial=saved;
 }catch(e){}
-
-applyLanguage(initialLanguage);
+setLanguage(initial);
 })();
 </script>
 </body>
