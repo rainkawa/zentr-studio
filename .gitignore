@@ -27,3 +27,12 @@ venv/
 # Build output
 dist/
 build/
+
+# ZenTR V5.3 development cleanup
+/__pycache__/
+/backups/
+/*.py
+/locales/*.before-*.json
+/*backup*.html
+/*before*.html
+/*broken*.html
