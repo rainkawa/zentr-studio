@@ -409,6 +409,10 @@
     "how-we-work": [
       "Kako radimo | ZenTR Studio",
       "Upoznajte proces izrade vašeg sajta: planiranje, dizajn, razvoj, odobrenje i objavljivanje."
+    ],
+    "404": [
+      "Stranica nije pronađena (404) | ZenTR Studio",
+      "Tražena stranica nije pronađena. Vratite se na ZenTR Studio i istražite naše dizajne i usluge."
     ]
   },
   "about": {
@@ -508,5 +512,15 @@
     "cta_desc": "Predstavite nam svoju ideju i zajedno ćemo pronaći pravo rešenje za vaše poslovanje.",
     "cta_button": "Razgovarajmo o projektu ↗",
     "footer_note": "JEDINSTVEN DIZAJN · TRANSPARENTAN PROCES"
+  },
+  "error404": {
+    "eyebrow": "GREŠKA 404 · STRANICA NIJE PRONAĐENA",
+    "title": "Ova stranica nije pronađena.",
+    "description": "Adresa koju ste uneli ne postoji ili je možda premeštena. Ipak možete istražiti šta ZenTR Studio nudi.",
+    "home": "Nazad na početnu stranicu",
+    "demos": "Pogledajte dizajne",
+    "contact": "Kontaktirajte nas",
+    "note": "BEZ BRIGE. VRATIMO SE NA PRAVI PUT.",
+    "code": "NIJE PRONAĐENO"
   }
 }

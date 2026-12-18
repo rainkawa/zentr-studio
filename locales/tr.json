@@ -409,6 +409,10 @@
     "how-we-work": [
       "Nasıl Çalışıyoruz | ZenTR Studio",
       "Web sitesi yapım sürecimizi keşfedin: planlama, tasarım, geliştirme, onay ve yayına alma."
+    ],
+    "404": [
+      "Sayfa Bulunamadı (404) | ZenTR Studio",
+      "Aradığınız sayfa bulunamadı. ZenTR Studio ana sayfasına dönerek tasarımlarımızı ve hizmetlerimizi keşfedin."
     ]
   },
   "about": {
@@ -508,5 +512,15 @@
     "cta_desc": "Bize fikrinizi anlatın, işletmeniz için doğru çözümü birlikte belirleyelim.",
     "cta_button": "Projenizi konuşalım ↗",
     "footer_note": "ÖZEL TASARIM · ŞEFFAF SÜREÇ"
+  },
+  "error404": {
+    "eyebrow": "404 HATASI · SAYFA BULUNAMADI",
+    "title": "Bu sayfa bulunamadı.",
+    "description": "Girdiğin adres mevcut değil veya taşınmış olabilir. Yine de ZenTR Studio çalışmalarını keşfetmeye devam edebilirsin.",
+    "home": "Ana sayfaya dön",
+    "demos": "Tasarımları keşfet",
+    "contact": "İletişime geç",
+    "note": "SORUN DEĞİL. DOĞRU YOLU BİRLİKTE BULALIM.",
+    "code": "BULUNAMADI"
   }
 }

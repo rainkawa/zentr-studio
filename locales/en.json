@@ -409,6 +409,10 @@
     "how-we-work": [
       "How We Work | ZenTR Studio",
       "Discover our website creation process: planning, design, development, approval and launch."
+    ],
+    "404": [
+      "Page Not Found (404) | ZenTR Studio",
+      "The page you requested could not be found. Return to ZenTR Studio to explore our designs and services."
     ]
   },
   "about": {
@@ -508,5 +512,15 @@
     "cta_desc": "Tell us your idea and let's discuss the right solution for your business.",
     "cta_button": "Discuss your project ↗",
     "footer_note": "CUSTOM DESIGN · TRANSPARENT PROCESS"
+  },
+  "error404": {
+    "eyebrow": "ERROR 404 · PAGE NOT FOUND",
+    "title": "This page couldn't be found.",
+    "description": "The address you entered doesn't exist or may have been moved. You can still explore what ZenTR Studio has to offer.",
+    "home": "Back to homepage",
+    "demos": "Explore designs",
+    "contact": "Contact us",
+    "note": "NO WORRIES. LET'S GET YOU BACK ON TRACK.",
+    "code": "NOT FOUND"
   }
 }

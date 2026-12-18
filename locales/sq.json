@@ -409,6 +409,10 @@
     "how-we-work": [
       "Si Punojmë | ZenTR Studio",
       "Njihuni me procesin e krijimit të faqes suaj: planifikimi, dizajni, zhvillimi, miratimi dhe publikimi."
+    ],
+    "404": [
+      "Faqja nuk u gjet (404) | ZenTR Studio",
+      "Faqja që kërkoni nuk u gjet. Kthehuni te ZenTR Studio dhe eksploroni dizajnet dhe shërbimet tona."
     ]
   },
   "about": {
@@ -508,5 +512,15 @@
     "cta_desc": "Na tregoni idenë tuaj dhe le të diskutojmë zgjidhjen e duhur për biznesin tuaj.",
     "cta_button": "Diskutoni projektin ↗",
     "footer_note": "DIZAJN I PERSONALIZUAR · PROCES TRANSPARENT"
+  },
+  "error404": {
+    "eyebrow": "GABIMI 404 · FAQE E PANGJESHME",
+    "title": "Kjo faqe nuk u gjet.",
+    "description": "Adresa që kërkove nuk ekziston ose është zhvendosur. Por mund të vazhdosh të eksplorosh ZenTR Studio.",
+    "home": "Kthehu në faqen kryesore",
+    "demos": "Shiko dizajnet",
+    "contact": "Na kontakto",
+    "note": "MOS U SHQETËSO. LE TË GJEJMË RRUGËN E DUHUR.",
+    "code": "NUK U GJET"
   }
 }
