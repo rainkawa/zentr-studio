@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101114">
+<title>Website Design Prices &amp; Packages | ZenTR Studio</title>
+<link rel="stylesheet" href="assets/css/style.css">
+
+<style>
+/* PRICING PAGE */
+.pricing-page{background:var(--bg);min-height:100vh}
+.pricing-hero{
+ position:relative;overflow:hidden;min-height:480px;padding:100px 7% 80px;
+ display:flex;align-items:center;isolation:isolate;
+ border-bottom:1px solid var(--border);
+ background:radial-gradient(ellipse at 82% 45%,#a4f06b18,transparent 35%),#101114
+}
+.pricing-hero:after{
+ content:"";position:absolute;z-index:-1;width:340px;height:340px;
+ right:8%;top:50%;transform:translateY(-50%);
+ border:1px solid #a4f06b20;border-radius:50%;
+ box-shadow:0 0 0 35px #a4f06b06,0 0 0 70px #a4f06b03;
+ pointer-events:none
+}
+.pricing-hero-inner{max-width:750px}
+.pricing-kicker{
+ color:var(--accent);font-size:10px;letter-spacing:3px;font-weight:bold
+}
+.pricing-hero h1{
+ margin:25px 0;font-size:clamp(52px,7vw,86px);
+ line-height:1;letter-spacing:-5px;color:#f5f5f2
+}
+.pricing-hero h1 span{color:var(--accent)}
+.pricing-hero-copy{
+ max-width:530px;color:#b0b1b8;font-size:15px;line-height:1.9
+}
+.pricing-hero-actions{display:flex;gap:22px;align-items:center;flex-wrap:wrap;margin-top:30px}
+.pricing-text-link{
+ color:#ddd;font-size:12px;border-bottom:1px solid #555;padding-bottom:5px
+}
+.pricing-text-link:hover{color:var(--accent)}
+.pricing-index{
+ position:absolute;right:7%;bottom:35px;color:#777;font-size:10px;letter-spacing:2px
+}
+
+/* PROOF STRIP */
+.pricing-proof{
+ display:grid;grid-template-columns:repeat(4,1fr);
+ padding:0 7%;background:#15161a;border-bottom:1px solid var(--border)
+}
+.pricing-proof div{
+ min-height:80px;display:flex;align-items:center;gap:12px;
+ padding:15px;border-right:1px solid var(--border)
+}
+.pricing-proof div:first-child{border-left:1px solid var(--border)}
+.pricing-proof b{color:var(--accent);font-size:18px;font-weight:500}
+.pricing-proof span{color:#c2c3c7;font-size:9px;letter-spacing:1px;line-height:1.6}
+
+/* PRICES */
+.pricing-section{padding:95px 7%}
+.pricing-section-head{
+ display:flex;justify-content:space-between;align-items:end;
+ gap:30px;margin-bottom:40px
+}
+.pricing-section-head h2{max-width:550px;margin-top:8px;color:var(--text)}
+.pricing-section-head>p{
+ max-width:330px;color:#a8a9b0;font-size:13px;line-height:1.9
+}
+.pricing-cards{
+ display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px
+}
+.pricing-card{
+ display:flex;flex-direction:column;min-width:0;padding:30px;
+ background:linear-gradient(145deg,#1b1c21,#15161a);
+ border:1px solid #34353c;transition:.25s
+}
+.pricing-card:hover{transform:translateY(-4px);border-color:#a4f06b80}
+.pricing-card.featured{
+ border-color:#a4f06b80;
+ background:radial-gradient(ellipse at 100% 0%,#a4f06b14,transparent 45%),#171a17
+}
+.pricing-card-head{
+ display:flex;justify-content:space-between;align-items:center;
+ gap:10px;margin-bottom:25px
+}
+.pricing-label{color:var(--accent);font-size:9px;letter-spacing:2px;font-weight:bold}
+.pricing-number{color:#777;font-size:9px;letter-spacing:1px}
+.pricing-card h3{color:#f5f5f2;font-size:25px;margin-bottom:9px}
+.pricing-description{min-height:48px;color:#aeb0b7;font-size:12px;line-height:1.8}
+.pricing-price{
+ display:flex;align-items:baseline;flex-wrap:wrap;gap:10px;
+ margin:25px 0 22px;padding-bottom:22px;border-bottom:1px solid #35363c
+}
+.pricing-price strong{font-size:48px;line-height:1;color:#f5f5f2;letter-spacing:-2px}
+.pricing-price span{color:#999;font-size:11px}
+.pricing-price small{flex-basis:100%;color:#858790;font-size:10px}
+.pricing-card ul{
+ list-style:none;display:grid;gap:13px;margin:0 0 28px
+}
+.pricing-card li{
+ display:flex;gap:10px;color:#d1d2d5;font-size:12px;line-height:1.6
+}
+.pricing-card li:before{content:"✓";color:var(--accent);font-weight:bold}
+.pricing-card .button{margin-top:auto;text-align:center}
+.pricing-card .button.secondary{color:#eee;border-color:#505159}
+.pricing-card .button.secondary:hover{border-color:var(--accent);color:var(--accent)}
+.pricing-card-note{margin-top:14px;color:#898b93;font-size:10px;line-height:1.7}
+.pricing-footnote{
+ margin-top:25px;padding:18px 20px;border-left:2px solid var(--accent);
+ background:#17191a;color:#aeb0b7;font-size:11px;line-height:1.8
+}
+
+/* INCLUDED */
+.included-section{
+ background:#15161a;border-top:1px solid var(--border);
+ border-bottom:1px solid var(--border)
+}
+.included-layout{
+ display:grid;grid-template-columns:.85fr 1.15fr;gap:70px;align-items:start
+}
+.included-layout h2{max-width:430px;margin-top:8px;color:var(--text)}
+.included-intro{max-width:400px;margin-top:18px;color:#aeb0b7;font-size:13px;line-height:1.9}
+.included-list{border-top:1px solid #37383e}
+.included-item{
+ display:grid;grid-template-columns:42px 1fr;gap:14px;
+ padding:20px 0;border-bottom:1px solid #37383e
+}
+.included-item>span{color:var(--accent);font-size:11px}
+.included-item h3{color:#f1f1ee;font-size:14px;margin-bottom:5px}
+.included-item p{color:#a4a6ad;font-size:11px;line-height:1.8}
+
+/* PROCESS */
+.pricing-process{
+ display:grid;grid-template-columns:repeat(3,1fr);
+ margin-top:40px;border:1px solid var(--border)
+}
+.pricing-step{padding:25px;border-right:1px solid var(--border)}
+.pricing-step:last-child{border-right:0}
+.pricing-step>span{color:var(--accent);font-size:10px;letter-spacing:2px}
+.pricing-step h3{margin:18px 0 8px;color:#f5f5f2;font-size:17px}
+.pricing-step p{color:#aeb0b7;font-size:11px;line-height:1.8}
+
+/* FAQ */
+.pricing-faq{display:grid;grid-template-columns:.7fr 1.3fr;gap:65px}
+.pricing-faq h2{margin-top:8px;color:var(--text)}
+.faq-list{border-top:1px solid #393a40}
+.faq-item{padding:20px 0;border-bottom:1px solid #393a40}
+.faq-item h3{color:#f1f1ee;font-size:13px;margin-bottom:8px}
+.faq-item p{color:#aeb0b7;font-size:11px;line-height:1.85}
+
+/* FINAL CTA */
+.pricing-final{
+ padding:90px 7%;text-align:center;
+ border-top:1px solid var(--border);
+ background:radial-gradient(ellipse at 50% 110%,#a4f06b19,transparent 58%),#15161a
+}
+.pricing-final h2{
+ max-width:730px;margin:0 auto 16px;color:#f5f5f2;
+ font-size:clamp(36px,5.5vw,62px);letter-spacing:-2.5px
+}
+.pricing-final p{
+ max-width:490px;margin:0 auto 28px;color:#aeb0b7;
+ font-size:13px;line-height:1.9
+}
+.pricing-final-meta{
+ display:block;margin-top:25px;color:#858790;font-size:9px;letter-spacing:2px
+}
+
+/* RESPONSIVE */
+@media(max-width:850px){
+ .pricing-proof{grid-template-columns:repeat(2,1fr)}
+ .pricing-proof div:nth-child(3){border-left:1px solid var(--border)}
+ .pricing-section-head{align-items:start;flex-direction:column;gap:12px}
+ .included-layout,.pricing-faq{grid-template-columns:1fr;gap:35px}
+}
+@media(max-width:620px){
+ .pricing-hero{min-height:0;padding:80px 6% 95px}
+ .pricing-hero h1{font-size:53px;letter-spacing:-3px}
+ .pricing-hero-copy{font-size:13px}
+ .pricing-hero:after{width:230px;height:230px;right:-110px;top:65%}
+ .pricing-index{right:6%;bottom:25px}
+ .pricing-proof{padding:0 6%}
+ .pricing-proof div{min-height:70px;padding:12px 8px;gap:8px}
+ .pricing-proof span{font-size:8px;letter-spacing:.5px}
+ .pricing-proof b{font-size:14px}
+ .pricing-section{padding:75px 6%}
+ .pricing-section-head h2,.included-layout h2,.pricing-faq h2{font-size:39px;letter-spacing:-2px}
+ .pricing-cards{grid-template-columns:1fr}
+ .pricing-card{padding:24px}
+ .pricing-description{min-height:0}
+ .pricing-price strong{font-size:43px}
+ .pricing-process{grid-template-columns:1fr}
+ .pricing-step{border-right:0;border-bottom:1px solid var(--border)}
+ .pricing-step:last-child{border-bottom:0}
+ .pricing-final{padding:75px 6%}
+ .pricing-final h2{font-size:42px;letter-spacing:-2px}
+}
+
+/* PRICING CARD TEXT LAYOUT FIX */
+.pricing-cards{align-items:stretch}
+.pricing-card{
+  min-width:0;
+  height:100%;
+  overflow:hidden;
+  overflow-wrap:break-word;
+}
+.pricing-card h3{
+  min-width:0;
+  line-height:1.25;
+  overflow-wrap:anywhere;
+}
+.pricing-description{
+  min-height:0;
+  margin:0;
+  line-height:1.75;
+  overflow-wrap:anywhere;
+  word-break:normal;
+}
+.pricing-price{
+  min-width:0;
+  align-items:flex-start;
+  flex-wrap:wrap;
+  gap:8px 10px;
+}
+.pricing-price strong{
+  flex:0 0 auto;
+  line-height:1.05;
+}
+.pricing-price span{
+  min-width:0;
+  max-width:100%;
+  align-self:flex-end;
+  line-height:1.5;
+  overflow-wrap:anywhere;
+}
+.pricing-price small{
+  flex:1 0 100%;
+  min-width:0;
+  line-height:1.65;
+  overflow-wrap:anywhere;
+}
+.pricing-card ul{
+  min-width:0;
+  padding:0;
+}
+.pricing-card li{
+  min-width:0;
+  align-items:flex-start;
+  line-height:1.7;
+  overflow-wrap:anywhere;
+  word-break:normal;
+}
+.pricing-card li:before{
+  flex:0 0 auto;
+  margin-top:1px;
+}
+.pricing-card-note{
+  min-width:0;
+  margin:14px 0 0;
+  line-height:1.7;
+  overflow-wrap:anywhere;
+  word-break:normal;
+}
+.pricing-card .button{
+  display:block;
+  width:100%;
+  white-space:normal;
+  line-height:1.5;
+  text-align:center;
+}
+@media(max-width:620px){
+  .pricing-card{height:auto}
+  .pricing-description{min-height:0}
+  .pricing-price{margin:20px 0;padding-bottom:18px}
+}
+
+</style>
+
+<meta name="description" content="Clear website design prices: business websites from €119, online stores from €269 and optional booking and ordering features.">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<meta name="author" content="ZenTR Studio">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="canonical" href="https://zentrstudio.com/pricing.html">
+<link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ZenTR Studio">
+<meta property="og:url" content="https://zentrstudio.com/pricing.html">
+<meta property="og:title" content="Website Design Prices &amp; Packages | ZenTR Studio">
+<meta property="og:description" content="Clear website design prices: business websites from €119, online stores from €269 and optional booking and ordering features.">
+<meta property="og:image" content="https://zentrstudio.com/assets/images/og-cover.png">
+<meta property="og:image:secure_url" content="https://zentrstudio.com/assets/images/og-cover.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ZenTR Studio — Digital Design and Development">
+<meta property="og:locale" content="sq_AL">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Website Design Prices &amp; Packages | ZenTR Studio">
+<meta name="twitter:description" content="Clear website design prices: business websites from €119, online stores from €269 and optional booking and ordering features.">
+<meta name="twitter:image" content="https://zentrstudio.com/assets/images/og-cover.png">
+<meta name="twitter:image:alt" content="ZenTR Studio — Digital Design and Development">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://zentrstudio.com/#organization",
+      "name": "ZenTR Studio",
+      "url": "https://zentrstudio.com/",
+      "description": "Independent digital design and development studio serving businesses in Kosovo and the Balkans.",
+      "logo": "https://zentrstudio.com/assets/images/favicon.svg",
+      "areaServed": {
+        "@type": "Country",
+        "name": "Kosovo"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+38349317381",
+        "contactType": "customer support",
+        "availableLanguage": [
+          "Albanian",
+          "English",
+          "Turkish",
+          "Serbian",
+          "Russian"
+        ]
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://zentrstudio.com/#website",
+      "url": "https://zentrstudio.com/",
+      "name": "ZenTR Studio",
+      "publisher": {
+        "@id": "https://zentrstudio.com/#organization"
+      },
+      "inLanguage": [
+        "sq",
+        "en",
+        "tr",
+        "sr",
+        "ru"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://zentrstudio.com/pricing.html#webpage",
+      "url": "https://zentrstudio.com/pricing.html",
+      "name": "Website Design Prices & Packages | ZenTR Studio",
+      "description": "Clear website design prices: business websites from €119, online stores from €269 and optional booking and ordering features.",
+      "isPartOf": {
+        "@id": "https://zentrstudio.com/#website"
+      },
+      "publisher": {
+        "@id": "https://zentrstudio.com/#organization"
+      },
+      "inLanguage": [
+        "sq",
+        "en",
+        "tr",
+        "sr",
+        "ru"
+      ],
+      "mainEntity": {
+        "@type": "OfferCatalog",
+        "name": "ZenTR Studio Website Packages",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "name": "Business Website",
+            "price": "119",
+            "priceCurrency": "EUR"
+          },
+          {
+            "@type": "Offer",
+            "name": "Online Store",
+            "price": "269",
+            "priceCurrency": "EUR"
+          },
+          {
+            "@type": "Offer",
+            "name": "Online Booking Add-on",
+            "price": "19",
+            "priceCurrency": "EUR"
+          },
+          {
+            "@type": "Offer",
+            "name": "WhatsApp Ordering Add-on",
+            "price": "9",
+            "priceCurrency": "EUR"
+          }
+        ]
+      }
+    }
+  ]
+}
+</script>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="dns-prefetch" href="//images.unsplash.com">
+</head>
+
+<body id="top" class="pricing-page">
+
+<a class="skip-link" href="#main-content" data-i18n="accessibility.skipToContent">Skip to main content</a>
+<header class="header">
+ <a class="logo" href="index.html">ZenTR<span>.</span></a>
+  <button class="menu-toggle" type="button"
+    aria-label="Open navigation"
+    aria-controls="site-navigation"
+    aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+
+ <nav class="primary-nav" id="site-navigation" aria-label="Main navigation">
+  <a href="demos.html" data-i18n="nav.demos">Demos</a>
+  <a href="services.html" data-i18n="nav.services">Services</a>
+  <a href="pricing.html" data-i18n="nav.pricing" aria-current="page">Pricing</a>
+  <a href="about.html" data-i18n="nav.about">About</a>
+  <a href="faq.html" data-i18n="nav.faq">FAQ</a>
+ <a href="contact.html" data-i18n="nav.contactPage">Contact</a>
+    <a href="how-we-work.html" data-i18n="nav.process">How We Work</a>
+
+ </nav>
+ <div class="header-actions">
+  <div class="language-menu">
+   <button id="language-button" type="button" aria-label="Choose language" aria-controls="language-options" aria-haspopup="menu" aria-expanded="false">🇦🇱</button>
+   <div id="language-options" class="language-options" role="menu" aria-label="Choose language" hidden="hidden">
+    <button type="button" data-lang="sq" role="menuitem" tabindex="-1">🇦🇱 Shqip</button>
+    <button type="button" data-lang="en" role="menuitem" tabindex="-1">🇬🇧 English</button>
+    <button type="button" data-lang="tr" role="menuitem" tabindex="-1">🇹🇷 Türkçe</button>
+    <button type="button" data-lang="sr" role="menuitem" tabindex="-1">🇷🇸 Српски</button>
+    <button type="button" data-lang="ru" role="menuitem" tabindex="-1">🇷🇺 Русский</button>
+   </div>
+  </div>
+  <a class="nav-button" href="https://wa.me/38349317381" target="_blank" rel="noopener noreferrer" data-i18n="nav.contact">Let's talk ↗</a>
+ </div>
+</header>
+
+<main id="main-content" tabindex="-1">
+
+<section class="pricing-hero">
+ <div class="pricing-hero-inner">
+  <div class="pricing-kicker">ZENTR STUDIO / <span data-i18n="pricing_page.k0">PRICING</span></div>
+  <h1><span data-i18n="pricing_page.k1">Clear prices.</span><br><span data-i18n="pricing_page.k2">No surprises.</span></h1>
+  <p class="pricing-hero-copy" data-i18n="pricing_page.k3">Professional websites and digital solutions at transparent prices.</p>
+  <div class="pricing-hero-actions">
+   <a class="button primary" href="#packages" data-i18n="pricing_page.k70">Explore packages ↓</a>
+   <a class="pricing-text-link" href="https://wa.me/38349317381" target="_blank" rel="noopener noreferrer" data-i18n="pricing_page.k69">Discuss your project ↗</a>
+  </div>
+ </div>
+ <span class="pricing-index" data-i18n="pricing_page.k71">01 — 04 / TRANSPARENT BY DESIGN</span>
+</section>
+
+<div class="pricing-proof">
+ <div><b>01</b><span data-i18n="pricing_page.k72">ONE-TIME PAYMENT</span></div>
+ <div><b>02</b><span data-i18n="pricing_page.k73">MADE FOR<br>YOUR BUSINESS</span></div>
+ <div><b>03</b><span data-i18n="pricing_page.k74">MOBILE-FIRST<br>DESIGN</span></div>
+ <div><b>04</b><span data-i18n="pricing_page.k75">NO HIDDEN<br>DESIGN FEES</span></div>
+</div>
+
+<section class="pricing-section" id="packages">
+ <div class="pricing-section-head">
+  <div>
+   <div class="eyebrow" data-i18n="pricing_page.k4">OUR PRICES</div>
+   <h2 data-i18n="pricing_page.k5">Choose the solution that suits you.</h2>
+  </div>
+  <p data-i18n="pricing_page.k6">One-time project fees. No monthly design charges.</p>
+ </div>
+
+ <div class="pricing-cards">
+
+  <article class="pricing-card featured">
+   <div class="pricing-card-head">
+    <span class="pricing-label" data-i18n="pricing_page.k9">BUSINESS FOUNDATION</span>
+    <span class="pricing-number">01 / FOUNDATION</span>
+   </div>
+   <h3 data-i18n="pricing_page.k7">Business Website</h3>
+   <p class="pricing-description" data-i18n="pricing_page.k8">A professional presentation website that builds trust, explains your services and makes it easy for customers to contact your business.</p>
+   <div class="pricing-price">
+    <strong>€119</strong><span data-i18n="pricing_page.k76">one-time payment</span>
+    <small data-i18n="pricing_page.revised.standardFixed"></small>
+   </div>
+   <ul>
+    <li data-i18n="pricing_page.revised.standard1"></li>
+    <li data-i18n="pricing_page.revised.standard2"></li>
+    <li data-i18n="pricing_page.revised.standard3"></li>
+    <li data-i18n="pricing_page.revised.standard4"></li>
+    <li data-i18n="pricing_page.revised.standard5"></li>
+    <li data-i18n="pricing_page.revised.standard6"></li>
+   </ul>
+   <a class="button primary" href="https://wa.me/38349317381?text=Hello%20ZenTR%2C%20I%27m%20interested%20in%20the%20Business%20Website%20package." target="_blank" rel="noopener noreferrer" data-i18n="pricing_page.k29">Choose this plan</a>
+   <p class="pricing-card-note" data-i18n="pricing_page.k81">A professional digital identity for your business, built to present your services and earn customer confidence.</p>
+  </article>
+
+  <article class="pricing-card">
+   <div class="pricing-card-head">
+    <span class="pricing-label" data-i18n="pricing_page.k90">OPTIONAL ADD-ON</span>
+    <span class="pricing-number">02 / BOOKINGS</span>
+   </div>
+   <h3 data-i18n="pricing_page.k15">Online Booking System</h3>
+   <p class="pricing-description" data-i18n="pricing_page.k16">Let customers send appointment or reservation requests directly from your website.</p>
+   <div class="pricing-price">
+    <strong>+€19</strong><span data-i18n="pricing_page.k77">one-time add-on</span>
+    <small data-i18n="pricing_page.k79">Added to the €119 business website package</small>
+   </div>
+   <ul>
+    <li data-i18n="pricing_page.k17">Online appointment request form</li>
+    <li data-i18n="pricing_page.k18">Customer contact and appointment details</li>
+    <li data-i18n="pricing_page.k85">Appointment date, time and customer details</li>
+    <li data-i18n="pricing_page.k86">Appointment request delivered to your chosen contact channel</li>
+   </ul>
+   <a class="button secondary" href="https://wa.me/38349317381?text=Hello%20ZenTR%2C%20I%27d%20like%20to%20add%20online%20booking." target="_blank" rel="noopener noreferrer" data-i18n="pricing_page.k30">Add to website</a>
+   <p class="pricing-card-note" data-i18n="pricing_page.k82">Suitable for salons, barbershops, clinics, studios and service businesses.</p>
+  </article>
+
+  <article class="pricing-card">
+   <div class="pricing-card-head">
+    <span class="pricing-label" data-i18n="pricing_page.k90">OPTIONAL ADD-ON</span>
+    <span class="pricing-number">03 / ORDERS</span>
+   </div>
+   <h3 data-i18n="pricing_page.k19">WhatsApp Order Redirect</h3>
+   <p class="pricing-description" data-i18n="pricing_page.k20">Display products or menu items and send the customer's prepared order to your WhatsApp chat.</p>
+   <div class="pricing-price">
+    <strong>+€9</strong><span data-i18n="pricing_page.k77">one-time add-on</span>
+    <small data-i18n="pricing_page.k79">Added to the €119 business website package</small>
+   </div>
+   <ul>
+    <li data-i18n="pricing_page.k21">Product or menu presentation</li>
+    <li data-i18n="pricing_page.k22">Prepared order message sent to WhatsApp</li>
+    <li data-i18n="pricing_page.k87">Customer's selected products and order details</li>
+    <li data-i18n="pricing_page.k88">WhatsApp redirection with a prepared order message</li>
+   </ul>
+   <a class="button secondary" href="https://wa.me/38349317381?text=Hello%20ZenTR%2C%20I%27d%20like%20to%20add%20WhatsApp%20ordering." target="_blank" rel="noopener noreferrer" data-i18n="pricing_page.k30">Add to website</a>
+   <p class="pricing-card-note" data-i18n="pricing_page.k83">Suitable for restaurants, cafés and businesses that accept orders through WhatsApp.</p>
+  </article>
+
+  <article class="pricing-card">
+   <div class="pricing-card-head">
+    <span class="pricing-label" data-i18n="pricing_page.revised.storeLabel"></span>
+    <span class="pricing-number">04 / E-COMMERCE</span>
+   </div>
+   <h3 data-i18n="pricing_page.k23">Online Store</h3>
+   <p class="pricing-description" data-i18n="pricing_page.k24">A dedicated online shop for businesses that want customers to browse products and place orders through a store experience.</p>
+   <div class="pricing-price">
+    <strong>€269</strong><span data-i18n="pricing_page.revised.storeFixed"></span>
+    <small data-i18n="pricing_page.k80">Fixed price · €269</small>
+   </div>
+   <ul>
+    <li data-i18n="pricing_page.revised.store1"></li>
+    <li data-i18n="pricing_page.revised.store2"></li>
+    <li data-i18n="pricing_page.revised.store3"></li>
+    <li data-i18n="pricing_page.revised.store4"></li>
+    <li data-i18n="pricing_page.revised.store5"></li>
+    <li data-i18n="pricing_page.revised.store6"></li>
+    <li data-i18n="pricing_page.revised.store7"></li>
+   </ul>
+   <p class="pricing-card-note" data-i18n="pricing_page.revised.storeFee"></p>
+   <a class="button secondary" href="https://wa.me/38349317381?text=Hello%20ZenTR%2C%20I%27d%20like%20to%20discuss%20an%20online%20store." target="_blank" rel="noopener noreferrer" data-i18n="pricing_page.k31">Discuss your project</a>
+   <p class="pricing-card-note" data-i18n="pricing_page.k84">For businesses that need a dedicated product catalogue and online shopping experience.</p>
+  </article>
+
+ </div>
+ <p class="pricing-footnote" data-i18n="pricing_page.k32">Project scope and additional costs are confirmed before work begins.</p>
+
+<div class="pricing-support-panel">
+  <div class="pricing-support-heading">
+    <span class="pricing-label" data-i18n="pricing_page.revised.supportLabel"></span>
+    <h3 data-i18n="pricing_page.revised.supportTitle"></h3>
+    <p data-i18n="pricing_page.revised.supportIntro"></p>
+  </div>
+  <div class="pricing-support-grid">
+    <article><span>01</span><h4 data-i18n="pricing_page.revised.support1Title"></h4><p data-i18n="pricing_page.revised.support1Desc"></p></article>
+    <article><span>02</span><h4 data-i18n="pricing_page.revised.support2Title"></h4><p data-i18n="pricing_page.revised.support2Desc"></p></article>
+    <article><span>03</span><h4 data-i18n="pricing_page.revised.support3Title"></h4><p data-i18n="pricing_page.revised.support3Desc"></p></article>
+    <article><span>04</span><h4 data-i18n="pricing_page.revised.support4Title"></h4><p data-i18n="pricing_page.revised.support4Desc"></p></article>
+  </div>
+  <p class="pricing-support-renewal" data-i18n="pricing_page.k93"></p>
+  <p class="pricing-support-renewal" data-i18n="pricing_page.revised.supportAfter"></p>
+</div>
+
+
+
+<section class="pricing-section">
+ <div class="eyebrow" data-i18n="pricing_page.k47">A STRAIGHTFORWARD PROCESS</div>
+ <div class="pricing-section-head">
+  <h2 data-i18n="pricing_page.k48">From first conversation to launch.</h2>
+  <p data-i18n="pricing_page.k49">Know what happens next. We keep the process clear, collaborative and focused on your goals.</p>
+ </div>
+ <div class="pricing-process">
+  <article class="pricing-step">
+   <span data-i18n="pricing_page.k50">STEP 01</span>
+   <h3 data-i18n="pricing_page.k51">Tell us what you need</h3>
+   <p data-i18n="pricing_page.k52">Share a little about your business, your goals and the features you have in mind.</p>
+  </article>
+  <article class="pricing-step">
+   <span data-i18n="pricing_page.k53">STEP 02</span>
+   <h3 data-i18n="pricing_page.k54">Confirm the scope</h3>
+   <p data-i18n="pricing_page.k55">We agree on the pages, functionality, timeline and final price before work begins.</p>
+  </article>
+  <article class="pricing-step">
+   <span data-i18n="pricing_page.k56">STEP 03</span>
+   <h3 data-i18n="pricing_page.k57">Design and launch</h3>
+   <p data-i18n="pricing_page.k58">We build your website, refine the details and prepare it for launch.</p>
+  </article>
+ </div>
+</section>
+
+<section class="pricing-section">
+ <div class="pricing-faq">
+  <div>
+   <div class="eyebrow" data-i18n="pricing_page.k59">GOOD TO KNOW</div>
+   <h2 data-i18n-html="pricing_page.k60">Clear answers.<br>Before we begin.</h2>
+  </div>
+  <div class="faq-list">
+   <article class="faq-item">
+    <h3 data-i18n="pricing_page.k61"></h3>
+    <p data-i18n="pricing_page.k62"></p>
+   </article>
+   <article class="faq-item">
+    <h3 data-i18n="pricing_page.k63"></h3>
+    <p data-i18n="pricing_page.k64"></p>
+   </article>
+   <article class="faq-item">
+    <h3 data-i18n="pricing_page.k65"></h3>
+    <p data-i18n="pricing_page.k66"></p>
+   </article>
+   <article class="faq-item">
+    <h3 data-i18n="pricing_page.k67"></h3>
+    <p data-i18n="pricing_page.k68"></p>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section class="pricing-final">
+ <div class="eyebrow" data-i18n="pricing_page.k33">READY TO GET STARTED?</div>
+ <h2 data-i18n="pricing_page.k34">Your business deserves a better website.</h2>
+ <p data-i18n="pricing_page.ctaText">Tell us what you want to build. We’ll help you choose the right solution and confirm the details before the project starts.</p>
+ <a class="button primary" href="https://wa.me/38349317381" target="_blank" rel="noopener noreferrer" data-i18n="pricing_page.k35">Contact ZenTR</a>
+ <span class="pricing-final-meta">WHATSAPP · +383 49 317 381</span>
+</section>
+
+</main>
+
+<footer>
+ <a class="logo" href="index.html">ZenTR<span>.</span></a>
+ <span data-i18n="footer.copyright">© 2026 ZenTR Studio. All rights reserved.</span>
+ <a href="#top" data-i18n="footer.top">Back to top ↑</a>
+</footer>
+
+<script src="assets/js/app.js" defer></script>
+</body>
+</html>

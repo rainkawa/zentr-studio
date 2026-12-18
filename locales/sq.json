@@ -92,7 +92,11 @@
   },
   "footer": {
     "copyright": "© 2026 ZenTR Studio. Të gjitha të drejtat e rezervuara.",
-    "top": "Kthehu në fillim ↑"
+    "top": "Kthehu në fillim ↑",
+    "privacy": "Politika e Privatësisë",
+    "terms": "Kushtet e Përdorimit",
+    "serviceTerms": "Kushtet e Shërbimit",
+    "legalNav": "Dokumentet ligjore"
   },
   "services_page": {
     "k0": "Shërbimet",
@@ -413,6 +417,18 @@
     "404": [
       "Faqja nuk u gjet (404) | ZenTR Studio",
       "Faqja që kërkoni nuk u gjet. Kthehuni te ZenTR Studio dhe eksploroni dizajnet dhe shërbimet tona."
+    ],
+    "privacy": [
+      "Privatësia | ZenTR Studio",
+      "Informacion mbi privatësinë dhe trajtimin e të dhënave nga ZenTR Studio."
+    ],
+    "terms": [
+      "Kushtet e Përdorimit | ZenTR Studio",
+      "Kushtet e përdorimit të faqes dhe shërbimeve të ZenTR Studio."
+    ],
+    "service-terms": [
+      "Kushtet e Shërbimit | ZenTR Studio",
+      "Çmimet, pagesat, anulimet, dorëzimi dhe mbështetja teknike."
     ]
   },
   "about": {
@@ -522,5 +538,97 @@
     "contact": "Na kontakto",
     "note": "MOS U SHQETËSO. LE TË GJEJMË RRUGËN E DUHUR.",
     "code": "NUK U GJET"
+  },
+  "legal": {
+    "privacy": {
+      "title": "Politika e Privatësisë",
+      "intro": "Si i trajton ZenTR Studio të dhënat personale dhe informacionin e projekteve.",
+      "sections": [
+        [
+          "1. Kush jemi",
+          "ZenTR Studio është një aktivitet individual i pavarur që ofron shërbime të dizajnit dhe zhvillimit digjital nga Prishtina, Kosovë, për klientë në vendet e Ballkanit. ZenTR Studio nuk paraqitet si person juridik i regjistruar."
+        ],
+        [
+          "2. Të dhënat që mund të marrim",
+          "Gjatë komunikimit ose realizimit të një projekti mund të marrim emrin e biznesit, numrin e telefonit, adresën e emailit, adresën e biznesit, lidhjet e rrjeteve sociale, logon, fotografitë, përshkrimin e projektit, kërkesat e veçanta dhe informacionin e nevojshëm për pagesën."
+        ],
+        [
+          "3. Përdorimi dhe ruajtja",
+          "Informacioni përdoret vetëm për komunikimin, përgatitjen e ofertës, realizimin e projektit dhe përmbushjen e detyrimeve përkatëse. ZenTR Studio nuk synon të mbajë një bazë të dhënash me informacionet e klientëve. Materialet e projektit fshihen pas përfundimit të tij, përveç të dhënave që duhet të ruhen sipas detyrimeve ligjore ose kontabël."
+        ],
+        [
+          "4. Shërbimet e palëve të treta",
+          "Komunikimi përmes WhatsApp, telefonit ose emailit mund të përpunohet nga ofruesit përkatës sipas politikave të tyre. ZenTR Studio nuk shet të dhënat personale dhe nuk i ndan ato për marketing. Informacioni mund t'u jepet palëve të treta vetëm kur kjo kërkohet për realizimin e shërbimit, autorizohet nga klienti ose kërkohet nga ligji."
+        ],
+        [
+          "5. Cookies dhe teknologjitë lokale",
+          "Faqja aktualisht përdor localStorage vetëm për të kujtuar gjuhën e zgjedhur nga vizitori. Nuk përdor aktualisht analitikë vizitorësh, pikselë reklamash ose gjurmim të konvertimeve. Nëse këto funksione shtohen në të ardhmen, kjo politikë do të përditësohet."
+        ],
+        [
+          "6. Të drejtat dhe kontaktimi",
+          "Mund të kërkoni qasje, korrigjim ose fshirje të informacionit tuaj, duke kontaktuar ZenTR Studio përmes WhatsApp në +383 49 317 381 ose Instagram @mertx.rat. Kërkesat trajtohen në përputhje me ligjin në fuqi. Kjo politikë mund të përditësohet kur ndryshojnë shërbimet ose kërkesat ligjore."
+        ]
+      ]
+    },
+    "terms": {
+      "title": "Kushtet e Përdorimit",
+      "intro": "Rregullat bazë për përdorimin e faqes dhe shërbimeve të ZenTR Studio.",
+      "sections": [
+        [
+          "1. Pranimi i kushteve",
+          "Duke përdorur faqen ose duke kërkuar shërbime nga ZenTR Studio, ju pranoni këto kushte. Kushtet specifike të një projekti konfirmohen veçmas me shkrim përmes emailit ose WhatsApp para pagesës fillestare."
+        ],
+        [
+          "2. Shërbimet",
+          "ZenTR Studio ofron dizajn dhe zhvillim të faqeve të internetit dhe zgjidhje digjitale. Shërbimi i saktë, përmbajtja, afati dhe çmimi përcaktohen në ofertën e konfirmuar nga klienti."
+        ],
+        [
+          "3. Përgjegjësitë e klientit",
+          "Klienti duhet të sigurojë informacione të sakta, materiale dhe udhëzime të nevojshme, si dhe të ketë të drejtat për përdorimin e logove, fotografive, teksteve dhe materialeve të dorëzuara. Klienti është përgjegjës për ligjshmërinë, saktësinë dhe përmbajtjen e produkteve, shërbimeve, çmimeve dhe reklamave të publikuara."
+        ],
+        [
+          "4. Pronësia intelektuale",
+          "Pas pagesës së plotë, të drejtat mbi dizajnin dhe përmbajtjen e krijuar posaçërisht për projektin i kalojnë klientit, sipas marrëveshjes. Kodi i përgjithshëm, komponentët, mjetet dhe programet e ripërdorshme mbeten pronë e ZenTR Studio. Materialet e palëve të treta mbeten subjekt i licencave të tyre."
+        ],
+        [
+          "5. Disponueshmëria dhe kufizimi i përgjegjësisë",
+          "ZenTR Studio nuk garanton funksionim të pandërprerë të shërbimeve të palëve të treta, hostimit, rrjeteve ose sistemeve të pagesave. ZenTR Studio nuk është përgjegjëse për ndërprerje ose vonesa që shkaktohen nga mosveprimi i klientit, mospagesa, mosrinovimi ose faktorë jashtë kontrollit të arsyeshëm."
+        ],
+        [
+          "6. Ligji dhe ndryshimet",
+          "Këto kushte interpretohen sipas ligjeve të Kosovës. Çështjet që nuk mbulohen këtu trajtohen sipas marrëveshjes me shkrim dhe legjislacionit në fuqi. ZenTR Studio mund t'i përditësojë kushtet; versioni i publikuar në këtë faqe është versioni aktual."
+        ]
+      ]
+    },
+    "service-terms": {
+      "title": "Kushtet e Shërbimit dhe Pagesës",
+      "intro": "Informacion mbi çmimet, pagesat, anulimet, dorëzimin, domain-in dhe mbështetjen teknike.",
+      "sections": [
+        [
+          "1. Çmimet",
+          "Çmimet publike janë fikse për paketat e publikuara: faqe standarde €119, dyqan online €269, sistem rezervimesh €19 dhe integrim porosish përmes WhatsApp €9. Çdo funksion shtesë ka çmim të veçantë, i cili i komunikohet dhe miratohet nga klienti para realizimit."
+        ],
+        [
+          "2. Fillimi dhe pagesa",
+          "Projekti fillon pasi klienti konfirmon me shkrim ofertën, paguan 30% të çmimit si paradhënie dhe dorëzon materialet e nevojshme. Pjesa e mbetur prej 70% paguhet pasi klienti miraton faqen e përfunduar dhe para publikimit të saj."
+        ],
+        [
+          "3. Anulimi dhe rimbursimi",
+          "Paradhënia nuk rimbursohet nëse klienti anulon projektin pasi puna ka filluar. Në rast anulimi, projekti nuk dorëzohet dhe versionet e papaguara ose të papërfunduara nuk publikohen. Pagesat e marra për punën e kryer nuk kthehen. Çdo zgjidhje tjetër duhet të konfirmohet me shkrim."
+        ],
+        [
+          "4. Rishikimet dhe ndryshimet",
+          "Rishikimet janë pa kufi për sa kohë mbeten brenda objektit të projektit të miratuar. Funksione të reja, kërkesa që ndryshojnë objektin fillestar ose punë shtesë tarifohen veçmas me çmim të konfirmuar para fillimit të tyre."
+        ],
+        [
+          "5. Domain, hosting dhe rinovimi",
+          "Domain-i regjistrohet në emër të klientit dhe klienti mund të kërkojë qasje ose transferim. Domain-i, hostimi, SSL dhe mbështetja teknike përfshihen për vitin e parë kur janë pjesë e paketës. Para përfundimit të periudhës së përfshirë, klienti njoftohet për rinovimin. Nëse pagesa nuk kryhet, shërbimi mund të pezullohet ose faqja të hiqet pas njoftimit dhe afatit të arsyeshëm për pagesë."
+        ],
+        [
+          "6. Mbështetja dhe pagesat e jashtme",
+          "Mbështetja e vitit të parë mbulon gabimet teknike, kontrollet bazë të sigurisë dhe ndryshimet e vogla teknike. Funksionet e reja dhe ndryshimet e mëdha nuk përfshihen. Pagesat pranohen me para në dorë ose transfertë bankare. Për integrimet e pagesave online, llogaria, miratimet, tarifat, komisionet dhe pajtueshmëria me ofruesin e pagesave janë përgjegjësi e klientit."
+        ]
+      ]
+    }
   }
 }

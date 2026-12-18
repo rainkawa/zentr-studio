@@ -92,7 +92,11 @@
   },
   "footer": {
     "copyright": "© 2026 ZenTR Studio. All rights reserved.",
-    "top": "Back to top ↑"
+    "top": "Back to top ↑",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Use",
+    "serviceTerms": "Service Terms",
+    "legalNav": "Legal information"
   },
   "services_page": {
     "k0": "Services",
@@ -413,6 +417,18 @@
     "404": [
       "Page Not Found (404) | ZenTR Studio",
       "The page you requested could not be found. Return to ZenTR Studio to explore our designs and services."
+    ],
+    "privacy": [
+      "Privacy Policy | ZenTR Studio",
+      "Privacy information and how ZenTR Studio handles project and personal data."
+    ],
+    "terms": [
+      "Terms of Use | ZenTR Studio",
+      "Terms governing use of the ZenTR Studio website and services."
+    ],
+    "service-terms": [
+      "Service Terms | ZenTR Studio",
+      "Prices, payments, cancellations, delivery and technical support terms."
     ]
   },
   "about": {
@@ -522,5 +538,97 @@
     "contact": "Contact us",
     "note": "NO WORRIES. LET'S GET YOU BACK ON TRACK.",
     "code": "NOT FOUND"
+  },
+  "legal": {
+    "privacy": {
+      "title": "Privacy Policy",
+      "intro": "How ZenTR Studio handles personal data and project information.",
+      "sections": [
+        [
+          "1. Who we are",
+          "ZenTR Studio is an independent individual activity providing digital design and development services from Prishtina, Kosovo, to clients across the Balkans. ZenTR Studio does not represent itself as a registered legal entity."
+        ],
+        [
+          "2. Information we may receive",
+          "When you contact us or start a project, we may receive a business name, phone number, email address, business address, social media links, logo, photographs, project description, special requirements and payment-related information."
+        ],
+        [
+          "3. Use and retention",
+          "Information is used only to communicate with you, prepare a proposal, deliver the project and meet relevant obligations. ZenTR Studio does not intend to maintain a customer information database. Project materials are deleted after completion, except records that must be retained for legal or accounting purposes."
+        ],
+        [
+          "4. Third-party services",
+          "Communications through WhatsApp, telephone or email may be processed by the relevant providers under their own policies. ZenTR Studio does not sell personal data or share it for marketing. Information may be shared only when necessary to deliver a service, authorised by the client or required by law."
+        ],
+        [
+          "5. Cookies and local technologies",
+          "The website currently uses localStorage only to remember the visitor's selected language. It does not currently use visitor analytics, advertising pixels or conversion tracking. This policy will be updated if such features are introduced."
+        ],
+        [
+          "6. Your rights and contact",
+          "You may request access to, correction of or deletion of your information by contacting ZenTR Studio on WhatsApp at +383 49 317 381 or Instagram @mertx.rat. Requests are handled under applicable law. This policy may be updated when services or legal requirements change."
+        ]
+      ]
+    },
+    "terms": {
+      "title": "Terms of Use",
+      "intro": "The basic rules governing use of the ZenTR Studio website and services.",
+      "sections": [
+        [
+          "1. Acceptance",
+          "By using this website or requesting services from ZenTR Studio, you agree to these terms. Project-specific conditions are confirmed separately in writing by email or WhatsApp before the initial payment."
+        ],
+        [
+          "2. Services",
+          "ZenTR Studio provides website design, development and digital solutions. The exact service, content, timeline and price are defined in the proposal accepted by the client."
+        ],
+        [
+          "3. Client responsibilities",
+          "The client must provide accurate information, materials and instructions and must have the rights to use supplied logos, photographs, text and other materials. The client is responsible for the legality and accuracy of products, services, prices, advertising and published content."
+        ],
+        [
+          "4. Intellectual property",
+          "After full payment, rights to the design and content created specifically for the project transfer to the client, subject to the agreed scope. General code, reusable components, tools and software remain the property of ZenTR Studio. Third-party materials remain subject to their respective licences."
+        ],
+        [
+          "5. Availability and liability",
+          "ZenTR Studio does not guarantee uninterrupted operation of third-party services, hosting, networks or payment systems. ZenTR Studio is not responsible for interruptions or delays caused by client inaction, non-payment, non-renewal or factors beyond reasonable control."
+        ],
+        [
+          "6. Governing law and updates",
+          "These terms are governed by the laws of Kosovo. Matters not covered here are handled under the written project agreement and applicable law. ZenTR Studio may update these terms; the version published on this page is the current version."
+        ]
+      ]
+    },
+    "service-terms": {
+      "title": "Service and Payment Terms",
+      "intro": "Information about prices, payments, cancellations, delivery, domains, hosting and technical support.",
+      "sections": [
+        [
+          "1. Prices",
+          "Published fixed prices are: standard website €119, online store €269, booking system €19 and WhatsApp ordering integration €9. Each additional feature has a separate fixed price communicated to and approved by the client before work begins."
+        ],
+        [
+          "2. Project start and payment",
+          "Work begins after the client confirms the proposal in writing, pays a 30% initial deposit and provides the required materials. The remaining 70% is due after the client approves the completed website and before it is published."
+        ],
+        [
+          "3. Cancellation and refunds",
+          "The initial deposit is non-refundable if the client cancels after work has started. On cancellation, the project is not delivered and unpaid or unfinished versions are not published. Payments received for work already performed are not refunded. Any alternative arrangement must be confirmed in writing."
+        ],
+        [
+          "4. Revisions and changes",
+          "Revisions are unlimited while they remain within the approved project scope. New features, changes to the original scope or additional work are quoted separately and must be approved before work begins."
+        ],
+        [
+          "5. Domain, hosting and renewal",
+          "The domain is registered in the client's name, and the client may request access or transfer. Domain, hosting, SSL and technical support are included for the first year when stated in the package. The client is notified before the included period expires. If renewal is not paid, the service may be suspended or the website removed after notice and a reasonable payment period."
+        ],
+        [
+          "6. Support and external payments",
+          "First-year support covers technical errors, basic security checks and minor technical adjustments. New features and major changes are excluded. Payments are accepted in cash or by bank transfer. For online payment integrations, the client is responsible for the payment-provider account, approvals, fees, commissions and compliance."
+        ]
+      ]
+    }
   }
 }

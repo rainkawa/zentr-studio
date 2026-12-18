@@ -92,7 +92,11 @@
   },
   "footer": {
     "copyright": "© 2026 ZenTR Studio. Tüm hakları saklıdır.",
-    "top": "Başa dön ↑"
+    "top": "Başa dön ↑",
+    "privacy": "Gizlilik Politikası",
+    "terms": "Kullanım Şartları",
+    "serviceTerms": "Hizmet Koşulları",
+    "legalNav": "Yasal bilgiler"
   },
   "services_page": {
     "k0": "Hizmetler",
@@ -413,6 +417,18 @@
     "404": [
       "Sayfa Bulunamadı (404) | ZenTR Studio",
       "Aradığınız sayfa bulunamadı. ZenTR Studio ana sayfasına dönerek tasarımlarımızı ve hizmetlerimizi keşfedin."
+    ],
+    "privacy": [
+      "Gizlilik Politikası | ZenTR Studio",
+      "ZenTR Studio'nun kişisel verileri ve proje bilgilerini işleme politikası."
+    ],
+    "terms": [
+      "Kullanım Şartları | ZenTR Studio",
+      "ZenTR Studio web sitesi ve hizmetlerinin kullanım koşulları."
+    ],
+    "service-terms": [
+      "Hizmet Koşulları | ZenTR Studio",
+      "Fiyatlar, ödemeler, iptaller, teslimat ve teknik destek koşulları."
     ]
   },
   "about": {
@@ -522,5 +538,97 @@
     "contact": "İletişime geç",
     "note": "SORUN DEĞİL. DOĞRU YOLU BİRLİKTE BULALIM.",
     "code": "BULUNAMADI"
+  },
+  "legal": {
+    "privacy": {
+      "title": "Gizlilik Politikası",
+      "intro": "ZenTR Studio'nun kişisel verileri ve proje bilgilerini nasıl işlediği.",
+      "sections": [
+        [
+          "1. Biz kimiz?",
+          "ZenTR Studio, Kosova Priştine'den Balkan ülkelerindeki müşterilere dijital tasarım ve geliştirme hizmeti sunan bağımsız bireysel bir faaliyettir. ZenTR Studio kendisini tescilli bir tüzel kişilik olarak tanıtmaz."
+        ],
+        [
+          "2. Alınabilecek bilgiler",
+          "İletişim veya proje sürecinde işletme adı, telefon, e-posta, işletme adresi, sosyal medya bağlantıları, logo, fotoğraf, proje açıklaması, özel talepler ve ödeme işlemleriyle ilgili bilgiler alınabilir."
+        ],
+        [
+          "3. Kullanım ve saklama",
+          "Bilgiler yalnızca iletişim kurmak, teklif hazırlamak, projeyi yürütmek ve ilgili yükümlülükleri yerine getirmek için kullanılır. ZenTR Studio müşteri bilgileri veritabanı tutmayı amaçlamaz. Proje materyalleri tamamlanma sonrasında silinir; yasal veya muhasebesel nedenlerle tutulması gereken kayıtlar bu kapsamın dışındadır."
+        ],
+        [
+          "4. Üçüncü taraf hizmetleri",
+          "WhatsApp, telefon veya e-posta üzerinden yapılan iletişim ilgili hizmet sağlayıcılar tarafından kendi politikalarına göre işlenebilir. ZenTR Studio kişisel verileri satmaz ve pazarlama amacıyla paylaşmaz. Bilgiler yalnızca hizmetin yürütülmesi için gerekli olduğunda, müşteri izin verdiğinde veya kanunen gerektiğinde paylaşılabilir."
+        ],
+        [
+          "5. Çerezler ve yerel teknolojiler",
+          "Web sitesi şu anda yalnızca ziyaretçinin seçtiği dili hatırlamak için localStorage kullanır. Ziyaretçi analitiği, reklam pikselleri veya dönüşüm takibi şu anda kullanılmamaktadır. Bu özellikler eklenirse politika güncellenecektir."
+        ],
+        [
+          "6. Haklar ve iletişim",
+          "Bilgilerinize erişim, düzeltme veya silme talebinizi WhatsApp +383 49 317 381 ya da Instagram @mertx.rat üzerinden iletebilirsiniz. Talepler yürürlükteki hukuka göre değerlendirilir. Hizmetler veya yasal gereklilikler değişirse bu politika güncellenebilir."
+        ]
+      ]
+    },
+    "terms": {
+      "title": "Kullanım Şartları",
+      "intro": "ZenTR Studio web sitesinin ve hizmetlerinin kullanımına ilişkin temel kurallar.",
+      "sections": [
+        [
+          "1. Şartların kabulü",
+          "Bu siteyi kullanarak veya ZenTR Studio'dan hizmet talep ederek bu şartları kabul etmiş olursunuz. Projeye özel koşullar, ilk ödeme öncesinde e-posta veya WhatsApp üzerinden yazılı olarak ayrıca onaylanır."
+        ],
+        [
+          "2. Hizmetler",
+          "ZenTR Studio web sitesi tasarımı, geliştirme ve dijital çözümler sunar. Hizmetin kapsamı, içeriği, süresi ve fiyatı müşteri tarafından onaylanan teklifte belirlenir."
+        ],
+        [
+          "3. Müşterinin sorumlulukları",
+          "Müşteri doğru bilgi, materyal ve talimatları sağlamalı; gönderdiği logo, fotoğraf, metin ve diğer materyalleri kullanma hakkına sahip olmalıdır. Ürünlerin, hizmetlerin, fiyatların, reklamların ve yayımlanan içeriğin hukuka uygunluğu ve doğruluğu müşterinin sorumluluğundadır."
+        ],
+        [
+          "4. Fikrî mülkiyet",
+          "Tam ödeme sonrasında proje için özel olarak oluşturulan tasarım ve içerik üzerindeki haklar, kararlaştırılan kapsam dahilinde müşteriye devredilir. Genel kodlar, yeniden kullanılabilir bileşenler, araçlar ve yazılımlar ZenTR Studio'ya ait kalır. Üçüncü taraf materyalleri kendi lisanslarına tabidir."
+        ],
+        [
+          "5. Erişilebilirlik ve sorumluluk",
+          "ZenTR Studio; üçüncü taraf hizmetlerinin, hostingin, ağların veya ödeme sistemlerinin kesintisiz çalışacağını garanti etmez. Müşterinin işlem yapmaması, ödeme veya yenileme yapmaması ya da makul kontrol dışındaki nedenlerden kaynaklanan kesinti ve gecikmelerden sorumlu değildir."
+        ],
+        [
+          "6. Uygulanacak hukuk ve güncellemeler",
+          "Bu şartlar Kosova hukukuna tabidir. Burada düzenlenmeyen konular yazılı proje anlaşması ve yürürlükteki mevzuata göre ele alınır. ZenTR Studio şartları güncelleyebilir; bu sayfada yayımlanan sürüm güncel sürümdür."
+        ]
+      ]
+    },
+    "service-terms": {
+      "title": "Hizmet ve Ödeme Koşulları",
+      "intro": "Fiyatlar, ödemeler, iptal, teslimat, domain, hosting ve teknik destek hakkında bilgiler.",
+      "sections": [
+        [
+          "1. Fiyatlar",
+          "Yayımlanan sabit fiyatlar: standart web sitesi €119, online mağaza €269, rezervasyon sistemi €19 ve WhatsApp sipariş entegrasyonu €9. Her ek özelliğin ayrı sabit fiyatı bulunur ve işe başlamadan önce müşteriye bildirilerek onaylanır."
+        ],
+        [
+          "2. Proje başlangıcı ve ödeme",
+          "Müşterinin teklifi yazılı olarak onaylaması, %30 ön ödeme yapması ve gerekli materyalleri teslim etmesiyle proje başlar. Kalan %70, müşteri tamamlanan siteyi onayladıktan sonra ve site yayına alınmadan önce ödenir."
+        ],
+        [
+          "3. İptal ve iadeler",
+          "Müşteri iş başladıktan sonra projeyi iptal ederse ön ödeme iade edilmez. İptal halinde proje teslim edilmez; ödenmemiş veya tamamlanmamış sürümler yayımlanmaz. Yapılmış çalışma karşılığında alınan ödemeler iade edilmez. Farklı bir çözüm ancak yazılı onayla mümkündür."
+        ],
+        [
+          "4. Revizyon ve değişiklikler",
+          "Revizyonlar, onaylanmış proje kapsamı içinde kaldığı sürece sınırsızdır. Yeni özellikler, ilk kapsamı değiştiren talepler ve ek işler ayrıca fiyatlandırılır ve başlamadan önce onaylanır."
+        ],
+        [
+          "5. Domain, hosting ve yenileme",
+          "Domain müşterinin adına kaydedilir; müşteri erişim veya transfer talep edebilir. Paket kapsamında belirtilmişse domain, hosting, SSL ve teknik destek ilk yıl dahildir. Dahil olan süre bitmeden müşteri bilgilendirilir. Yenileme ödenmezse bildirim ve makul ödeme süresinden sonra hizmet askıya alınabilir veya site kaldırılabilir."
+        ],
+        [
+          "6. Destek ve dış ödeme sağlayıcıları",
+          "İlk yıl destek; teknik hataları, temel güvenlik kontrollerini ve küçük teknik düzenlemeleri kapsar. Yeni özellikler ve büyük değişiklikler dahil değildir. Ödeme nakit veya banka havalesiyle kabul edilir. Online ödeme entegrasyonlarında sağlayıcı hesabı, onaylar, ücretler, komisyonlar ve mevzuata uyum müşterinin sorumluluğundadır."
+        ]
+      ]
+    }
   }
 }

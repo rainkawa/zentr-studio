@@ -92,7 +92,11 @@
   },
   "footer": {
     "copyright": "© 2026 ZenTR Studio. Sva prava zadržana.",
-    "top": "Nazad na vrh ↑"
+    "top": "Nazad na vrh ↑",
+    "privacy": "Politika privatnosti",
+    "terms": "Uslovi korišćenja",
+    "serviceTerms": "Uslovi usluga",
+    "legalNav": "Pravne informacije"
   },
   "services_page": {
     "k0": "Usluge",
@@ -413,6 +417,18 @@
     "404": [
       "Stranica nije pronađena (404) | ZenTR Studio",
       "Tražena stranica nije pronađena. Vratite se na ZenTR Studio i istražite naše dizajne i usluge."
+    ],
+    "privacy": [
+      "Politika privatnosti | ZenTR Studio",
+      "Informacije o privatnosti i obradi podataka u ZenTR Studio."
+    ],
+    "terms": [
+      "Uslovi korišćenja | ZenTR Studio",
+      "Uslovi korišćenja sajta i usluga ZenTR Studio."
+    ],
+    "service-terms": [
+      "Uslovi usluga | ZenTR Studio",
+      "Cene, plaćanja, otkazivanje, isporuka i tehnička podrška."
     ]
   },
   "about": {
@@ -522,5 +538,97 @@
     "contact": "Kontaktirajte nas",
     "note": "BEZ BRIGE. VRATIMO SE NA PRAVI PUT.",
     "code": "NIJE PRONAĐENO"
+  },
+  "legal": {
+    "privacy": {
+      "title": "Politika privatnosti",
+      "intro": "Kako ZenTR Studio postupa sa ličnim podacima i informacijama o projektima.",
+      "sections": [
+        [
+          "1. Ko smo",
+          "ZenTR Studio je samostalna individualna delatnost koja pruža usluge digitalnog dizajna i razvoja iz Prištine na Kosovu klijentima širom Balkana. ZenTR Studio se ne predstavlja kao registrovano pravno lice."
+        ],
+        [
+          "2. Podaci koje možemo dobiti",
+          "Tokom komunikacije ili projekta možemo dobiti naziv firme, broj telefona, email adresu, poslovnu adresu, linkove društvenih mreža, logo, fotografije, opis projekta, posebne zahteve i informacije povezane sa plaćanjem."
+        ],
+        [
+          "3. Korišćenje i čuvanje",
+          "Podaci se koriste samo za komunikaciju, pripremu ponude, realizaciju projekta i ispunjavanje relevantnih obaveza. ZenTR Studio ne namerava da vodi bazu podataka o klijentima. Materijali projekta brišu se nakon završetka, osim evidencije koja se mora čuvati zbog zakonskih ili računovodstvenih obaveza."
+        ],
+        [
+          "4. Usluge trećih strana",
+          "Komunikaciju putem WhatsApp-a, telefona ili emaila mogu obrađivati odgovarajući pružaoci usluga u skladu sa svojim pravilima. ZenTR Studio ne prodaje lične podatke niti ih deli u marketinške svrhe. Podaci se dele samo kada je to potrebno za uslugu, kada klijent odobri ili kada zakon to zahteva."
+        ],
+        [
+          "5. Kolačići i lokalne tehnologije",
+          "Veb-sajt trenutno koristi localStorage samo da zapamti jezik koji je posetilac izabrao. Trenutno se ne koriste analitika posetilaca, reklamni pikseli ni praćenje konverzija. Ova politika će biti ažurirana ako se takve funkcije uvedu."
+        ],
+        [
+          "6. Prava i kontakt",
+          "Možete zatražiti pristup, ispravku ili brisanje svojih podataka putem WhatsApp-a na +383 49 317 381 ili Instagrama @mertx.rat. Zahtevi se obrađuju u skladu sa važećim zakonom. Politika se može ažurirati kada se promene usluge ili zakonski zahtevi."
+        ]
+      ]
+    },
+    "terms": {
+      "title": "Uslovi korišćenja",
+      "intro": "Osnovna pravila korišćenja sajta i usluga ZenTR Studio.",
+      "sections": [
+        [
+          "1. Prihvatanje uslova",
+          "Korišćenjem sajta ili traženjem usluga ZenTR Studio prihvatate ove uslove. Posebni uslovi projekta potvrđuju se pisanim putem, emailom ili WhatsApp-om pre početne uplate."
+        ],
+        [
+          "2. Usluge",
+          "ZenTR Studio pruža usluge dizajna i izrade veb-sajtova i digitalnih rešenja. Tačan obim, sadržaj, rok i cena određuju se ponudom koju klijent prihvati."
+        ],
+        [
+          "3. Obaveze klijenta",
+          "Klijent mora dostaviti tačne informacije, materijale i uputstva i mora imati prava za korišćenje dostavljenih logotipa, fotografija, tekstova i drugih materijala. Klijent je odgovoran za zakonitost i tačnost proizvoda, usluga, cena, oglasa i objavljenog sadržaja."
+        ],
+        [
+          "4. Intelektualna svojina",
+          "Nakon pune uplate, prava na dizajn i sadržaj izrađen posebno za projekat prenose se na klijenta u okviru dogovorenog obima. Opšti kod, komponente za ponovnu upotrebu, alati i softver ostaju vlasništvo ZenTR Studio. Materijali trećih strana podležu njihovim licencama."
+        ],
+        [
+          "5. Dostupnost i odgovornost",
+          "ZenTR Studio ne garantuje neprekidan rad usluga trećih strana, hostinga, mreža ili sistema plaćanja. Ne odgovara za prekide ili kašnjenja nastala zbog nepostupanja klijenta, neplaćanja, neobnavljanja usluga ili okolnosti van razumne kontrole."
+        ],
+        [
+          "6. Merodavno pravo i izmene",
+          "Ovi uslovi uređuju se zakonima Kosova. Pitanja koja ovde nisu obuhvaćena rešavaju se pisanim projektnim dogovorom i važećim zakonom. ZenTR Studio može ažurirati uslove; objavljena verzija je važeća."
+        ]
+      ]
+    },
+    "service-terms": {
+      "title": "Uslovi usluga i plaćanja",
+      "intro": "Informacije o cenama, plaćanju, otkazivanju, isporuci, domenu, hostingu i tehničkoj podršci.",
+      "sections": [
+        [
+          "1. Cene",
+          "Objavljene fiksne cene su: standardni sajt €119, internet prodavnica €269, sistem rezervacija €19 i WhatsApp integracija porudžbina €9. Svaka dodatna funkcija ima posebnu fiksnu cenu koju klijent odobrava pre početka rada."
+        ],
+        [
+          "2. Početak projekta i plaćanje",
+          "Rad počinje nakon što klijent pisanim putem potvrdi ponudu, uplati 30% avansa i dostavi potrebne materijale. Preostalih 70% plaća se nakon odobrenja završenog sajta, a pre njegovog objavljivanja."
+        ],
+        [
+          "3. Otkazivanje i povraćaj",
+          "Avans se ne vraća ako klijent otkaže projekat nakon početka rada. U slučaju otkazivanja projekat se ne isporučuje, a neplaćene ili nedovršene verzije se ne objavljuju. Uplate za već obavljeni rad se ne vraćaju. Drugačiji dogovor mora biti potvrđen pisanim putem."
+        ],
+        [
+          "4. Izmene i dodatni rad",
+          "Broj izmena nije ograničen dok su u okviru odobrenog projekta. Nove funkcije, promene prvobitnog obima i dodatni rad naplaćuju se posebno i moraju biti odobreni pre početka."
+        ],
+        [
+          "5. Domen, hosting i obnova",
+          "Domen se registruje na ime klijenta, koji može zatražiti pristup ili prenos. Domen, hosting, SSL i tehnička podrška uključeni su tokom prve godine kada su navedeni u paketu. Klijent se obaveštava pre isteka uključenog perioda. Ako obnova nije plaćena, usluga može biti suspendovana ili sajt uklonjen nakon obaveštenja i razumnog roka za plaćanje."
+        ],
+        [
+          "6. Podrška i spoljna plaćanja",
+          "Podrška tokom prve godine obuhvata tehničke greške, osnovne bezbednosne provere i manje tehničke izmene. Nove funkcije i velike izmene nisu uključene. Plaćanje je moguće gotovinom ili bankovnim transferom. Kod integracije online plaćanja, klijent je odgovoran za nalog kod pružaoca usluge, odobrenja, naknade, provizije i usklađenost."
+        ]
+      ]
+    }
   }
 }
