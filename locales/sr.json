@@ -6,7 +6,8 @@
     "contact": "Kontaktirajte nas ↗",
     "about": "O nama",
     "faq": "Česta pitanja",
-    "contactPage": "Kontakt"
+    "contactPage": "Kontakt",
+    "process": "Kako radimo"
   },
   "hero": {
     "eyebrow": "STUDIO ZA WEB DIZAJN · ZENTR",
@@ -394,6 +395,10 @@
     "contact": [
       "Kontakt | ZenTR Studio",
       "Kontaktirajte ZenTR Studio za web dizajn, razvoj softvera i digitalna rešenja."
+    ],
+    "how-we-work": [
+      "Kako radimo | ZenTR Studio",
+      "Upoznajte proces izrade vašeg sajta: planiranje, dizajn, razvoj, odobrenje i objavljivanje."
     ]
   },
   "about": {
@@ -452,5 +457,46 @@
     "closeNavigation": "Zatvori navigaciju",
     "chooseLanguage": "Izaberite jezik",
     "mainNavigation": "Glavna navigacija"
+  },
+  "how_work": {
+    "eyebrow": "NAŠ PROCES",
+    "title": "Jasan proces.<br><span>Pažljivo osmišljen rezultat.</span>",
+    "intro": "Od vaše prve ideje do objavljivanja sajta, svaki projekat prati jasan proces zasnovan na komunikaciji, fiksnim cenama i definisanim koracima.",
+    "duration": "DO 1 NEDELJE",
+    "duration_desc": "Rok počinje nakon uplate početnih 30%.",
+    "fixed": "FIKSNA CENA",
+    "fixed_desc": "Cena se određuje prema izabranom paketu.",
+    "steps_label": "TOK PROJEKTA",
+    "steps_title": "Od ideje do objavljivanja.",
+    "step1_title": "Predstavite nam svoju ideju",
+    "step1_desc": "Objasnite kakav sajt želite, koje funkcije su vam potrebne i šta želite da postignete svojim prisustvom na internetu.",
+    "step2_title": "Planiranje i dizajn",
+    "step2_desc": "Zajedno dogovaramo strukturu, vizuelni pravac i izgled sajta. Glavni detalji se definišu pre početka razvoja.",
+    "step3_title": "Ponuda sa fiksnom cenom",
+    "step3_desc": "Na osnovu izabranog paketa i dogovorenih funkcija predstavljamo jasnu fiksnu cenu projekta.",
+    "step4_title": "Prikupljanje materijala",
+    "step4_desc": "Pre početka rada prikupljamo tekstove, fotografije, logo i poslovne informacije potrebne za izradu sajta.",
+    "step5_title": "Početak projekta",
+    "step5_desc": "Kada su svi materijali prikupljeni i uplaćeno početnih 30%, razvoj počinje. Rok za izradu je do jedne nedelje.",
+    "step6_title": "Dizajn i razvoj",
+    "step6_desc": "Izrađujemo ceo sajt prema dogovorenom obimu. Redovno vas obaveštavamo tokom dizajna i razvoja.",
+    "step7_title": "Predstavljanje i izmene",
+    "step7_desc": "Predstavljamo vam završen sajt. Izmene dizajna u okviru početnog projekta su besplatne. Nove funkcije i integracije van dogovorenog obima dodatno se naplaćuju.",
+    "step8_title": "Odobrenje i završna uplata",
+    "step8_desc": "Nakon što pregledate i odobrite sajt, preostalih 70% plaća se pre objavljivanja.",
+    "step9_title": "Objavljivanje i predaja",
+    "step9_desc": "Povezujemo domen i podešavamo hosting, SSL i potrebne postavke. Domen se registruje na vaše ime, a ZenTR obavlja tehničko podešavanje i upravljanje tokom prve godine.",
+    "payment_title": "Plaćanje projekta",
+    "payment_desc": "Početnih 30% plaća se nakon prikupljanja svih materijala. Preostalih 70% nakon odobrenja sajta, pre objavljivanja.",
+    "revision_title": "Izmene i dodatne funkcije",
+    "revision_desc": "Izmene dizajna tokom početne izrade su besplatne. Nove funkcije, dodatne integracije i zahtevi van dogovorenog paketa dodatno se naplaćuju.",
+    "support_title": "Podrška nakon isporuke",
+    "support_desc": "Tokom prve godine, tehničke greške, ispravke i manje izmene su besplatne. Veći zahtevi i nove funkcije dodatno se naplaćuju.",
+    "domain_title": "Domen i hosting",
+    "domain_desc": "Domen pripada klijentu i registruje se na njegovo ime. ZenTR obavlja tehničko podešavanje i upravljanje tokom prve godine.",
+    "cta_title": "Spremni da započnete projekat?",
+    "cta_desc": "Predstavite nam svoju ideju i zajedno ćemo pronaći pravo rešenje za vaše poslovanje.",
+    "cta_button": "Razgovarajmo o projektu ↗",
+    "footer_note": "JEDINSTVEN DIZAJN · TRANSPARENTAN PROCES"
   }
 }

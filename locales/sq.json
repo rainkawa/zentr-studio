@@ -6,7 +6,8 @@
     "contact": "Na kontaktoni ↗",
     "about": "Rreth nesh",
     "faq": "Pyetje",
-    "contactPage": "Kontakt"
+    "contactPage": "Kontakt",
+    "process": "Si punojmë"
   },
   "hero": {
     "eyebrow": "STUDIO E DIZAJNIT TË FAQEVE · ZENTR",
@@ -394,6 +395,10 @@
     "contact": [
       "Kontakt | ZenTR Studio",
       "Kontaktoni ZenTR Studio për web dizajn, zhvillim softueri dhe zgjidhje digjitale."
+    ],
+    "how-we-work": [
+      "Si Punojmë | ZenTR Studio",
+      "Njihuni me procesin e krijimit të faqes suaj: planifikimi, dizajni, zhvillimi, miratimi dhe publikimi."
     ]
   },
   "about": {
@@ -452,5 +457,46 @@
     "closeNavigation": "Mbyll navigimin",
     "chooseLanguage": "Zgjidh gjuhën",
     "mainNavigation": "Navigimi kryesor"
+  },
+  "how_work": {
+    "eyebrow": "PROCESI YNË",
+    "title": "Një proces i qartë.<br><span>Një rezultat i menduar.</span>",
+    "intro": "Nga ideja juaj deri te publikimi i faqes, çdo projekt zhvillohet me komunikim të qartë, çmime fikse dhe hapa të përcaktuar.",
+    "duration": "DERI NË 1 JAVË",
+    "duration_desc": "Afati fillon pas pagesës fillestare prej 30%.",
+    "fixed": "ÇMIM FIKS",
+    "fixed_desc": "Çmimi përcaktohet sipas paketës së zgjedhur.",
+    "steps_label": "HAPAT E PROJEKTIT",
+    "steps_title": "Nga ideja deri te publikimi.",
+    "step1_title": "Na tregoni idenë tuaj",
+    "step1_desc": "Na shpjegoni çfarë lloj faqeje dëshironi, cilat funksione ju nevojiten dhe çfarë synoni të arrini me faqen tuaj.",
+    "step2_title": "Planifikimi dhe dizajni",
+    "step2_desc": "Diskutojmë strukturën, pamjen vizuale dhe drejtimin e dizajnit. Çdo detaj kryesor përcaktohet së bashku para fillimit të punës.",
+    "step3_title": "Ofertë me çmim fiks",
+    "step3_desc": "Sipas paketës dhe funksioneve të dakorduara, ju prezantojmë një çmim të qartë dhe fiks, pa paqartësi për koston e projektit.",
+    "step4_title": "Mbledhja e materialeve",
+    "step4_desc": "Para fillimit mbledhim tekstet, fotografitë, logon dhe informacionet e nevojshme për ndërtimin e faqes.",
+    "step5_title": "Fillimi i projektit",
+    "step5_desc": "Pas pranimit të materialeve dhe pagesës fillestare prej 30%, fillon zhvillimi. Afati ynë i punës është deri në një javë.",
+    "step6_title": "Dizajni dhe zhvillimi",
+    "step6_desc": "Përgatisim të gjithë faqen sipas marrëveshjes. Ju informojmë rregullisht gjatë fazave të dizajnit dhe zhvillimit.",
+    "step7_title": "Prezantimi dhe ndryshimet",
+    "step7_desc": "Ju prezantojmë faqen e përfunduar. Ndryshimet e dizajnit në projektin fillestar janë pa pagesë. Funksionet e reja dhe integrimet jashtë marrëveshjes tarifohen veçmas.",
+    "step8_title": "Miratimi dhe pagesa përfundimtare",
+    "step8_desc": "Pasi ta shqyrtoni dhe miratoni faqen, pagesa e mbetur prej 70% kryhet para publikimit online.",
+    "step9_title": "Publikimi dhe dorëzimi",
+    "step9_desc": "Lidhim domenin tuaj, konfigurojmë hostingun, SSL dhe parametrat e nevojshëm. Domeni regjistrohet në emrin tuaj, ndërsa konfigurimi dhe menaxhimi teknik i vitit të parë kryhen nga ZenTR.",
+    "payment_title": "Pagesa e projektit",
+    "payment_desc": "30% pagesë fillestare pas mbledhjes së materialeve. 70% e mbetur pas miratimit të faqes dhe para publikimit.",
+    "revision_title": "Ndryshimet dhe funksionet shtesë",
+    "revision_desc": "Ndryshimet e dizajnit gjatë krijimit fillestar janë pa pagesë. Funksione të reja, integrime shtesë dhe kërkesa jashtë paketës së dakorduar kanë kosto shtesë.",
+    "support_title": "Mbështetja pas dorëzimit",
+    "support_desc": "Gjatë vitit të parë, gabimet teknike, korrigjimet dhe ndryshimet e vogla janë pa pagesë. Kërkesat e mëdha dhe funksionet e reja tarifohen veçmas.",
+    "domain_title": "Domeni dhe hosting",
+    "domain_desc": "Domeni është pronë e klientit dhe regjistrohet në emrin e tij. ZenTR kujdeset për konfigurimin dhe menaxhimin teknik gjatë vitit të parë.",
+    "cta_title": "Gati për të filluar projektin tuaj?",
+    "cta_desc": "Na tregoni idenë tuaj dhe le të diskutojmë zgjidhjen e duhur për biznesin tuaj.",
+    "cta_button": "Diskutoni projektin ↗",
+    "footer_note": "DIZAJN I PERSONALIZUAR · PROCES TRANSPARENT"
   }
 }

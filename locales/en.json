@@ -6,7 +6,8 @@
     "contact": "Get in touch ↗",
     "about": "About",
     "faq": "FAQ",
-    "contactPage": "Contact"
+    "contactPage": "Contact",
+    "process": "How We Work"
   },
   "hero": {
     "eyebrow": "WEB DESIGN STUDIO · ZENTR",
@@ -394,6 +395,10 @@
     "contact": [
       "Contact ZenTR Studio | Start a Project",
       "Contact ZenTR Studio about web design, software development and digital solutions."
+    ],
+    "how-we-work": [
+      "How We Work | ZenTR Studio",
+      "Discover our website creation process: planning, design, development, approval and launch."
     ]
   },
   "about": {
@@ -452,5 +457,46 @@
     "closeNavigation": "Close navigation",
     "chooseLanguage": "Choose language",
     "mainNavigation": "Main navigation"
+  },
+  "how_work": {
+    "eyebrow": "OUR PROCESS",
+    "title": "A clear process.<br><span>A considered result.</span>",
+    "intro": "From your first idea to the website launch, every project follows a clear process built around communication, fixed pricing and defined steps.",
+    "duration": "UP TO 1 WEEK",
+    "duration_desc": "The timeline starts after the 30% initial payment.",
+    "fixed": "FIXED PRICING",
+    "fixed_desc": "Your price is determined by the package you choose.",
+    "steps_label": "PROJECT WORKFLOW",
+    "steps_title": "From idea to launch.",
+    "step1_title": "Tell us about your idea",
+    "step1_desc": "Describe the type of website you need, the features you want and what you aim to achieve with your online presence.",
+    "step2_title": "Planning and design",
+    "step2_desc": "We discuss the structure, visual direction and overall design. The key details are agreed together before development begins.",
+    "step3_title": "A fixed-price proposal",
+    "step3_desc": "Based on the selected package and agreed features, we provide a clear fixed price so you know the project cost in advance.",
+    "step4_title": "Collecting your materials",
+    "step4_desc": "Before work begins, we collect the required text, photographs, logo and business information needed to build your website.",
+    "step5_title": "Project kickoff",
+    "step5_desc": "Once all materials are received and the initial 30% payment is made, development begins. Our delivery timeline is up to one week.",
+    "step6_title": "Design and development",
+    "step6_desc": "We build the complete website according to the agreed scope. You receive regular updates throughout the design and development stages.",
+    "step7_title": "Presentation and revisions",
+    "step7_desc": "We present the completed website. Design revisions within the original project are free. New features and integrations outside the agreed scope are charged separately.",
+    "step8_title": "Approval and final payment",
+    "step8_desc": "After you review and approve the website, the remaining 70% payment is due before the website goes live.",
+    "step9_title": "Launch and handover",
+    "step9_desc": "We connect your domain and configure hosting, SSL and the required settings. The domain is registered in your name, while ZenTR handles the first year's technical setup and management.",
+    "payment_title": "Project payment",
+    "payment_desc": "30% initial payment after all materials are collected. The remaining 70% is paid after website approval and before launch.",
+    "revision_title": "Revisions and additional features",
+    "revision_desc": "Design changes during the initial build are free. New features, additional integrations and requests outside the agreed package may involve extra charges.",
+    "support_title": "Support after delivery",
+    "support_desc": "During the first year, technical errors, corrections and minor changes are free. Larger requests and new features are charged separately.",
+    "domain_title": "Domain and hosting",
+    "domain_desc": "The domain belongs to the client and is registered in their name. ZenTR handles the technical setup and management during the first year.",
+    "cta_title": "Ready to start your project?",
+    "cta_desc": "Tell us your idea and let's discuss the right solution for your business.",
+    "cta_button": "Discuss your project ↗",
+    "footer_note": "CUSTOM DESIGN · TRANSPARENT PROCESS"
   }
 }

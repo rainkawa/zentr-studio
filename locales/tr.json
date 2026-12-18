@@ -6,7 +6,8 @@
     "contact": "İletişime geç ↗",
     "about": "Hakkımızda",
     "faq": "SSS",
-    "contactPage": "İletişim"
+    "contactPage": "İletişim",
+    "process": "Nasıl Çalışıyoruz"
   },
   "hero": {
     "eyebrow": "WEB TASARIM STÜDYOSU · ZENTR",
@@ -394,6 +395,10 @@
     "contact": [
       "İletişim | ZenTR Studio",
       "Web tasarım, yazılım geliştirme ve dijital çözümler için ZenTR Studio ile iletişime geçin."
+    ],
+    "how-we-work": [
+      "Nasıl Çalışıyoruz | ZenTR Studio",
+      "Web sitesi yapım sürecimizi keşfedin: planlama, tasarım, geliştirme, onay ve yayına alma."
     ]
   },
   "about": {
@@ -452,5 +457,46 @@
     "closeNavigation": "Menüyü kapat",
     "chooseLanguage": "Dil seç",
     "mainNavigation": "Ana navigasyon"
+  },
+  "how_work": {
+    "eyebrow": "ÇALIŞMA SÜRECİMİZ",
+    "title": "Net bir süreç.<br><span>Özenle hazırlanmış bir sonuç.</span>",
+    "intro": "İlk fikrinizden web sitenizin yayına alınmasına kadar her proje; açık iletişim, sabit fiyatlandırma ve belirli aşamalarla ilerler.",
+    "duration": "EN FAZLA 1 HAFTA",
+    "duration_desc": "Süreç %30 ön ödeme yapıldığında başlar.",
+    "fixed": "SABİT FİYAT",
+    "fixed_desc": "Fiyat, seçtiğiniz pakete göre belirlenir.",
+    "steps_label": "PROJE AŞAMALARI",
+    "steps_title": "Fikirden yayına.",
+    "step1_title": "Bize fikrinizi anlatın",
+    "step1_desc": "Nasıl bir web sitesi istediğinizi, hangi özelliklere ihtiyaç duyduğunuzu ve internet üzerindeki hedeflerinizi bize anlatın.",
+    "step2_title": "Planlama ve tasarım",
+    "step2_desc": "Site yapısını, görsel tarzı ve tasarım yönünü birlikte belirleriz. Geliştirme başlamadan önce temel detaylar netleştirilir.",
+    "step3_title": "Sabit fiyat teklifi",
+    "step3_desc": "Seçilen pakete ve üzerinde anlaşılan özelliklere göre size net ve sabit bir fiyat sunarız. Böylece proje maliyetini önceden bilirsiniz.",
+    "step4_title": "Gerekli materyallerin toplanması",
+    "step4_desc": "Çalışmaya başlamadan önce site için gerekli metinleri, fotoğrafları, logoyu ve işletme bilgilerini toplarız.",
+    "step5_title": "Projenin başlaması",
+    "step5_desc": "Gerekli materyaller tamamlanıp %30 ön ödeme alındığında geliştirme başlar. Teslim süremiz en fazla bir haftadır.",
+    "step6_title": "Tasarım ve geliştirme",
+    "step6_desc": "Anlaşılan kapsam doğrultusunda sitenin tamamını hazırlarız. Tasarım ve geliştirme aşamalarında sizi düzenli olarak bilgilendiririz.",
+    "step7_title": "Sunum ve revizyonlar",
+    "step7_desc": "Tamamlanan siteyi size sunarız. İlk yapım kapsamındaki tasarım değişiklikleri ücretsizdir. Yeni özellikler ve anlaşma dışındaki entegrasyonlar ayrıca ücretlendirilir.",
+    "step8_title": "Onay ve son ödeme",
+    "step8_desc": "Siteyi inceleyip onayladıktan sonra kalan %70 ödeme, site yayına alınmadan önce yapılır.",
+    "step9_title": "Yayına alma ve teslim",
+    "step9_desc": "Domain bağlantısını yapar, hosting, SSL ve gerekli ayarları kurarız. Domain sizin adınıza kayıt edilir; ilk yılın teknik kurulum ve yönetimini ZenTR üstlenir.",
+    "payment_title": "Proje ödemesi",
+    "payment_desc": "Gerekli materyaller toplandıktan sonra %30 ön ödeme alınır. Kalan %70, site onaylandıktan sonra ve yayına alınmadan önce ödenir.",
+    "revision_title": "Revizyonlar ve ek özellikler",
+    "revision_desc": "İlk yapım sürecindeki tasarım değişiklikleri ücretsizdir. Yeni özellikler, ek entegrasyonlar ve anlaşılan paketin dışındaki talepler ek ücrete tabidir.",
+    "support_title": "Teslim sonrası destek",
+    "support_desc": "İlk yıl teknik hatalar, düzeltmeler ve basit değişiklikler ücretsizdir. Kapsamlı talepler ve yeni özellikler ayrıca ücretlendirilir.",
+    "domain_title": "Domain ve hosting",
+    "domain_desc": "Domain müşterinin mülkiyetindedir ve kendi adına kayıt edilir. İlk yıl teknik kurulum ve yönetim ZenTR tarafından yapılır.",
+    "cta_title": "Projenize başlamaya hazır mısınız?",
+    "cta_desc": "Bize fikrinizi anlatın, işletmeniz için doğru çözümü birlikte belirleyelim.",
+    "cta_button": "Projenizi konuşalım ↗",
+    "footer_note": "ÖZEL TASARIM · ŞEFFAF SÜREÇ"
   }
 }
