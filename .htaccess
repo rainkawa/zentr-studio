@@ -10,6 +10,7 @@ Options -Indexes
     # Git deposu ve yedek klasörleri.
     RewriteRule (^|/)\.git(/|$) - [F,L]
     RewriteRule (^|/)(backup|backups|zentr-backups)(/|$) - [F,L,NC]
+    RewriteRule (^|/)[^/]*backup[^/]*(/|$) - [F,L,NC]
 </IfModule>
 
 # Gizli dosyalar, yedekler ve yapılandırma dosyaları.
