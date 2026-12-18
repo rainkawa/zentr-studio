@@ -169,13 +169,18 @@
 <section class="page-content">
 <div class="contact-layout">
 <div class="page-panel">
-<form class="contact-form" id="contact-form">
+<form class="contact-form" id="contact-form" action="contact-send.php" method="post">
+<div class="contact-honeypot" aria-hidden="true" style="position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden;"><label>Leave this field empty<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
 <label><span data-i18n="contact.name">Full name</span><input name="name" required maxlength="100" autocomplete="name"></label>
 <label><span data-i18n="contact.email">Email address</span><input name="email" type="email" required maxlength="150" autocomplete="email"></label>
 <label><span data-i18n="contact.subject">Subject</span><input name="subject" required maxlength="150"></label>
 <label><span data-i18n="contact.message">Your message</span><textarea name="message" required maxlength="3000"></textarea></label>
-<button class="button primary" type="submit" data-i18n="contact.send">Continue to WhatsApp</button>
-<p class="contact-note" data-i18n="contact.formNote">This form opens WhatsApp with your message. It does not store or email submissions.</p>
+<button class="button primary" id="contact-submit" type="submit" data-i18n="contact.send">Send message</button>
+<p id="contact-status" class="contact-note" role="status" aria-live="polite"></p>
+<span id="contact-copy-sending" data-i18n="contact.sending" hidden>Sending...</span>
+<span id="contact-copy-sent" data-i18n="contact.sent" hidden>Your message has been submitted.</span>
+<span id="contact-copy-error" data-i18n="contact.sendError" hidden>We could not send your message. Please contact us via WhatsApp.</span>
+<p class="contact-note" data-i18n="contact.formNote">Messages will be sent to info@zentrstudio.com after PHP hosting is activated.</p>
 </form></div>
 <aside class="page-panel">
 <h2>ZenTR Studio</h2>
@@ -191,23 +196,57 @@
 </div></section>
 <script>
 document.addEventListener("DOMContentLoaded", () => {
- const form = document.getElementById("contact-form");
- if (!form) return;
- form.addEventListener("submit", event => {
-  event.preventDefault();
-  if (!form.reportValidity()) return;
-  const d = new FormData(form);
-  const body = [
-   "ZenTR Studio — Project enquiry",
-   "Name: "+d.get("name"),
-   "Email: "+d.get("email"),
-   "Subject: "+d.get("subject"),
-   "",
-   String(d.get("message"))
-  ].join("\n");
-  const url = "https://wa.me/38349317381?text="+encodeURIComponent(body);
-  window.open(url, "_blank", "noopener,noreferrer");
- });
+  const form = document.getElementById("contact-form");
+  const button = document.getElementById("contact-submit");
+  const status = document.getElementById("contact-status");
+
+  if (!form || !button || !status) return;
+
+  const translated = key => {
+    const element = document.getElementById("contact-copy-" + key);
+    return element ? element.textContent.trim() : "";
+  };
+
+  form.addEventListener("submit", async event => {
+    event.preventDefault();
+
+    if (!form.reportValidity()) return;
+
+    if (button.disabled) return;
+
+    button.disabled = true;
+    status.textContent = translated("sending");
+
+    try {
+      const response = await fetch("contact-send.php", {
+        method: "POST",
+        body: new FormData(form),
+        headers: {
+          "Accept": "application/json"
+        },
+        credentials: "same-origin"
+      });
+
+      let result;
+      try {
+        result = await response.json();
+      } catch (_) {
+        throw new Error("Invalid server response");
+      }
+
+      if (!response.ok || !result || result.success !== true) {
+        throw new Error("Message could not be sent");
+      }
+
+      status.textContent = translated("sent");
+      form.reset();
+    } catch (error) {
+      console.error("Contact form submission failed:", error);
+      status.textContent = translated("error");
+    } finally {
+      button.disabled = false;
+    }
+  });
 });
 </script>
 </main>
