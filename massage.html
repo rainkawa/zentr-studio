@@ -550,6 +550,8 @@ img{display:block;width:100%;height:100%;object-fit:cover}
 <div class="demo-ribbon" data-i18n="demoNotice">THIS IS A DESIGN CONCEPT BY ZenTR STUDIO · REAL CLIENT WEBSITES ARE CREATED FROM SCRATCH, FOR EACH BUSINESS.</div>
 
 <script>
+(async () => {
+
 function safeTranslatedFragment(source) {
   const parser = new DOMParser();
   const parsed = parser.parseFromString(String(source), "text/html");
@@ -602,69 +604,35 @@ function safeStorageSet(key, value) {
   }
 }
 
-const translations={
-sq:{
-topbar:"NJË MËNYRË MË E KUJDESSHME PËR T'U NDJERË MIRË · PRISHTINË",
-navAbout:"Filozofia jonë",navServices:"Trajtimet",navSpace:"Hapësira",navTeam:"Ekipi ynë",navContact:"Kontakt",navBook:"Rezervo një seancë ↗",
-heroKicker:"ARTI I RIFILLIMIT",heroTitle:"Kthehu<br>tek <em>vetja.</em>",heroDesc:"Një luks më i qetë. Trajtime të menduara për trupin, rituale të kujdesshme dhe hapësirë për t'u rilidhur me veten.",heroButton:"Eksploro trajtimet",heroLink:"Zbulo SŌMA",stamp:"NDAL<br>RIFILLO<br>RIGJENEROHU",heroImageNote:"NJË HAPËSIRË PËR TË MARRË FRYMË — PRISHTINË",heroBottomLeft:"TRUPI · MENDJA · EKUILIBRI",heroBottomRight:"KOHA JOTE, E RIMENDUAR",
-introTag:"NJË RITËM TJETËR",introTitle:"Mirëqenia nuk është<br>një destinacion.<br><em>Është praktikë.</em>",introText1:"Jeta kërkon shumë prej nesh. Në SŌMA besojmë se kujdesi për veten nuk duhet të jetë një detyrë tjetër, por një ndjenjë kthimi në shtëpi.",introText2:"Çdo trajtim përshtatet me mënyrën si ndihesh, nevojat e trupit dhe pushimin që rrallë gjen kohë ta marrësh.",introFoot:"QASJA JONË ËSHTË E THJESHTË",introFoot2:"Më pak zhurmë. Më shumë prani.",
-photoCaption:"KUJDES NË ÇDO DETAJ",philTag:"FILOZOFIA SŌMA",philTitle:"Kujdes që shkon<br><em>përtej sipërfaqes.</em>",philText:"Bashkojmë duar profesionale, një ambient të qetë dhe një qasje individuale. Pa takime të nxituara. Pa rituale standarde. Vetëm kujdes i menduar për ty.",principle1:"Personalizuar, jo e imponuar",principle2:"Një ritëm më i ngadaltë dhe i kujdesshëm",principle3:"Ekspertizë me prekje njerëzore",
-servicesTag:"MENUJA E TRAJTIMEVE",servicesTitle:"Zgjidh mënyrën<br><em>tënde të qetësisë.</em>",servicesIntro:"Çdo seancë fillon me një bisedë. Krijojmë hapësirë për atë që të nevojitet sot.",s1:"Masazh Signature",s1d:"Trajtim i personalizuar për të liruar tensionin dhe rikthyer ekuilibrin.",s2:"Masazh Deep Tissue",s2d:"Presion i fokusuar dhe teknika të thella për tensionin muskulor.",s3:"Rituali Aroma",s3d:"Përvojë shqisore me vajra aromatikë dhe lëvizje të buta masazhi.",s4:"Terapia me Gurë të Ngrohtë",s4d:"Gurë të ngrohtë dhe presion i butë për relaksim të thellë.",s5:"Seanca Recovery",s5d:"Trajtim rigjenerues për trupat aktivë dhe rutinat intensive.",priceNote:"ÇMIME KONCEPTUALE · TRAJTIMET DHE ÇMIMET FINALE MUND TË NDRYSHOJNË",
-spaceTag:"AMBIENTI",spaceTitle:"Projektuar që<br><em>bota jashtë të zbehet.</em>",spaceText:"Tekstura të ngrohta, materiale natyrore dhe detaje të menduara. Një ambient ku vëmendja gjen qetësi.",spaceCaption1:"01 / DHOMA E TRAJTIMIT",spaceCaption2:"02 / RITUALI",spaceCaption3:"03 / DETAJET",spaceBottom1:"NJË HAPËSIRË E MENDUAR NGA FILLIMI DERI NË FUND",spaceBottom2:"SŌMA / PRISHTINË",
-teamTag:"NJERËZIT PAS PËRVOJËS",teamTitle:"Duart e duhura.<br><em>Njerëz të përkushtuar.</em>",teamIntro:"Një përvojë e menduar fillon me njerëzit që e krijojnë. Njihuni me ekipin pas çdo rituali SŌMA.",role1:"Terapiste Kryesore",role1d:"Trajtime të personalizuara dhe rigjenerim",role2:"Terapiste Masazhi",role2d:"Relaksim dhe rituale aromatike",role3:"Specialist i Trupit",role3d:"Deep tissue dhe rikuperim aktiv",
-quote:"Nuk ke pse ta fitosh të drejtën për të pushuar. Mjafton t'i krijosh hapësirë vetes.",quoteBy:"QASJA SŌMA",
-bookTag:"KRIJO HAPËSIRË PËR VETEN",bookTitle:"Koha jote<br>fillon <em>këtu.</em>",bookText:"Na trego pak se çfarë po kërkon. Ekipi ynë do të të ndihmojë të gjesh seancën e duhur.",addressLabel:"ADRESA",hoursLabel:"ORARI",phoneLabel:"TELEFONI",formTitle:"Kërko një seancë",labelName:"EMRI JUAJ",labelPhone:"NUMRI I TELEFONIT",labelTreatment:"TRAJTIMI I PREFERUAR",choose:"Zgjidh trajtimin",labelDate:"DATA E PREFERUAR",labelTime:"ORA E PREFERUAR",labelMessage:"DIÇKA QË DUHET TË DIMË?",submit:"Dërgo kërkesën",formNote:"Formular demonstrues — nuk dërgohet rezervim real.",formSuccess:"Ky është një formular demonstrues. Asnjë rezervim real nuk u dërgua.",
-footerDesc:"Një qasje e menduar ndaj kujdesit për trupin, rikuperimit dhe mirëqenies së përditshme.",footerExplore:"EKSPLORO",footerVisit:"NA GJENI",footerSocial:"NA NDIQNI",rights:"TË GJITHA TË DREJTAT E REZERVUARA.",powered:"FAQE KONCEPTUALE — POWERED BY ZenTR",demoNotice:"KJO ËSHTË NJË FAQE KONCEPTUALE NGA ZenTR STUDIO · FAQET PËR KLIENTË REALË DIZAJNOHEN NGA ZERO, PËR ÇDO BIZNES."
-},
-en:{
-topbar:"A MORE CONSIDERED WAY TO FEEL WELL · PRISHTINA",navAbout:"Our philosophy",navServices:"Treatments",navSpace:"The space",navTeam:"Our people",navContact:"Contact",navBook:"Book a session ↗",
-heroKicker:"THE ART OF RESETTING",heroTitle:"Come back<br>to <em>yourself.</em>",heroDesc:"A quieter kind of luxury. Thoughtful bodywork, considered rituals and space to reconnect with the person beneath the everyday.",heroButton:"Explore treatments",heroLink:"Discover SŌMA",stamp:"PAUSE<br>RESET<br>RESTORE",heroImageNote:"A SPACE TO EXHALE — PRISHTINA",heroBottomLeft:"BODY · MIND · BALANCE",heroBottomRight:"YOUR TIME, REIMAGINED",
-introTag:"A DIFFERENT PACE",introTitle:"Wellbeing is not<br>a destination.<br><em>It is a practice.</em>",introText1:"Life asks a lot of us. At SŌMA, we believe taking care of yourself should feel less like another task and more like coming home.",introText2:"Every treatment is shaped around how you feel, what your body needs and the kind of rest you rarely make time for.",introFoot:"OUR APPROACH IS SIMPLE",introFoot2:"Less noise. More presence.",
-photoCaption:"INTENTION IN EVERY DETAIL",philTag:"THE SŌMA PHILOSOPHY",philTitle:"Care that goes<br><em>beyond the surface.</em>",philText:"We bring together skilled hands, a calm environment and an individual approach. No rushed appointments. No one-size-fits-all rituals. Just considered care, designed around you.",principle1:"Personalised, never prescribed",principle2:"A slower, more thoughtful rhythm",principle3:"Expertise with a human touch",
-servicesTag:"THE TREATMENT MENU",servicesTitle:"Choose your<br><em>kind of stillness.</em>",servicesIntro:"Every session begins with a conversation. We make room for what you need today.",s1:"Signature Massage",s1d:"A tailored full-body treatment to release tension and restore balance.",s2:"Deep Tissue",s2d:"Focused pressure and deliberate techniques for deeper muscular tension.",s3:"Aroma Ritual",s3d:"A sensory experience with aromatic oils and flowing massage movements.",s4:"Hot Stone Therapy",s4d:"Warm stones and gentle pressure to encourage profound relaxation.",s5:"Recovery Session",s5d:"A restorative treatment for active bodies and demanding routines.",priceNote:"INDICATIVE CONCEPT PRICING · FINAL TREATMENTS AND PRICES MAY VARY",
-spaceTag:"THE ENVIRONMENT",spaceTitle:"Designed to let<br><em>the outside fade.</em>",spaceText:"Warm textures, natural materials and thoughtful details. A setting that gives your attention somewhere softer to land.",spaceCaption1:"01 / THE TREATMENT ROOM",spaceCaption2:"02 / THE RITUAL",spaceCaption3:"03 / THE DETAILS",spaceBottom1:"A THOUGHTFUL SPACE, FROM START TO FINISH",spaceBottom2:"SŌMA / PRISHTINA",
-teamTag:"THE PEOPLE BEHIND THE PRACTICE",teamTitle:"Good hands.<br><em>Grounded people.</em>",teamIntro:"A thoughtful experience begins with the people who create it. Meet the hands behind every SŌMA ritual.",role1:"Lead Therapist",role1d:"Personalised bodywork & recovery",role2:"Massage Therapist",role2d:"Relaxation & aroma rituals",role3:"Bodywork Specialist",role3d:"Deep tissue & active recovery",
-quote:"You do not have to earn your rest. You only have to make room for it.",quoteBy:"THE SŌMA APPROACH",
-bookTag:"MAKE SPACE FOR YOURSELF",bookTitle:"Your time<br>starts <em>here.</em>",bookText:"Tell us a little about what you are looking for. Our team will help you find a session that feels right.",addressLabel:"LOCATION",hoursLabel:"OPENING HOURS",phoneLabel:"PHONE",formTitle:"Request a session",labelName:"YOUR NAME",labelPhone:"PHONE NUMBER",labelTreatment:"PREFERRED TREATMENT",choose:"Choose a treatment",labelDate:"PREFERRED DATE",labelTime:"PREFERRED TIME",labelMessage:"ANYTHING WE SHOULD KNOW?",submit:"Send appointment request",formNote:"Demo form — no real appointment will be submitted.",formSuccess:"This is a demo form. No real appointment was submitted.",
-footerDesc:"A considered approach to bodywork, recovery and everyday wellbeing.",footerExplore:"EXPLORE",footerVisit:"FIND US",footerSocial:"FOLLOW ALONG",rights:"ALL RIGHTS RESERVED.",powered:"A CONCEPT WEBSITE — POWERED BY ZenTR",demoNotice:"THIS IS A DESIGN CONCEPT BY ZenTR STUDIO · REAL CLIENT WEBSITES ARE CREATED FROM SCRATCH, FOR EACH BUSINESS."
-},
-tr:{
-topbar:"İYİ HİSSETMEK İÇİN DAHA ÖZENLİ BİR YAKLAŞIM · PRİŞTİNE",navAbout:"Felsefemiz",navServices:"Uygulamalar",navSpace:"Mekân",navTeam:"Ekibimiz",navContact:"İletişim",navBook:"Seans ayırt ↗",
-heroKicker:"YENİDEN DENGEYE DÖNME SANATI",heroTitle:"Kendine<br><em>geri dön.</em>",heroDesc:"Daha sakin bir lüks anlayışı. Özenle tasarlanmış vücut terapileri, ritüeller ve kendinle yeniden bağ kurabileceğin özel bir alan.",heroButton:"Uygulamaları keşfet",heroLink:"SŌMA'yı keşfet",stamp:"DUR<br>YENİLEN<br>CANLAN",heroImageNote:"NEFES ALABİLECEĞİN BİR ALAN — PRİŞTİNE",heroBottomLeft:"BEDEN · ZİHİN · DENGE",heroBottomRight:"YENİDEN TASARLANAN KENDİNE ZAMAN",
-introTag:"FARKLI BİR TEMPO",introTitle:"İyi hissetmek<br>bir hedef değil.<br><em>Bir alışkanlık.</em>",introText1:"Hayat bizden çok şey bekliyor. SŌMA'da kendine bakmanın başka bir görev gibi değil, eve dönmek gibi hissettirmesi gerektiğine inanıyoruz.",introText2:"Her uygulama nasıl hissettiğine, bedeninin ihtiyaçlarına ve kendine nadiren ayırabildiğin dinlenme zamanına göre şekillenir.",introFoot:"YAKLAŞIMIMIZ BASİT",introFoot2:"Daha az gürültü. Daha çok farkındalık.",
-photoCaption:"HER DETAYDA ÖZEN",philTag:"SŌMA FELSEFESİ",philTitle:"Yüzeyin<br><em>ötesine geçen bakım.</em>",philText:"Uzman elleri, sakin bir ortamı ve kişiye özel yaklaşımı bir araya getiriyoruz. Aceleye getirilmiş randevular yok. Herkese aynı ritüel yok. Sana göre tasarlanmış özenli bakım var.",principle1:"Dayatılmayan, kişiselleştirilmiş bakım",principle2:"Daha yavaş ve bilinçli bir tempo",principle3:"İnsani dokunuşla uzmanlık",
-servicesTag:"UYGULAMA MENÜSÜ",servicesTitle:"Kendi<br><em>dinginliğini seç.</em>",servicesIntro:"Her seans bir sohbetle başlar. Bugün neye ihtiyacın varsa ona yer açarız.",s1:"Signature Masaj",s1d:"Gerginliği azaltmak ve dengeyi geri kazandırmak için kişiye özel tam vücut masajı.",s2:"Derin Doku Masajı",s2d:"Derin kas gerginlikleri için odaklı basınç ve kontrollü teknikler.",s3:"Aroma Ritüeli",s3d:"Aromatik yağlar ve akıcı masaj hareketleriyle duyusal bir deneyim.",s4:"Sıcak Taş Terapisi",s4d:"Derin rahatlamayı destekleyen sıcak taşlar ve nazik basınç.",s5:"Recovery Seansı",s5d:"Aktif bedenler ve yoğun rutinler için yenileyici bakım.",priceNote:"ÖRNEK DEMO FİYATLARIDIR · GERÇEK HİZMET VE FİYATLAR DEĞİŞEBİLİR",
-spaceTag:"MEKÂN",spaceTitle:"Dış dünyanın<br><em>sesini azaltmak için.</em>",spaceText:"Sıcak dokular, doğal malzemeler ve özenli detaylar. Dikkatini bırakabileceğin daha yumuşak bir ortam.",spaceCaption1:"01 / UYGULAMA ODASI",spaceCaption2:"02 / RİTÜEL",spaceCaption3:"03 / DETAYLAR",spaceBottom1:"BAŞTAN SONA ÖZENLE TASARLANMIŞ BİR ALAN",spaceBottom2:"SŌMA / PRİŞTİNE",
-teamTag:"DENEYİMİN ARDINDAKİ İNSANLAR",teamTitle:"Doğru eller.<br><em>İşini bilen insanlar.</em>",teamIntro:"Özenli bir deneyim, onu yaratan insanlarla başlar. SŌMA ritüellerinin arkasındaki ekiple tanış.",role1:"Baş Terapist",role1d:"Kişiye özel vücut terapisi ve yenilenme",role2:"Masaj Terapisti",role2d:"Rahatlama ve aroma ritüelleri",role3:"Vücut Terapisi Uzmanı",role3d:"Derin doku ve aktif toparlanma",
-quote:"Dinlenmeyi hak etmek zorunda değilsin. Sadece kendine bunun için alan açmalısın.",quoteBy:"SŌMA YAKLAŞIMI",
-bookTag:"KENDİNE ZAMAN AYIR",bookTitle:"Kendine ayırdığın<br>zaman <em>burada.</em>",bookText:"Nasıl bir deneyim aradığını bize anlat. Ekibimiz sana uygun seansı bulmana yardımcı olsun.",addressLabel:"KONUM",hoursLabel:"ÇALIŞMA SAATLERİ",phoneLabel:"TELEFON",formTitle:"Seans talebi oluştur",labelName:"ADINIZ",labelPhone:"TELEFON NUMARASI",labelTreatment:"TERCİH EDİLEN UYGULAMA",choose:"Bir uygulama seçin",labelDate:"TERCİH EDİLEN TARİH",labelTime:"TERCİH EDİLEN SAAT",labelMessage:"BİLMEMİZ GEREKEN BİR ŞEY VAR MI?",submit:"Randevu talebi gönder",formNote:"Demo formudur — gerçek randevu oluşturulmaz.",formSuccess:"Bu bir demo formudur. Gerçek bir randevu gönderilmedi.",
-footerDesc:"Vücut bakımı, yenilenme ve günlük iyi oluş için özenli bir yaklaşım.",footerExplore:"KEŞFET",footerVisit:"BİZİ BULUN",footerSocial:"BİZİ TAKİP EDİN",rights:"TÜM HAKLARI SAKLIDIR.",powered:"KONSEPT WEB SİTESİ — POWERED BY ZenTR",demoNotice:"BU, ZenTR STUDIO TARAFINDAN HAZIRLANAN BİR TASARIM KONSEPTİDİR · GERÇEK MÜŞTERİ SİTELERİ HER İŞLETMEYE ÖZEL SIFIRDAN TASARLANIR."
-},
-sr:{
-topbar:"PROMIŠLJENIJI NAČIN DA SE OSEĆATE DOBRO · PRIŠTINA",navAbout:"Naša filozofija",navServices:"Tretmani",navSpace:"Prostor",navTeam:"Naš tim",navContact:"Kontakt",navBook:"Zakažite termin ↗",
-heroKicker:"UMETNOST NOVOG POČETKA",heroTitle:"Vratite se<br><em>sebi.</em>",heroDesc:"Tiša vrsta luksuza. Pažljivo osmišljeni tretmani tela, rituali i prostor za ponovno povezivanje sa sobom.",heroButton:"Istražite tretmane",heroLink:"Otkrijte SŌMA",stamp:"PAUZA<br>RESET<br>OBNOVA",heroImageNote:"PROSTOR ZA PREDah — PRIŠTINA",heroBottomLeft:"TELO · UM · RAVNOTEŽA",heroBottomRight:"VAŠE VREME, NOVA PERSPEKTIVA",
-introTag:"DRUGAČIJI RITAM",introTitle:"Dobrobit nije<br>odredište.<br><em>To je praksa.</em>",introText1:"Život mnogo traži od nas. U SŌMA verujemo da briga o sebi treba da bude poput povratka kući, a ne još jedna obaveza.",introText2:"Svaki tretman prilagođavamo tome kako se osećate, potrebama vašeg tela i odmoru za koji retko pronalazite vreme.",introFoot:"NAŠ PRISTUP JE JEDNOSTAVAN",introFoot2:"Manje buke. Više prisutnosti.",
-photoCaption:"PAŽNJA U SVAKOM DETALJU",philTag:"SŌMA FILOZOFIJA",philTitle:"Nega koja ide<br><em>ispod površine.</em>",philText:"Spajamo stručne terapeute, mirno okruženje i individualan pristup. Bez žurbe. Bez istih rituala za svakoga. Samo pažljivo osmišljena nega za vas.",principle1:"Personalizovano, nikada nametnuto",principle2:"Sporiji i pažljiviji ritam",principle3:"Stručnost uz ljudski pristup",
-servicesTag:"MENI TRETMANA",servicesTitle:"Izaberite svoj<br><em>trenutak mira.</em>",servicesIntro:"Svaka sesija počinje razgovorom. Pravimo prostor za ono što vam je danas potrebno.",s1:"Signature masaža",s1d:"Prilagođen tretman celog tela za oslobađanje napetosti i vraćanje ravnoteže.",s2:"Dubinska masaža",s2d:"Usmeren pritisak i tehnike za dublju mišićnu napetost.",s3:"Aroma ritual",s3d:"Senzorno iskustvo uz aromatična ulja i nežne pokrete masaže.",s4:"Terapija toplim kamenjem",s4d:"Toplo kamenje i blag pritisak za duboku relaksaciju.",s5:"Recovery tretman",s5d:"Regenerativni tretman za aktivna tela i intenzivnu svakodnevicu.",priceNote:"OKVIRNE CENE KONCEPTA · KONAČNE USLUGE I CENE MOGU SE RAZLIKOVATI",
-spaceTag:"AMBIJENT",spaceTitle:"Osmišljeno da<br><em>spoljašnji svet utihne.</em>",spaceText:"Topli materijali, prirodne teksture i pažljivo odabrani detalji. Ambijent u kojem možete da usporite.",spaceCaption1:"01 / SALA ZA TRETMANE",spaceCaption2:"02 / RITUAL",spaceCaption3:"03 / DETALJI",spaceBottom1:"PAŽLJIVO OSMIŠLJEN PROSTOR OD POČETKA DO KRAJA",spaceBottom2:"SŌMA / PRIŠTINA",
-teamTag:"LJUDI IZA NAŠEG RADA",teamTitle:"Prave ruke.<br><em>Posvećeni ljudi.</em>",teamIntro:"Dobro iskustvo počinje ljudima koji ga stvaraju. Upoznajte tim iza svakog SŌMA rituala.",role1:"Glavni terapeut",role1d:"Individualni tretmani i oporavak",role2:"Maser terapeut",role2d:"Relaksacija i aroma rituali",role3:"Specijalista za telo",role3d:"Dubinska masaža i oporavak",
-quote:"Ne morate da zaslužite odmor. Potrebno je samo da napravite prostor za njega.",quoteBy:"SŌMA PRISTUP",
-bookTag:"NAPRAVITE VREME ZA SEBE",bookTitle:"Vaše vreme<br>počinje <em>ovde.</em>",bookText:"Recite nam šta tražite. Naš tim će vam pomoći da pronađete tretman koji vam odgovara.",addressLabel:"LOKACIJA",hoursLabel:"RADNO VREME",phoneLabel:"TELEFON",formTitle:"Zatražite termin",labelName:"VAŠE IME",labelPhone:"BROJ TELEFONA",labelTreatment:"ŽELJENI TRETMAN",choose:"Izaberite tretman",labelDate:"ŽELJENI DATUM",labelTime:"ŽELJENO VREME",labelMessage:"DA LI TREBA NEŠTO DA ZNAMO?",submit:"Pošaljite zahtev",formNote:"Demo formular — termin neće biti stvarno zakazan.",formSuccess:"Ovo je demo formular. Termin nije stvarno zakazan.",
-footerDesc:"Promišljen pristup tretmanima tela, oporavku i svakodnevnom blagostanju.",footerExplore:"ISTRAŽITE",footerVisit:"PRONAĐITE NAS",footerSocial:"PRATITE NAS",rights:"SVA PRAVA ZADRŽANA.",powered:"KONCEPT SAJT — POWERED BY ZenTR",demoNotice:"OVO JE DIZAJNERSKI KONCEPT ZenTR STUDIJA · SAJTOVI ZA STVARNE KLIJENTE DIZAJNIRAJU SE OD NULE, ZA SVAKI BIZNIS."
-},
-ru:{
-topbar:"БОЛЕЕ ОСОЗНАННЫЙ ПОДХОД К ХОРОШЕМУ САМОЧУВСТВИЮ · ПРИШТИНА",navAbout:"Наша философия",navServices:"Процедуры",navSpace:"Пространство",navTeam:"Наша команда",navContact:"Контакты",navBook:"Записаться ↗",
-heroKicker:"ИСКУССТВО ПЕРЕЗАГРУЗКИ",heroTitle:"Вернитесь<br><em>к себе.</em>",heroDesc:"Более тихая форма роскоши. Продуманный уход за телом, особые ритуалы и пространство, где можно снова почувствовать связь с собой.",heroButton:"Наши процедуры",heroLink:"Откройте SŌMA",stamp:"ПАУЗА<br>ПЕРЕЗАГРУЗКА<br>ВОССТАНОВЛЕНИЕ",heroImageNote:"ПРОСТРАНСТВО ДЛЯ ВДОХА — ПРИШТИНА",heroBottomLeft:"ТЕЛО · РАЗУМ · БАЛАНС",heroBottomRight:"ВАШЕ ВРЕМЯ ПО-НОВОМУ",
-introTag:"ДРУГОЙ РИТМ",introTitle:"Благополучие —<br>не пункт назначения.<br><em>Это практика.</em>",introText1:"Жизнь многого от нас требует. В SŌMA мы верим, что забота о себе должна ощущаться не как ещё одна задача, а как возвращение домой.",introText2:"Каждая процедура учитывает ваше состояние, потребности тела и отдых, на который редко хватает времени.",introFoot:"НАШ ПОДХОД ПРОСТ",introFoot2:"Меньше шума. Больше присутствия.",
-photoCaption:"ВНИМАНИЕ К КАЖДОЙ ДЕТАЛИ",philTag:"ФИЛОСОФИЯ SŌMA",philTitle:"Забота, которая<br><em>глубже поверхности.</em>",philText:"Мы объединяем мастерство специалистов, спокойную атмосферу и индивидуальный подход. Без спешки. Без одинаковых ритуалов для всех. Только продуманная забота о вас.",principle1:"Индивидуально, а не по шаблону",principle2:"Более спокойный и осознанный ритм",principle3:"Профессионализм с человеческим теплом",
-servicesTag:"МЕНЮ ПРОЦЕДУР",servicesTitle:"Выберите свой<br><em>момент тишины.</em>",servicesIntro:"Каждый сеанс начинается с разговора. Мы создаём пространство для того, что вам нужно сегодня.",s1:"Фирменный массаж",s1d:"Индивидуальный массаж всего тела для снятия напряжения и восстановления баланса.",s2:"Глубокотканный массаж",s2d:"Точечное давление и специальные техники для глубокого мышечного напряжения.",s3:"Арома-ритуал",s3d:"Чувственный опыт с ароматическими маслами и плавными движениями массажа.",s4:"Терапия горячими камнями",s4d:"Тёплые камни и мягкое давление для глубокого расслабления.",s5:"Восстановительный сеанс",s5d:"Восстанавливающая процедура для активного тела и насыщенного ритма жизни.",priceNote:"ОРИЕНТИРОВОЧНЫЕ ЦЕНЫ КОНЦЕПТА · ФИНАЛЬНЫЕ УСЛУГИ И ЦЕНЫ МОГУТ ОТЛИЧАТЬСЯ",
-spaceTag:"АТМОСФЕРА",spaceTitle:"Создано, чтобы<br><em>внешний мир затих.</em>",spaceText:"Тёплые фактуры, натуральные материалы и продуманные детали. Пространство, в котором можно замедлиться.",spaceCaption1:"01 / КАБИНЕТ ПРОЦЕДУР",spaceCaption2:"02 / РИТУАЛ",spaceCaption3:"03 / ДЕТАЛИ",spaceBottom1:"ПРОДУМАННОЕ ПРОСТРАНСТВО ОТ НАЧАЛА ДО КОНЦА",spaceBottom2:"SŌMA / ПРИШТИНА",
-teamTag:"ЛЮДИ, СОЗДАЮЩИЕ НАШУ ПРАКТИКУ",teamTitle:"Уверенные руки.<br><em>Внимательные люди.</em>",teamIntro:"Продуманный опыт начинается с людей, которые его создают. Познакомьтесь с командой SŌMA.",role1:"Ведущий терапевт",role1d:"Индивидуальный уход и восстановление",role2:"Массажист",role2d:"Расслабление и арома-ритуалы",role3:"Специалист по телу",role3d:"Глубокий массаж и восстановление",
-quote:"Не нужно заслуживать отдых. Нужно лишь найти для него место.",quoteBy:"ПОДХОД SŌMA",
-bookTag:"НАЙДИТЕ ВРЕМЯ ДЛЯ СЕБЯ",bookTitle:"Ваше время<br>начинается <em>здесь.</em>",bookText:"Расскажите, что вы ищете. Наша команда поможет подобрать подходящий сеанс.",addressLabel:"АДРЕС",hoursLabel:"ЧАСЫ РАБОТЫ",phoneLabel:"ТЕЛЕФОН",formTitle:"Запросить сеанс",labelName:"ВАШЕ ИМЯ",labelPhone:"НОМЕР ТЕЛЕФОНА",labelTreatment:"ПРЕДПОЧТИТАЕМАЯ ПРОЦЕДУРА",choose:"Выберите процедуру",labelDate:"ЖЕЛАЕМАЯ ДАТА",labelTime:"ЖЕЛАЕМОЕ ВРЕМЯ",labelMessage:"ЕСТЬ ЛИ ЧТО-ТО ЕЩЁ?",submit:"Отправить запрос",formNote:"Демонстрационная форма — реальная запись не выполняется.",formSuccess:"Это демонстрационная форма. Реальная запись не отправлена.",
-footerDesc:"Осознанный подход к уходу за телом, восстановлению и повседневному благополучию.",footerExplore:"РАЗДЕЛЫ",footerVisit:"МЫ ЗДЕСЬ",footerSocial:"СОЦСЕТИ",rights:"ВСЕ ПРАВА ЗАЩИЩЕНЫ.",powered:"КОНЦЕПТ САЙТА — POWERED BY ZenTR",demoNotice:"ЭТО ДИЗАЙН-КОНЦЕПТ ОТ ZenTR STUDIO · САЙТЫ ДЛЯ РЕАЛЬНЫХ КЛИЕНТОВ СОЗДАЮТСЯ С НУЛЯ ДЛЯ КАЖДОГО БИЗНЕСА."
+
+async function loadDemoTranslations(page) {
+  const languages = ["sq", "en", "tr", "sr", "ru"];
+
+  const entries = await Promise.all(
+    languages.map(async lang => {
+      const response = await fetch(
+        new URL("locales/" + lang + ".json", document.baseURI)
+      );
+
+      if (!response.ok) {
+        throw new Error("Dil dosyası yüklenemedi: " + lang);
+      }
+
+      const data = await response.json();
+      const dictionary = data.demoPages && data.demoPages[page];
+
+      if (!dictionary) {
+        throw new Error("Demo çevirisi bulunamadı: " + page + "/" + lang);
+      }
+
+      return [lang, dictionary];
+    })
+  );
+
+  return Object.fromEntries(entries);
 }
-};
+
+const translations = await loadDemoTranslations("massage");;
 
 const languageSelect=document.getElementById("language");
 function setLanguage(lang){
@@ -718,6 +686,8 @@ document.getElementById("bookingForm").addEventListener("submit",e=>{
  document.getElementById("formMessage").textContent=dict.formSuccess;
  document.getElementById("formMessage").scrollIntoView({behavior:"smooth",block:"nearest"});
 });
+
+})();
 </script>
 </body>
 </html>

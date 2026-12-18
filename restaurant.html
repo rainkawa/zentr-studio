@@ -648,144 +648,41 @@ function safeStorageSet(key, value) {
   }
 }
 
-(() => {
+(async () => {
 "use strict";
 
 const languages=["sq","en","tr","sr","ru"];
 const flags={sq:"🇦🇱",en:"🇬🇧",tr:"🇹🇷",sr:"🇷🇸",ru:"🇷🇺"};
 
-const translations={
-sq:{
-nav:{story:"HISTORIA JONË",menu:"MENUJA",gallery:"GALERIA",contact:"KONTAKTI",book:"REZERVO TAVOLINË ↗"},
-hero:{label:"NJË PËRVOJË MODERNE MESDHETARE",title:"Një shije<br><em>ndryshe</em><br>dhe e bukur.",desc:"Një udhëtim mesdhetar përmes shijeve autentike, përbërësve të freskët dhe momenteve që ia vlen të ndahen.",button:"ZBULO MENUNË",link:"ZBULO HISTORINË TONË",stat1:"TË FRESKËTA ÇDO DITË",stat2:"PËRGATITUR ME KUJDES",stat3:"GJITHMONË SEZONALE",scroll:"ZBRIT PËR TË ZBULUAR ↓"},
-story:{kicker:"HISTORIA PAS SHIJES",title:"Jo vetëm ushqim.<br><em>Një ndjesi.</em>",p1:"Casa Oliva është frymëzuar nga mënyra mesdhetare e të jetuarit: ushqim i mirë, njerëz të dashur dhe kohë për të shijuar momentin.",p2:"Ne e shohim çdo pjatë si një kombinim të përbërësve të zgjedhur, kreativitetit dhe pasionit për gastronominë.",link:"ZBULO FILOZOFINË TONË"},
-values:{one:"Të freskëta nga natyra.",onep:"Përbërës të përzgjedhur me kujdes dhe produkte sezonale që sjellin shije autentike.",two:"Përgatitur me pasion.",twop:"Çdo recetë përgatitet me vëmendje, kreativitet dhe respekt për përbërësit.",three:"Momente që kanë rëndësi.",threep:"Një atmosferë e krijuar për biseda të mira, shoqëri dhe kujtime të bukura."},
-menu:{kicker:"DIÇKA E MIRË PËR TË GJITHË",title:"Menuja.",desc:"Nga pjatat e lehta deri te specialitetet tona, çdo shije ka historinë e vet.",all:"TË GJITHA",starters:"ANTIPASTA",mains:"PIJAT KRYESORE",desserts:"ËMBËLSIRA",note:"* Artikujt dhe çmimet janë shembuj ilustrues.",currency:"ÇMIMET NË EUR",items:[
-["Bruschetta klasike","Bukë e thekur, domate, borzilok dhe vaj ulliri.","starter","€6"],
-["Burrata & domate","Burrata kremoze, domate sezonale dhe pesto.","starter","€9"],
-["Sallatë mesdhetare","Perime të freskëta, ullinj dhe djathë feta.","starter","€8"],
-["Karkaleca me hudhër","Karkaleca, hudhër, limon dhe majdanoz.","starter","€12"],
-["Pasta me tartuf","Pasta të freskëta me krem tartufi dhe parmixhano.","main","€16"],
-["Salmon i pjekur","Salmon, perime sezonale dhe salcë limoni.","main","€19"],
-["Risotto me kërpudha","Oriz kremoz me kërpudha dhe parmixhano.","main","€15"],
-["Biftek i shtëpisë","Biftek i pjekur me patate dhe salcë speciale.","main","€23"],
-["Tiramisu","Mascarpone, kafe dhe kakao.","dessert","€7"],
-["Cheesecake","Cheesecake kremoz me fruta të freskëta.","dessert","€7"],
-["Panna cotta","Ëmbëlsirë italiane me vanilje dhe fruta pylli.","dessert","€6"],
-["Tortë çokollate","Tortë e pasur me çokollatë të zezë.","dessert","€7"]
-]},
-experience:{kicker:"MË SHUMË SE NJË DARKË",title:"Qëndro për<br><em>përvojën.</em>",desc:"Një darkë e veçantë, një takim i rëndësishëm apo thjesht një mbrëmje pa arsye. Casa Oliva është vendi për t'i shijuar të gjitha.",button:"BËJ NJË REZERVIM"},
-gallery:{kicker:"NJË VËSHTRIM NË BOTËN TONË",title:"Atmosfera.",desc:"Detajet e vogla, pjatat e bukura dhe atmosfera që e bëjnë çdo vizitë të veçantë."},
-reservation:{kicker:"TAVOLINA JUAJ PO JU PRET",title:"Ta bëjmë<br><em>të veçantë.</em>",desc:"Planifikoni vizitën tuaj dhe lëreni pjesën tjetër në duart tona. Ju presim në Casa Oliva.",addresslabel:"ADRESA",address:"Prishtinë, Kosovë",hourslabel:"ORARI",hours:"E Hënë – E Diel · 10:00 – 23:00",phoneLabel:"TELEFONI"},
-form:{title:"Rezervo tavolinën.",desc:"Na tregoni detajet e vizitës suaj.",name:"EMRI I PLOTË",phone:"NUMRI I TELEFONIT",date:"DATA",time:"ORA",choose:"Zgjidhni orën",guests:"PERSONAT",message:"KËRKESA TË VEÇANTA",placeholder:"A keni ndonjë kërkesë të veçantë?",submit:"DËRGO KËRKESËN",demo:"Ky është një formular demonstrues. Nuk është dërguar rezervim real."},
-demo:{notice:"Kjo faqe është demonstrim i ZenTR Studio. Përmbajtja, çmimet dhe të dhënat janë ilustruese. Bizneset reale marrin dizajn të krijuar posaçërisht për to."},
-footer:{desc:"Shije autentike, atmosferë e veçantë dhe momente që mbeten në kujtesë.",explore:"EKSPLORO",visit:"NA GJENI",rights:"Të gjitha të drejtat e rezervuara."}
-},
-en:{
-nav:{story:"OUR STORY",menu:"MENU",gallery:"GALLERY",contact:"CONTACT",book:"BOOK A TABLE ↗"},
-hero:{label:"A MODERN MEDITERRANEAN EXPERIENCE",title:"A taste of<br><em>something</em><br>beautiful.",desc:"A Mediterranean journey through authentic flavours, fresh ingredients and moments worth sharing.",button:"EXPLORE THE MENU",link:"DISCOVER OUR STORY",stat1:"FRESH EVERY DAY",stat2:"MADE WITH CARE",stat3:"ALWAYS SEASONAL",scroll:"SCROLL TO DISCOVER ↓"},
-story:{kicker:"THE STORY BEHIND THE TASTE",title:"Not just food.<br><em>A feeling.</em>",p1:"Casa Oliva is inspired by the Mediterranean way of living: good food, good people and time to enjoy the moment.",p2:"We see every dish as a combination of carefully selected ingredients, creativity and a passion for gastronomy.",link:"DISCOVER OUR PHILOSOPHY"},
-values:{one:"Fresh by nature.",onep:"Carefully selected ingredients and seasonal produce that bring authentic flavours.",two:"Made with passion.",twop:"Every recipe is prepared with attention, creativity and respect for ingredients.",three:"Moments that matter.",threep:"An atmosphere designed for great conversations, good company and beautiful memories."},
-menu:{kicker:"A LITTLE SOMETHING FOR EVERYONE",title:"The menu.",desc:"From light bites to our signature dishes, every flavour has its own story.",all:"ALL",starters:"STARTERS",mains:"MAIN COURSES",desserts:"DESSERTS",note:"* Menu items and prices are illustrative examples.",currency:"PRICES IN EUR",items:[
-["Classic bruschetta","Toasted bread, tomatoes, basil and olive oil.","starter","€6"],
-["Burrata & tomatoes","Creamy burrata, seasonal tomatoes and pesto.","starter","€9"],
-["Mediterranean salad","Fresh vegetables, olives and feta cheese.","starter","€8"],
-["Garlic prawns","Prawns, garlic, lemon and parsley.","starter","€12"],
-["Truffle pasta","Fresh pasta with truffle cream and parmesan.","main","€16"],
-["Grilled salmon","Salmon, seasonal vegetables and lemon sauce.","main","€19"],
-["Mushroom risotto","Creamy rice with mushrooms and parmesan.","main","€15"],
-["House steak","Grilled steak with potatoes and house sauce.","main","€23"],
-["Tiramisu","Mascarpone, coffee and cocoa.","dessert","€7"],
-["Cheesecake","Creamy cheesecake with fresh fruit.","dessert","€7"],
-["Panna cotta","Italian vanilla dessert with forest berries.","dessert","€6"],
-["Chocolate cake","Rich cake made with dark chocolate.","dessert","€7"]
-]},
-experience:{kicker:"MORE THAN A DINNER",title:"Stay for the<br><em>experience.</em>",desc:"A special dinner, an important meeting or simply an evening without a reason. Casa Oliva is the place to enjoy it all.",button:"MAKE A RESERVATION"},
-gallery:{kicker:"A GLIMPSE INTO OUR WORLD",title:"The atmosphere.",desc:"Little details, beautiful dishes and an atmosphere that makes every visit special."},
-reservation:{kicker:"YOUR TABLE IS WAITING",title:"Let's make<br><em>it special.</em>",desc:"Plan your visit and leave the rest in our hands. We look forward to welcoming you.",addresslabel:"ADDRESS",address:"Prishtina, Kosovo",hourslabel:"OPENING HOURS",hours:"Monday – Sunday · 10:00 – 23:00",phoneLabel:"PHONE"},
-form:{title:"Reserve your table.",desc:"Tell us the details of your visit.",name:"FULL NAME",phone:"PHONE NUMBER",date:"DATE",time:"TIME",choose:"Choose time",guests:"GUESTS",message:"SPECIAL REQUESTS",placeholder:"Any special requests?",submit:"SEND REQUEST",demo:"This is a demo form. No real reservation has been sent."},
-demo:{notice:"This website is a ZenTR Studio demonstration. Content, prices and details are illustrative. Real businesses receive individually designed websites."},
-footer:{desc:"Authentic flavours, a special atmosphere and moments worth remembering.",explore:"EXPLORE",visit:"FIND US",rights:"All rights reserved."}
-},
-tr:{
-nav:{story:"HİKÂYEMİZ",menu:"MENÜ",gallery:"GALERİ",contact:"İLETİŞİM",book:"MASA REZERVASYONU ↗"},
-hero:{label:"MODERN BİR AKDENİZ DENEYİMİ",title:"Güzel bir<br><em>şeylerin</em><br>tadına var.",desc:"Otantik lezzetler, taze malzemeler ve paylaşmaya değer anlarla Akdeniz'e doğru bir yolculuk.",button:"MENÜYÜ KEŞFET",link:"HİKÂYEMİZİ KEŞFET",stat1:"HER GÜN TAZE",stat2:"ÖZENLE HAZIRLANIR",stat3:"MEVSİMİNDE",scroll:"KEŞFETMEK İÇİN KAYDIR ↓"},
-story:{kicker:"LEZZETİN ARDINDAKİ HİKÂYE",title:"Sadece yemek değil.<br><em>Bir his.</em>",p1:"Casa Oliva; güzel yemeklerin, sevilen insanların ve anın tadını çıkarmak için ayrılan zamanın buluştuğu Akdeniz yaşam tarzından ilham alır.",p2:"Her tabağı özenle seçilmiş malzemelerin, yaratıcılığın ve gastronomi tutkusunun birleşimi olarak görüyoruz.",link:"FELSEFEMİZİ KEŞFET"},
-values:{one:"Doğası gereği taze.",onep:"Otantik lezzetler sunan özenle seçilmiş malzemeler ve mevsimlik ürünler.",two:"Tutkuyla hazırlanır.",twop:"Her tarif dikkat, yaratıcılık ve malzemelere saygıyla hazırlanır.",three:"Değerli anlar.",threep:"Güzel sohbetler, iyi dostluklar ve unutulmaz anılar için tasarlanmış atmosfer."},
-menu:{kicker:"HERKES İÇİN KÜÇÜK BİR LEZZET",title:"Menü.",desc:"Hafif başlangıçlardan özel yemeklerimize kadar her lezzetin kendine ait bir hikâyesi var.",all:"TÜMÜ",starters:"BAŞLANGIÇLAR",mains:"ANA YEMEKLER",desserts:"TATLILAR",note:"* Menü ve fiyatlar örnek amaçlıdır.",currency:"FİYATLAR EUR",items:[
-["Klasik bruschetta","Kızarmış ekmek, domates, fesleğen ve zeytinyağı.","starter","€6"],
-["Burrata ve domates","Kremalı burrata, mevsimlik domates ve pesto.","starter","€9"],
-["Akdeniz salatası","Taze sebzeler, zeytin ve feta peyniri.","starter","€8"],
-["Sarımsaklı karides","Karides, sarımsak, limon ve maydanoz.","starter","€12"],
-["Trüflü makarna","Trüf kreması ve parmesanlı taze makarna.","main","€16"],
-["Izgara somon","Somon, mevsim sebzeleri ve limon sosu.","main","€19"],
-["Mantarlı risotto","Mantarlı ve parmesanlı kremalı risotto.","main","€15"],
-["Özel biftek","Patates ve özel sosla servis edilen ızgara biftek.","main","€23"],
-["Tiramisu","Mascarpone, kahve ve kakao.","dessert","€7"],
-["Cheesecake","Taze meyveli kremalı cheesecake.","dessert","€7"],
-["Panna cotta","Orman meyveli İtalyan vanilyalı tatlısı.","dessert","€6"],
-["Çikolatalı kek","Bitter çikolatayla hazırlanan yoğun lezzetli kek.","dessert","€7"]
-]},
-experience:{kicker:"BİR AKŞAM YEMEĞİNDEN FAZLASI",title:"Bu <br><em>deneyim için</em><br>biraz kal.",desc:"Özel bir akşam yemeği, önemli bir buluşma ya da sadece güzel bir akşam. Casa Oliva tüm bunların tadını çıkarmak için doğru yer.",button:"REZERVASYON YAP"},
-gallery:{kicker:"DÜNYAMIZDAN BİR KESİT",title:"Atmosfer.",desc:"Küçük detaylar, güzel tabaklar ve her ziyareti özel kılan bir atmosfer."},
-reservation:{kicker:"MASANIZ SİZİ BEKLİYOR",title:"Bu anı<br><em>özel kılalım.</em>",desc:"Ziyaretinizi planlayın, gerisini bize bırakın. Casa Oliva'da sizi bekliyoruz.",addresslabel:"ADRES",address:"Priştine, Kosova",hourslabel:"ÇALIŞMA SAATLERİ",hours:"Pazartesi – Pazar · 10:00 – 23:00",phoneLabel:"TELEFON"},
-form:{title:"Masanızı ayırtın.",desc:"Ziyaretinizin ayrıntılarını bize iletin.",name:"AD SOYAD",phone:"TELEFON NUMARASI",date:"TARİH",time:"SAAT",choose:"Saat seçin",guests:"KİŞİ SAYISI",message:"ÖZEL İSTEKLER",placeholder:"Özel bir isteğiniz var mı?",submit:"TALEP GÖNDER",demo:"Bu bir demo formudur. Gerçek rezervasyon gönderilmedi."},
-demo:{notice:"Bu web sitesi ZenTR Studio demosudur. İçerik, fiyatlar ve bilgiler örnek amaçlıdır. Gerçek işletmelere özel tasarım hazırlanır."},
-footer:{desc:"Otantik lezzetler, özel bir atmosfer ve hatırlanmaya değer anlar.",explore:"KEŞFET",visit:"BİZİ BULUN",rights:"Tüm hakları saklıdır."}
-},
-sr:{
-nav:{story:"NAŠA PRIČA",menu:"MENI",gallery:"GALERIJA",contact:"KONTAKT",book:"REZERVIŠITE STO ↗"},
-hero:{label:"MODERNO MEDITERANSKO ISKUSTVO",title:"Ukus nečeg<br><em>posebnog</em><br>i lepog.",desc:"Mediteransko putovanje kroz autentične ukuse, sveže sastojke i trenutke vredne deljenja.",button:"POGLEDAJTE MENI",link:"OTKRIJTE NAŠU PRIČU",stat1:"SVAKOG DANA SVEŽE",stat2:"PRIPREMLJENO S PAŽNJOM",stat3:"UVEK SEZONSKI",scroll:"POMERITE ZA VIŠE ↓"},
-story:{kicker:"PRIČA IZA UKUSA",title:"Ne samo hrana.<br><em>Osećaj.</em>",p1:"Casa Oliva je inspirisana mediteranskim načinom života: dobrom hranom, dragim ljudima i vremenom za uživanje u trenutku.",p2:"Svako jelo vidimo kao spoj pažljivo odabranih sastojaka, kreativnosti i strasti prema gastronomiji.",link:"OTKRIJTE NAŠU FILOZOFIJU"},
-values:{one:"Sveže po prirodi.",onep:"Pažljivo odabrani sastojci i sezonski proizvodi koji donose autentične ukuse.",two:"Pripremljeno sa strašću.",twop:"Svaki recept se priprema uz pažnju, kreativnost i poštovanje sastojaka.",three:"Trenuci koji znače.",threep:"Atmosfera stvorena za dobre razgovore, društvo i lepe uspomene."},
-menu:{kicker:"PONEŠTO ZA SVAKOGA",title:"Meni.",desc:"Od laganih zalogaja do naših specijaliteta, svaki ukus ima svoju priču.",all:"SVE",starters:"PREDJELA",mains:"GLAVNA JELA",desserts:"DESERTI",note:"* Stavke i cene su ilustrativni primeri.",currency:"CENE U EUR",items:[
-["Klasična brusketa","Tostirani hleb, paradajz, bosiljak i maslinovo ulje.","starter","€6"],
-["Burata i paradajz","Kremasta burata, sezonski paradajz i pesto.","starter","€9"],
-["Mediteranska salata","Sveže povrće, masline i feta sir.","starter","€8"],
-["Škampi sa belim lukom","Škampi, beli luk, limun i peršun.","starter","€12"],
-["Pasta sa tartufima","Sveža pasta sa kremom od tartufa i parmezanom.","main","€16"],
-["Pečeni losos","Losos, sezonsko povrće i sos od limuna.","main","€19"],
-["Rižoto sa pečurkama","Kremasti pirinač sa pečurkama i parmezanom.","main","€15"],
-["Kućni biftek","Pečeni biftek sa krompirom i posebnim sosom.","main","€23"],
-["Tiramisu","Maskarpone, kafa i kakao.","dessert","€7"],
-["Čizkejk","Kremasti čizkejk sa svežim voćem.","dessert","€7"],
-["Pana kota","Italijanski desert od vanile sa šumskim voćem.","dessert","€6"],
-["Čokoladna torta","Bogata torta od tamne čokolade.","dessert","€7"]
-]},
-experience:{kicker:"VIŠE OD VEČERE",title:"Ostanite zbog<br><em>doživljaja.</em>",desc:"Posebna večera, važan sastanak ili jednostavno veče bez posebnog razloga. Casa Oliva je pravo mesto za uživanje.",button:"REZERVIŠITE STO"},
-gallery:{kicker:"ZAVIRITE U NAŠ SVET",title:"Atmosfera.",desc:"Mali detalji, prelepa jela i atmosfera koja svaku posetu čini posebnom."},
-reservation:{kicker:"VAŠ STO VAS ČEKA",title:"Učinimo<br><em>to posebnim.</em>",desc:"Isplanirajte posetu, a ostalo prepustite nama. Radujemo se vašem dolasku.",addresslabel:"ADRESA",address:"Priština, Kosovo",hourslabel:"RADNO VREME",hours:"Ponedeljak – Nedelja · 10:00 – 23:00",phoneLabel:"TELEFON"},
-form:{title:"Rezervišite sto.",desc:"Recite nam detalje vaše posete.",name:"IME I PREZIME",phone:"BROJ TELEFONA",date:"DATUM",time:"VREME",choose:"Izaberite vreme",guests:"BROJ GOSTIJU",message:"POSEBNI ZAHTEVI",placeholder:"Imate li posebne zahteve?",submit:"POŠALJITE ZAHTEV",demo:"Ovo je demonstracioni formular. Prava rezervacija nije poslata."},
-demo:{notice:"Ova stranica je demonstracija ZenTR Studio. Sadržaj, cene i podaci su ilustrativni. Svaki pravi biznis dobija poseban dizajn."},
-footer:{desc:"Autentični ukusi, posebna atmosfera i trenuci za pamćenje.",explore:"ISTRAŽITE",visit:"PRONAĐITE NAS",rights:"Sva prava zadržana."}
-},
-ru:{
-nav:{story:"НАША ИСТОРИЯ",menu:"МЕНЮ",gallery:"ГАЛЕРЕЯ",contact:"КОНТАКТЫ",book:"ЗАБРОНИРОВАТЬ СТОЛ ↗"},
-hero:{label:"СОВРЕМЕННАЯ СРЕДИЗЕМНОМОРСКАЯ КУХНЯ",title:"Вкус чего-то<br><em>особенного</em><br>и прекрасного.",desc:"Путешествие по Средиземноморью через аутентичные вкусы, свежие ингредиенты и моменты, которыми хочется делиться.",button:"СМОТРЕТЬ МЕНЮ",link:"УЗНАТЬ НАШУ ИСТОРИЮ",stat1:"СВЕЖЕЕ КАЖДЫЙ ДЕНЬ",stat2:"ПРИГОТОВЛЕНО С ЗАБОТОЙ",stat3:"СЕЗОННЫЕ ПРОДУКТЫ",scroll:"ЛИСТАЙТЕ НИЖЕ ↓"},
-story:{kicker:"ИСТОРИЯ ЗА ВКУСОМ",title:"Не просто еда.<br><em>Ощущение.</em>",p1:"Casa Oliva вдохновлена средиземноморским образом жизни: вкусной едой, близкими людьми и временем, чтобы наслаждаться моментом.",p2:"Мы видим каждое блюдо как сочетание тщательно отобранных ингредиентов, творчества и любви к гастрономии.",link:"НАША ФИЛОСОФИЯ"},
-values:{one:"Свежесть от природы.",onep:"Тщательно отобранные ингредиенты и сезонные продукты с аутентичным вкусом.",two:"Приготовлено с душой.",twop:"Каждый рецепт создаётся с вниманием, творчеством и уважением к ингредиентам.",three:"Моменты, которые важны.",threep:"Атмосфера для приятных бесед, хорошей компании и красивых воспоминаний."},
-menu:{kicker:"ЧТО-ТО ДЛЯ КАЖДОГО",title:"Меню.",desc:"От лёгких закусок до фирменных блюд — у каждого вкуса своя история.",all:"ВСЁ",starters:"ЗАКУСКИ",mains:"ОСНОВНЫЕ БЛЮДА",desserts:"ДЕСЕРТЫ",note:"* Блюда и цены указаны в качестве примера.",currency:"ЦЕНЫ В EUR",items:[
-["Классическая брускетта","Поджаренный хлеб, помидоры, базилик и оливковое масло.","starter","€6"],
-["Буррата с томатами","Нежная буррата, сезонные томаты и песто.","starter","€9"],
-["Средиземноморский салат","Свежие овощи, оливки и сыр фета.","starter","€8"],
-["Креветки с чесноком","Креветки, чеснок, лимон и петрушка.","starter","€12"],
-["Паста с трюфелем","Свежая паста с трюфельным кремом и пармезаном.","main","€16"],
-["Запечённый лосось","Лосось, сезонные овощи и лимонный соус.","main","€19"],
-["Ризотто с грибами","Кремовый рис с грибами и пармезаном.","main","€15"],
-["Фирменный стейк","Стейк на гриле с картофелем и фирменным соусом.","main","€23"],
-["Тирамису","Маскарпоне, кофе и какао.","dessert","€7"],
-["Чизкейк","Нежный чизкейк со свежими фруктами.","dessert","€7"],
-["Панна-котта","Итальянский ванильный десерт с лесными ягодами.","dessert","€6"],
-["Шоколадный торт","Насыщенный десерт из тёмного шоколада.","dessert","€7"]
-]},
-experience:{kicker:"БОЛЬШЕ, ЧЕМ УЖИН",title:"Останьтесь ради<br><em>впечатлений.</em>",desc:"Особенный ужин, важная встреча или просто приятный вечер без повода. Casa Oliva — место, где можно наслаждаться моментом.",button:"ЗАБРОНИРОВАТЬ"},
-gallery:{kicker:"ЗАГЛЯНИТЕ В НАШ МИР",title:"Атмосфера.",desc:"Маленькие детали, красивые блюда и атмосфера, которая делает каждый визит особенным."},
-reservation:{kicker:"ВАШ СТОЛИК ВАС ЖДЁТ",title:"Сделаем этот<br><em>вечер особенным.</em>",desc:"Запланируйте визит, а остальное оставьте нам. Будем рады видеть вас в Casa Oliva.",addresslabel:"АДРЕС",address:"Приштина, Косово",hourslabel:"ЧАСЫ РАБОТЫ",hours:"Понедельник – Воскресенье · 10:00 – 23:00",phoneLabel:"ТЕЛЕФОН"},
-form:{title:"Забронируйте столик.",desc:"Расскажите нам о деталях вашего визита.",name:"ИМЯ И ФАМИЛИЯ",phone:"НОМЕР ТЕЛЕФОНА",date:"ДАТА",time:"ВРЕМЯ",choose:"Выберите время",guests:"КОЛИЧЕСТВО ГОСТЕЙ",message:"ПОЖЕЛАНИЯ",placeholder:"Есть особые пожелания?",submit:"ОТПРАВИТЬ ЗАПРОС",demo:"Это демонстрационная форма. Реальное бронирование не отправлено."},
-demo:{notice:"Эта страница — демонстрация ZenTR Studio. Содержание, цены и данные приведены для примера. Для каждого бизнеса создаётся индивидуальный дизайн."},
-footer:{desc:"Аутентичные вкусы, особенная атмосфера и незабываемые моменты.",explore:"РАЗДЕЛЫ",visit:"НАЙДИТЕ НАС",rights:"Все права защищены."}
+
+async function loadDemoTranslations(page) {
+  const languages = ["sq", "en", "tr", "sr", "ru"];
+
+  const entries = await Promise.all(
+    languages.map(async lang => {
+      const response = await fetch(
+        new URL("locales/" + lang + ".json", document.baseURI)
+      );
+
+      if (!response.ok) {
+        throw new Error("Dil dosyası yüklenemedi: " + lang);
+      }
+
+      const data = await response.json();
+      const dictionary = data.demoPages && data.demoPages[page];
+
+      if (!dictionary) {
+        throw new Error("Demo çevirisi bulunamadı: " + page + "/" + lang);
+      }
+
+      return [lang, dictionary];
+    })
+  );
+
+  return Object.fromEntries(entries);
 }
-};
+
+const translations = await loadDemoTranslations("restaurant");;
 
 const photos=[
 "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=450&q=75",

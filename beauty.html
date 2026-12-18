@@ -662,161 +662,38 @@ function safeStorageSet(key, value) {
   }
 }
 
-(() => {
+(async () => {
 "use strict";
 
-const translations = {
-sq:{
-announcement:"Një qasje më e menduar ndaj bukurisë dhe kujdesit.",
-home:"Ballina",about:"Filozofia",services:"Shërbimet",experience:"Përvoja",contact:"Kontakti",book:"Rezervo vizitën",
-heroEyebrow:"Beauty, thoughtfully redefined",
-heroTitle:'Bukuria është <em>një formë</em> e kujdesit për veten.',
-heroText:"Një hapësirë moderne ku estetika takohet me kujdesin profesional. Përvoja jonë ndërtohet rreth teje, nevojave të tua dhe detajeve që bëjnë diferencën.",
-heroButton:"Planifiko vizitën",heroMore:"Eksploro AURA",heroCaption:"Një përvojë e krijuar për ty, jo për turmën.",
-introEyebrow:"Mënyra jonë e të menduarit",
-introTitle:'Jo thjesht bukuri.<br><em>Një ndjesi tjetër.</em>',
-introText:"AURA është konceptuar si një beauty atelier bashkëkohor. Një vend ku kujdesi personal nuk trajtohet si rutinë, por si një përvojë e menduar me vëmendje. Ne besojmë në rezultate të rafinuara, komunikim të sinqertë dhe trajtime të përshtatura për secilin person.",
-introButton:"Zbulo përvojën",metaOne:"Qasje personale",metaTwo:"Kujdes profesional",metaThree:"Vëmendje në detaje",
-serviceEyebrow:"Universi AURA",serviceTitle:'Shërbime me <em>karakter.</em>',
-serviceIntro:"Nga kujdesi i lëkurës te detajet e fundit të pamjes, çdo shërbim ka një qëllim: të të bëjë të ndihesh versioni yt më i mirë.",
-s1:"Skin Atelier",s1d:"Trajtime të fytyrës dhe kujdes i përshtatur për lëkurën.",s2:"Make-up Studio",s2d:"Pamje të kuruara për raste të veçanta dhe momente të përditshme.",s3:"Nail Design",s3d:"Manikyr, kujdes dhe dizajne me vëmendje ndaj formës dhe detajeve.",s4:"Hair Rituals",s4d:"Stilizim dhe kujdes për flokë me një qasje moderne.",s5:"Body Experience",s5d:"Trajtime relaksuese dhe kujdes estetik për trupin.",s6:"Personal Consultation",s6d:"Konsultim individual për të gjetur trajtimin e duhur.",
-discover:"Zbulo shërbimin",
-manifestoEyebrow:"AURA point of view",
-manifestoTitle:'Nuk ka një standard të vetëm për <em>bukurinë.</em>',
-manifestoText:"Çdo person ka nevoja, shije dhe mënyra të ndryshme për t'u ndier mirë. Prandaj nuk ndjekim një formulë të vetme. Fillojmë duke të dëgjuar.",
-manifestoButton:"Fillo bisedën",
-processEyebrow:"Si funksionon",processTitle:'Një proces i thjeshtë.<br><em>Një kujdes më personal.</em>',
-p1:"Dëgjojmë",p1d:"Fillojmë me nevojat, preferencat dhe pritshmëritë e tua.",p2:"Kuptojmë",p2d:"Vlerësojmë se cili trajtim i përshtatet më mirë kërkesës tënde.",p3:"Kujdesemi",p3d:"Përqendrohemi te cilësia dhe çdo detaj i përvojës.",p4:"Vazhdojmë",p4d:"Ndajmë këshilla të dobishme për kujdesin tënd të mëtejshëm.",
-galleryEyebrow:"AURA atmosphere",galleryTitle:'Detaje që krijojnë <em>përvojën.</em>',
-bookingEyebrow:"Le të takohemi",bookingTitle:'Momenti yt fillon <em>këtu.</em>',
-bookingText:"Na dërgo një kërkesë për vizitë. Do të mund të diskutojmë shërbimin, kohën dhe detajet që kanë rëndësi për ty.",
-addressLabel:"Vendndodhja",address:"Prishtinë, Kosovë",hoursLabel:"Orari",hours:"E hënë – E shtunë · 09:00–19:00",phoneLabel:"Telefon",
-formTitle:"Kërko një vizitë",nameLabel:"Emri dhe mbiemri",phoneField:"Numri i telefonit",serviceField:"Shërbimi",choose:"Zgjidh shërbimin",dateLabel:"Data e preferuar",messageLabel:"Mesazhi (opsionale)",submit:"Dërgo kërkesën",
-formNote:"Ky formular është demonstrues dhe nuk dërgon të dhëna.",formSuccess:"Kërkesa demonstrative u plotësua. Në një faqe reale, të dhënat do t'i dërgoheshin biznesit për konfirmim.",formError:"Ju lutemi plotësoni fushat e detyrueshme.",
-footerAbout:"Një beauty atelier bashkëkohor për kujdesin, estetikën dhe mirëqenien tënde.",footerExplore:"Eksploro",footerServices:"Shërbimet",footerVisit:"Na vizito",copyright:"Të gjitha të drejtat e rezervuara.",madeBy:"Dizajnuar dhe zhvilluar nga",
-demoNote:"<strong>DEMO WEBSITE</strong> — Ky është një projekt demonstrues i ZenTR Studio. Çdo biznes real merr një faqe unike, të projektuar nga zero sipas identitetit dhe nevojave të tij."
-},
-en:{
-announcement:"A more considered approach to beauty and self-care.",
-home:"Home",about:"Philosophy",services:"Services",experience:"Experience",contact:"Contact",book:"Book a visit",
-heroEyebrow:"Beauty, thoughtfully redefined",
-heroTitle:'Beauty is <em>a form</em> of caring for yourself.',
-heroText:"A contemporary space where aesthetics meet professional care. Our experience is built around you, your needs and the details that make the difference.",
-heroButton:"Plan your visit",heroMore:"Explore AURA",heroCaption:"An experience designed for you, not the crowd.",
-introEyebrow:"The way we think",
-introTitle:'More than beauty.<br><em>A different feeling.</em>',
-introText:"AURA is envisioned as a contemporary beauty atelier. A place where personal care is not treated as routine, but as an experience shaped with intention. We believe in refined results, honest communication and treatments tailored to each individual.",
-introButton:"Discover the experience",metaOne:"Personal approach",metaTwo:"Professional care",metaThree:"Attention to detail",
-serviceEyebrow:"The AURA universe",serviceTitle:'Services with <em>character.</em>',
-serviceIntro:"From skincare to the finishing touches, every service has one purpose: helping you feel like your best self.",
-s1:"Skin Atelier",s1d:"Facial treatments and skincare tailored to your needs.",s2:"Make-up Studio",s2d:"Considered looks for special occasions and everyday moments.",s3:"Nail Design",s3d:"Manicures, care and designs focused on shape and detail.",s4:"Hair Rituals",s4d:"Modern hair styling and care.",s5:"Body Experience",s5d:"Relaxing treatments and aesthetic body care.",s6:"Personal Consultation",s6d:"One-to-one guidance to find the right treatment.",
-discover:"Discover service",
-manifestoEyebrow:"AURA point of view",
-manifestoTitle:'There is no single standard for <em>beauty.</em>',
-manifestoText:"Every person has different needs, tastes and ways of feeling their best. That is why we do not follow a single formula. We start by listening to you.",
-manifestoButton:"Start a conversation",
-processEyebrow:"How it works",processTitle:'A simple process.<br><em>A more personal kind of care.</em>',
-p1:"We listen",p1d:"We begin with your needs, preferences and expectations.",p2:"We understand",p2d:"We consider which treatment best suits your request.",p3:"We care",p3d:"We focus on quality and every detail of your experience.",p4:"We continue",p4d:"We share useful guidance for your ongoing care.",
-galleryEyebrow:"AURA atmosphere",galleryTitle:'Details that shape <em>the experience.</em>',
-bookingEyebrow:"Let's meet",bookingTitle:'Your moment begins <em>here.</em>',
-bookingText:"Send us a visit request. We can discuss the service, timing and details that matter to you.",
-addressLabel:"Location",address:"Prishtina, Kosovo",hoursLabel:"Opening hours",hours:"Monday – Saturday · 09:00–19:00",phoneLabel:"Phone",
-formTitle:"Request a visit",nameLabel:"Full name",phoneField:"Phone number",serviceField:"Service",choose:"Choose a service",dateLabel:"Preferred date",messageLabel:"Message (optional)",submit:"Send request",
-formNote:"This is a demo form and does not send information.",formSuccess:"Demo request completed. On a live website, your details would be sent to the business for confirmation.",formError:"Please complete all required fields.",
-footerAbout:"A contemporary beauty atelier for care, aesthetics and wellbeing.",footerExplore:"Explore",footerServices:"Services",footerVisit:"Visit us",copyright:"All rights reserved.",madeBy:"Designed and developed by",
-demoNote:"<strong>DEMO WEBSITE</strong> — This is a showcase project by ZenTR Studio. Every real business receives a unique website designed from scratch around its identity and needs."
-},
-tr:{
-announcement:"Güzellik ve kişisel bakıma daha özenli bir yaklaşım.",
-home:"Ana Sayfa",about:"Felsefemiz",services:"Hizmetler",experience:"Deneyim",contact:"İletişim",book:"Ziyaretini ayırt",
-heroEyebrow:"Güzellik, yeniden tanımlanıyor",
-heroTitle:'Güzellik, <em>kendine</em> gösterdiğin özenin bir parçası.',
-heroText:"Estetiğin profesyonel bakımla buluştuğu çağdaş bir alan. Deneyimimiz senin, ihtiyaçların ve fark yaratan ayrıntıların etrafında şekilleniyor.",
-heroButton:"Ziyaretini planla",heroMore:"AURA'yı keşfet",heroCaption:"Kalabalıklar için değil, senin için tasarlanmış bir deneyim.",
-introEyebrow:"Bakış açımız",
-introTitle:'Güzellikten fazlası.<br><em>Farklı bir his.</em>',
-introText:"AURA, çağdaş bir beauty atelier olarak tasarlandı. Kişisel bakımın sıradan bir rutin değil, özenle düşünülmüş bir deneyim olduğu bir yer. Rafine sonuçlara, dürüst iletişime ve kişiye özel uygulamalara inanıyoruz.",
-introButton:"Deneyimi keşfet",metaOne:"Kişisel yaklaşım",metaTwo:"Profesyonel bakım",metaThree:"Detaylara özen",
-serviceEyebrow:"AURA dünyası",serviceTitle:'Karakter sahibi <em>hizmetler.</em>',
-serviceIntro:"Cilt bakımından son dokunuşlara kadar her hizmetin tek bir amacı var: kendinin en iyi halini hissetmen.",
-s1:"Cilt Atölyesi",s1d:"İhtiyaçlarına göre uyarlanan yüz ve cilt bakımları.",s2:"Makyaj Stüdyosu",s2d:"Özel günler ve günlük yaşam için özenli görünümler.",s3:"Tırnak Tasarımı",s3d:"Form ve ayrıntılara odaklanan manikür ve tırnak bakımı.",s4:"Saç Ritüelleri",s4d:"Modern saç şekillendirme ve bakım.",s5:"Vücut Deneyimi",s5d:"Rahatlatıcı uygulamalar ve estetik vücut bakımı.",s6:"Kişisel Danışmanlık",s6d:"Sana uygun uygulamayı bulmak için bireysel danışmanlık.",
-discover:"Hizmeti keşfet",
-manifestoEyebrow:"AURA bakış açısı",
-manifestoTitle:'Güzellik için tek bir standart <em>yoktur.</em>',
-manifestoText:"Herkesin ihtiyaçları, zevkleri ve kendini iyi hissetme biçimi farklıdır. Bu yüzden tek bir formülü takip etmiyoruz. Önce seni dinliyoruz.",
-manifestoButton:"Sohbete başla",
-processEyebrow:"Nasıl çalışıyoruz",processTitle:'Basit bir süreç.<br><em>Daha kişisel bir bakım.</em>',
-p1:"Dinliyoruz",p1d:"İhtiyaçların, tercihlerin ve beklentilerinle başlıyoruz.",p2:"Anlıyoruz",p2d:"Talebine en uygun uygulamayı değerlendiriyoruz.",p3:"Özen gösteriyoruz",p3d:"Kaliteye ve deneyiminin her ayrıntısına odaklanıyoruz.",p4:"Devam ediyoruz",p4d:"Bakımının devamı için faydalı öneriler paylaşıyoruz.",
-galleryEyebrow:"AURA atmosferi",galleryTitle:'Deneyimi oluşturan <em>ayrıntılar.</em>',
-bookingEyebrow:"Tanışalım",bookingTitle:'Senin anın <em>burada başlıyor.</em>',
-bookingText:"Bize bir ziyaret talebi gönder. Hizmeti, zamanı ve senin için önemli olan ayrıntıları birlikte konuşalım.",
-addressLabel:"Konum",address:"Priştine, Kosova",hoursLabel:"Çalışma saatleri",hours:"Pazartesi – Cumartesi · 09:00–19:00",phoneLabel:"Telefon",
-formTitle:"Ziyaret talebi",nameLabel:"Ad soyad",phoneField:"Telefon numarası",serviceField:"Hizmet",choose:"Hizmet seç",dateLabel:"Tercih edilen tarih",messageLabel:"Mesaj (isteğe bağlı)",submit:"Talep gönder",
-formNote:"Bu demo formu bilgi göndermez.",formSuccess:"Demo talebi tamamlandı. Gerçek bir sitede bilgiler işletmeye onay için iletilirdi.",formError:"Lütfen zorunlu alanları doldur.",
-footerAbout:"Bakım, estetik ve iyi hissetmek için çağdaş bir beauty atelier.",footerExplore:"Keşfet",footerServices:"Hizmetler",footerVisit:"Bizi ziyaret et",copyright:"Tüm hakları saklıdır.",madeBy:"Tasarım ve geliştirme:",
-demoNote:"<strong>DEMO WEBSITE</strong> — Bu, ZenTR Studio için hazırlanmış bir vitrin projesidir. Gerçek işletmelerin web siteleri kendi kimlik ve ihtiyaçlarına göre sıfırdan tasarlanır."
-},
-sr:{
-announcement:"Promišljeniji pristup lepoti i nezi sebe.",
-home:"Početna",about:"Filozofija",services:"Usluge",experience:"Iskustvo",contact:"Kontakt",book:"Zakažite posetu",
-heroEyebrow:"Lepota, promišljeno redefinisana",
-heroTitle:'Lepota je <em>način</em> da brineš o sebi.',
-heroText:"Savremen prostor u kojem se estetika susreće sa profesionalnom negom. Naše iskustvo oblikovano je oko tebe, tvojih potreba i detalja koji prave razliku.",
-heroButton:"Isplaniraj posetu",heroMore:"Istraži AURA",heroCaption:"Iskustvo osmišljeno za tebe, a ne za masu.",
-introEyebrow:"Naš način razmišljanja",
-introTitle:'Više od lepote.<br><em>Drugačiji osećaj.</em>',
-introText:"AURA je zamišljena kao savremeni beauty atelier. Mesto gde lična nega nije rutina, već pažljivo osmišljeno iskustvo. Verujemo u prefinjene rezultate, iskrenu komunikaciju i tretmane prilagođene svakoj osobi.",
-introButton:"Otkrij iskustvo",metaOne:"Lični pristup",metaTwo:"Profesionalna nega",metaThree:"Pažnja prema detaljima",
-serviceEyebrow:"AURA svet",serviceTitle:'Usluge sa <em>karakterom.</em>',
-serviceIntro:"Od nege kože do završnih detalja izgleda, svaka usluga ima jedan cilj: da se osećaš kao najbolja verzija sebe.",
-s1:"Skin Atelier",s1d:"Tretmani lica i nega prilagođena potrebama tvoje kože.",s2:"Make-up Studio",s2d:"Pažljivo osmišljeni izgledi za posebne prilike i svaki dan.",s3:"Nail Design",s3d:"Manikir, nega i dizajn sa pažnjom prema obliku i detaljima.",s4:"Hair Rituals",s4d:"Savremeno oblikovanje i nega kose.",s5:"Body Experience",s5d:"Opuštajući tretmani i estetska nega tela.",s6:"Personal Consultation",s6d:"Individualno savetovanje za pronalaženje odgovarajućeg tretmana.",
-discover:"Otkrij uslugu",
-manifestoEyebrow:"AURA pogled na svet",
-manifestoTitle:'Ne postoji samo jedan standard za <em>lepotu.</em>',
-manifestoText:"Svaka osoba ima različite potrebe, ukuse i načine da se oseća dobro. Zato ne pratimo jednu formulu. Počinjemo tako što te slušamo.",
-manifestoButton:"Započni razgovor",
-processEyebrow:"Kako funkcioniše",processTitle:'Jednostavan proces.<br><em>Ličnija nega.</em>',
-p1:"Slušamo",p1d:"Počinjemo od tvojih potreba, želja i očekivanja.",p2:"Razumemo",p2d:"Razmatramo koji tretman najbolje odgovara tvom zahtevu.",p3:"Brinemo",p3d:"Fokusiramo se na kvalitet i svaki detalj iskustva.",p4:"Nastavljamo",p4d:"Delimo korisne savete za dalju negu.",
-galleryEyebrow:"AURA atmosfera",galleryTitle:'Detalji koji oblikuju <em>iskustvo.</em>',
-bookingEyebrow:"Upoznajmo se",bookingTitle:'Tvoj trenutak počinje <em>ovde.</em>',
-bookingText:"Pošalji nam zahtev za posetu. Možemo razgovarati o usluzi, terminu i detaljima koji su ti važni.",
-addressLabel:"Lokacija",address:"Priština, Kosovo",hoursLabel:"Radno vreme",hours:"Ponedeljak – subota · 09:00–19:00",phoneLabel:"Telefon",
-formTitle:"Zahtev za posetu",nameLabel:"Ime i prezime",phoneField:"Broj telefona",serviceField:"Usluga",choose:"Izaberi uslugu",dateLabel:"Željeni datum",messageLabel:"Poruka (opciono)",submit:"Pošalji zahtev",
-formNote:"Ovaj demo formular ne šalje podatke.",formSuccess:"Demo zahtev je popunjen. Na pravom sajtu podaci bi bili poslati poslovanju radi potvrde.",formError:"Molimo popuni sva obavezna polja.",
-footerAbout:"Savremeni beauty atelier za negu, estetiku i dobrobit.",footerExplore:"Istraži",footerServices:"Usluge",footerVisit:"Poseti nas",copyright:"Sva prava zadržana.",madeBy:"Dizajn i razvoj:",
-demoNote:"<strong>DEMO WEBSITE</strong> — Ovo je demonstracioni projekat ZenTR Studio. Svako stvarno poslovanje dobija jedinstven sajt dizajniran od nule prema svom identitetu i potrebama."
-},
-ru:{
-announcement:"Более продуманный подход к красоте и уходу за собой.",
-home:"Главная",about:"Философия",services:"Услуги",experience:"Опыт",contact:"Контакты",book:"Записаться",
-heroEyebrow:"Красота, переосмысленная с заботой",
-heroTitle:'Красота — <em>это способ</em> заботиться о себе.',
-heroText:"Современное пространство, где эстетика встречается с профессиональным уходом. Наш подход строится вокруг тебя, твоих потребностей и деталей, которые имеют значение.",
-heroButton:"Запланировать визит",heroMore:"Открой AURA",heroCaption:"Опыт, созданный для тебя, а не для всех.",
-introEyebrow:"Наш подход",
-introTitle:'Больше, чем красота.<br><em>Другое ощущение.</em>',
-introText:"AURA задумана как современный beauty atelier. Место, где личный уход — не обычная рутина, а продуманный опыт. Мы верим в изысканный результат, честное общение и процедуры, адаптированные под каждого человека.",
-introButton:"Открой опыт",metaOne:"Личный подход",metaTwo:"Профессиональный уход",metaThree:"Внимание к деталям",
-serviceEyebrow:"Мир AURA",serviceTitle:'Услуги с <em>характером.</em>',
-serviceIntro:"От ухода за кожей до последних штрихов образа — каждая услуга помогает тебе почувствовать себя лучшей версией себя.",
-s1:"Skin Atelier",s1d:"Процедуры для лица и уход с учётом потребностей кожи.",s2:"Make-up Studio",s2d:"Продуманные образы для особых событий и повседневной жизни.",s3:"Nail Design",s3d:"Маникюр, уход и дизайн с вниманием к форме и деталям.",s4:"Hair Rituals",s4d:"Современная укладка и уход за волосами.",s5:"Body Experience",s5d:"Расслабляющие процедуры и эстетический уход за телом.",s6:"Personal Consultation",s6d:"Индивидуальная консультация для выбора подходящей процедуры.",
-discover:"Подробнее",
-manifestoEyebrow:"Взгляд AURA",
-manifestoTitle:'Не существует единого стандарта <em>красоты.</em>',
-manifestoText:"У каждого человека свои потребности, вкусы и способы чувствовать себя хорошо. Поэтому мы не следуем одной формуле. Сначала мы слушаем тебя.",
-manifestoButton:"Начать разговор",
-processEyebrow:"Как это работает",processTitle:'Простой процесс.<br><em>Более личный уход.</em>',
-p1:"Слушаем",p1d:"Начинаем с твоих потребностей, предпочтений и ожиданий.",p2:"Понимаем",p2d:"Определяем, какая процедура лучше всего подходит под твой запрос.",p3:"Заботимся",p3d:"Уделяем внимание качеству и каждой детали опыта.",p4:"Продолжаем",p4d:"Делимся полезными рекомендациями для дальнейшего ухода.",
-galleryEyebrow:"Атмосфера AURA",galleryTitle:'Детали, создающие <em>впечатление.</em>',
-bookingEyebrow:"Давай познакомимся",bookingTitle:'Твой момент начинается <em>здесь.</em>',
-bookingText:"Отправь запрос на визит. Мы обсудим услугу, время и детали, которые важны именно тебе.",
-addressLabel:"Адрес",address:"Приштина, Косово",hoursLabel:"Часы работы",hours:"Понедельник – суббота · 09:00–19:00",phoneLabel:"Телефон",
-formTitle:"Запросить визит",nameLabel:"Имя и фамилия",phoneField:"Номер телефона",serviceField:"Услуга",choose:"Выбери услугу",dateLabel:"Желаемая дата",messageLabel:"Сообщение (необязательно)",submit:"Отправить запрос",
-formNote:"Эта демонстрационная форма не отправляет данные.",formSuccess:"Демонстрационный запрос заполнен. На настоящем сайте данные отправлялись бы компании для подтверждения.",formError:"Пожалуйста, заполни все обязательные поля.",
-footerAbout:"Современный beauty atelier для ухода, эстетики и хорошего самочувствия.",footerExplore:"Разделы",footerServices:"Услуги",footerVisit:"Наш адрес",copyright:"Все права защищены.",madeBy:"Дизайн и разработка:",
-demoNote:"<strong>DEMO WEBSITE</strong> — Это демонстрационный проект ZenTR Studio. Для каждого реального бизнеса создаётся уникальный сайт с нуля с учётом его индивидуальности и потребностей."
+
+async function loadDemoTranslations(page) {
+  const languages = ["sq", "en", "tr", "sr", "ru"];
+
+  const entries = await Promise.all(
+    languages.map(async lang => {
+      const response = await fetch(
+        new URL("locales/" + lang + ".json", document.baseURI)
+      );
+
+      if (!response.ok) {
+        throw new Error("Dil dosyası yüklenemedi: " + lang);
+      }
+
+      const data = await response.json();
+      const dictionary = data.demoPages && data.demoPages[page];
+
+      if (!dictionary) {
+        throw new Error("Demo çevirisi bulunamadı: " + page + "/" + lang);
+      }
+
+      return [lang, dictionary];
+    })
+  );
+
+  return Object.fromEntries(entries);
 }
-};
+
+const translations = await loadDemoTranslations("beauty");;
 
 const languageSelect=document.getElementById("language");
 const nav=document.getElementById("navLinks");

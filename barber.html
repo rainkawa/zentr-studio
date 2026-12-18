@@ -997,6 +997,8 @@
 </footer>
 
   <script>
+(async () => {
+
 function safeTranslatedFragment(source) {
   const parser = new DOMParser();
   const parsed = parser.parseFromString(String(source), "text/html");
@@ -1049,108 +1051,35 @@ function safeStorageSet(key, value) {
   }
 }
 
-    const translations = {
-      sq: {
-        "nav.about":"Rreth nesh","nav.services":"Shërbimet","nav.team":"Ekipi","nav.gallery":"Galeria","nav.contact":"Kontakt","nav.book":"Rezervo termin ↗",
-        "hero.kicker":"ARTI I KUJDESIT PERSONAL","hero.title":"MË SHUMË SE<br>NJË <em>PRERJE.</em>","hero.copy":"Një hapësirë ku stili, karakteri dhe mjeshtëria takohen. Përjetoni një standard të ri të kujdesit personal.","hero.cta":"Rezervo përvojën","hero.discover":"Zbulo shërbimet","hero.location":"PRISHTINË · KOSOVË","hero.scroll":"ZBRIT POSHTË ↓",
-        "demo.label":"DEMO WEBSITE","demo.text":"Ky është një projekt demonstrues i ZenTR. Çdo biznes përfiton një dizajn unik, të krijuar posaçërisht për identitetin e tij.",
-        "strip.one":"PRECIZION NË ÇDO DETAJ","strip.two":"STIL QË TË PËRKET","strip.three":"PËRVOJË PREMIUM",
-        "about.kicker":"FILOZOFIA JONË","about.title":"DETAILI BËN<br><em>DALLIMIN.</em>","about.p1":"Ne besojmë se një prerje e mirë nuk është thjesht një shërbim. Është një kombinim i teknikës, vëmendjes dhe kuptimit të stilit personal.","about.p2":"Nga konsultimi i parë deri te detaji i fundit, çdo vizitë është menduar të jetë e veçantë. Pa nxitim. Pa kompromise.","about.stamp":"Krijuar<br>me<br>përkushtim.",
-        "services.kicker":"SHËRBIMET TONA","services.title":"KRIJUAR PËR<br><em>STILIN TËND.</em>","services.intro":"Shërbime të kuruara me kujdes, produkte cilësore dhe teknikë profesionale. Zgjidh përvojën që të përshtatet.",
-        "service.1":"Prerje klasike","service.1d":"Prerje e personalizuar me përfundim të pastër dhe preciz.","service.2":"Skin Fade","service.2d":"Kalime të sakta dhe detaje të punuara me mjeshtëri.","service.3":"Rregullim i mjekrës","service.3d":"Formësim, konture dhe kujdes i detajuar për mjekrën.","service.4":"Cut & Beard","service.4d":"Kombinimi ideal i prerjes dhe rregullimit të mjekrës.","service.5":"Larje & Stilim","service.5d":"Larje profesionale dhe stilim sipas preferencës.","service.6":"Përvoja Premium","service.6d":"Prerje, mjekër, peshqir i ngrohtë dhe trajtim relaksues.",
-        "time.20":"20 MIN","time.30":"30 MIN","time.40":"40 MIN","time.50":"50 MIN","time.70":"70 MIN",
-        "feature.kicker":"MË SHUMË SE NJË VIZITË","feature.title":"STILI YT.<br><em>NËNSHKRIMI YT.</em>","feature.copy":"Një atmosferë e qetë, një ekip që dëgjon dhe një rezultat që flet vetë. Kujdesi personal meriton vëmendje të veçantë.","feature.cta":"Gjej kohën tënde",
-        "team.kicker":"NJERËZIT PAS ARTIT","team.title":"DUAR TË AFTA.<br><em>STIL I VEÇANTË.</em>","team.intro":"Një ekip profesionistësh që kombinojnë përvojën, kreativitetin dhe vëmendjen ndaj detajeve.","team.role1":"Berber i avancuar · Specialist Fade","team.role2":"Master Berber · Prerje klasike","team.role3":"Stilist · Ekspert i mjekrës",
-        "gallery.kicker":"ATMOSFERA NOIR","gallery.title":"PUNA FLET<br><em>VETË.</em>","gallery.intro":"Çdo detaj ka rëndësi. Një hapësirë e menduar për rehati, stil dhe eksperiencë.",
-        "reviews.kicker":"FJALËT E KLIENTËVE","reviews.title":"BESIMI<br><em>FITOHET.</em>","reviews.caption":"VLERËSIM ILUSTRUES · DEMO","reviews.quote":"Vëmendje e jashtëzakonshme ndaj detajeve. Atmosferë e shkëlqyer dhe rezultat që tejkalon pritshmëritë. Një vend ku kthehem gjithmonë.","reviews.customer":"Klient i rregullt",
-        "booking.kicker":"KOHA JOTE, STILI YT","booking.title":"REZERVO<br><em>VIZITËN.</em>","booking.copy":"Zgjidh shërbimin dhe kohën që të përshtatet. Ekipi ynë është gati të të mirëpresë.","booking.days":"E hënë – E shtunë","booking.hours":"Orari i punës","booking.formtitle":"Kërkesë për termin",
-        "form.name":"Emri dhe mbiemri","form.phone":"Numri i telefonit","form.service":"Shërbimi","form.choose":"Zgjidh shërbimin","form.barber":"Berberi","form.any":"Nuk ka rëndësi","form.date":"Data e preferuar","form.time":"Ora e preferuar","form.chooseTime":"Zgjidh orën","form.submit":"Dërgo kërkesën","form.note":"Ky formular është demonstrues. Asnjë rezervim real nuk dërgohet ose ruhet.",
-        "contact.kicker":"NA GJENI","contact.title":"TA TAKOHEMI<br><em>TE NOIR.</em>","contact.intro":"Na vizito për një përvojë të kujdesit personal që e meriton.","contact.address":"Adresa","contact.phone":"Telefoni","contact.email":"Email","contact.social":"Instagram","contact.map":"PRISHTINË, KOSOVË","contact.mapdemo":"Vendndodhje demonstrimi",
-        "hours.weekdays":"E hënë – E premte","hours.saturday":"E shtunë","hours.sunday":"E diel","hours.closed":"Mbyllur",
-        "footer.copy":"Stil personal. Mjeshtëri profesionale. Përvojë që mbetet.","footer.rights":"Të gjitha të drejtat e rezervuara.","footer.powered":"Projekt demonstrues nga",
-        "alert.demo":"Ky është një formular demonstrues. Rezervimet reale nuk janë të aktivizuara në këtë faqe."
-      },
-      en: {
-        "nav.about":"About","nav.services":"Services","nav.team":"Our Team","nav.gallery":"Gallery","nav.contact":"Contact","nav.book":"Book an Appointment ↗",
-        "hero.kicker":"THE ART OF PERSONAL GROOMING","hero.title":"MORE THAN<br>A <em>HAIRCUT.</em>","hero.copy":"A space where style, character and craftsmanship meet. Experience a new standard of personal grooming.","hero.cta":"Book your experience","hero.discover":"Explore services","hero.location":"PRISHTINA · KOSOVO","hero.scroll":"SCROLL TO EXPLORE ↓",
-        "demo.label":"DEMO WEBSITE","demo.text":"This is a demonstration project by ZenTR. Every business receives a unique website, designed specifically around its own identity.",
-        "strip.one":"PRECISION IN EVERY DETAIL","strip.two":"STYLE THAT IS YOURS","strip.three":"A PREMIUM EXPERIENCE",
-        "about.kicker":"OUR PHILOSOPHY","about.title":"DETAIL MAKES<br><em>THE DIFFERENCE.</em>","about.p1":"We believe a great haircut is more than a service. It is a combination of technique, attention and an understanding of personal style.","about.p2":"From the first consultation to the final detail, every visit is designed to feel different. No rush. No compromises.","about.stamp":"Crafted<br>with<br>purpose.",
-        "services.kicker":"WHAT WE OFFER","services.title":"MADE FOR<br><em>YOUR STYLE.</em>","services.intro":"Thoughtfully curated services, quality products and professional technique. Choose the experience that suits you.",
-        "service.1":"Classic Haircut","service.1d":"A personalized haircut with a clean, precise finish.","service.2":"Skin Fade","service.2d":"Precise transitions and details finished with craftsmanship.","service.3":"Beard Trim","service.3d":"Shaping, outlining and detailed beard grooming.","service.4":"Cut & Beard","service.4d":"The ideal combination of a haircut and beard grooming.","service.5":"Wash & Style","service.5d":"Professional wash and styling tailored to your preference.","service.6":"Premium Experience","service.6d":"Haircut, beard, hot towel and a relaxing treatment.",
-        "time.20":"20 MIN","time.30":"30 MIN","time.40":"40 MIN","time.50":"50 MIN","time.70":"70 MIN",
-        "feature.kicker":"MORE THAN A VISIT","feature.title":"YOUR STYLE.<br><em>YOUR SIGNATURE.</em>","feature.copy":"A calm atmosphere, a team that listens and a result that speaks for itself. Personal grooming deserves special attention.","feature.cta":"Find your time",
-        "team.kicker":"THE PEOPLE BEHIND THE CRAFT","team.title":"SKILLED HANDS.<br><em>INDIVIDUAL STYLE.</em>","team.intro":"A team of professionals combining experience, creativity and attention to detail.","team.role1":"Senior Barber · Fade Specialist","team.role2":"Master Barber · Classic Cuts","team.role3":"Stylist · Beard Expert",
-        "gallery.kicker":"THE NOIR ATMOSPHERE","gallery.title":"LET THE WORK<br><em>SPEAK.</em>","gallery.intro":"Every detail matters. A space designed for comfort, style and experience.",
-        "reviews.kicker":"CLIENT WORDS","reviews.title":"TRUST IS<br><em>EARNED.</em>","reviews.caption":"ILLUSTRATIVE RATING · DEMO","reviews.quote":"Exceptional attention to detail. Great atmosphere and a result that exceeds expectations. A place I keep coming back to.","reviews.customer":"Regular customer",
-        "booking.kicker":"YOUR TIME, YOUR STYLE","booking.title":"BOOK YOUR<br><em>VISIT.</em>","booking.copy":"Choose the service and time that works for you. Our team is ready to welcome you.","booking.days":"Monday – Saturday","booking.hours":"Opening hours","booking.formtitle":"Appointment request",
-        "form.name":"Full name","form.phone":"Phone number","form.service":"Service","form.choose":"Choose a service","form.barber":"Barber","form.any":"No preference","form.date":"Preferred date","form.time":"Preferred time","form.chooseTime":"Choose a time","form.submit":"Send request","form.note":"This is a demonstration form. No real appointment is submitted or stored.",
-        "contact.kicker":"FIND US","contact.title":"MEET YOU<br><em>AT NOIR.</em>","contact.intro":"Visit us for the personal grooming experience you deserve.","contact.address":"Address","contact.phone":"Phone","contact.email":"Email","contact.social":"Instagram","contact.map":"PRISHTINA, KOSOVO","contact.mapdemo":"Demonstration location",
-        "hours.weekdays":"Monday – Friday","hours.saturday":"Saturday","hours.sunday":"Sunday","hours.closed":"Closed",
-        "footer.copy":"Personal style. Professional craftsmanship. An experience that lasts.","footer.rights":"All rights reserved.","footer.powered":"A demonstration project by",
-        "alert.demo":"This is a demonstration form. Real bookings are not enabled on this website."
-      },
-      tr: {
-        "nav.about":"Hakkımızda","nav.services":"Hizmetler","nav.team":"Ekibimiz","nav.gallery":"Galeri","nav.contact":"İletişim","nav.book":"Randevu Al ↗",
-        "hero.kicker":"KİŞİSEL BAKIMIN SANATI","hero.title":"BİR SAÇ<br>KESİMİNDEN <em>FAZLASI.</em>","hero.copy":"Stilin, karakterin ve ustalığın buluştuğu bir alan. Kişisel bakımda yeni bir standardı deneyimleyin.","hero.cta":"Deneyimini rezerve et","hero.discover":"Hizmetleri keşfet","hero.location":"PRIŞTİNE · KOSOVA","hero.scroll":"KEŞFETMEK İÇİN KAYDIR ↓",
-        "demo.label":"DEMO WEB SİTESİ","demo.text":"Bu, ZenTR tarafından hazırlanmış bir tanıtım projesidir. Her işletme kendi kimliğine özel, özgün bir web tasarımı alır.",
-        "strip.one":"HER DETAYDA HASSASİYET","strip.two":"SANA AİT BİR STİL","strip.three":"PREMIUM DENEYİM",
-        "about.kicker":"FELSEFEMİZ","about.title":"DETAYLAR<br><em>FARK YARATIR.</em>","about.p1":"İyi bir saç kesiminin yalnızca bir hizmet olmadığına inanıyoruz. Teknik, özen ve kişisel stili anlama becerisinin birleşimidir.","about.p2":"İlk görüşmeden son dokunuşa kadar her ziyaretin özel hissettirmesi için çalışıyoruz. Acele yok. Taviz yok.","about.stamp":"Özenle<br>ve<br>ustalıkla.",
-        "services.kicker":"HİZMETLERİMİZ","services.title":"SENİN<br><em>STİLİN İÇİN.</em>","services.intro":"Özenle hazırlanan hizmetler, kaliteli ürünler ve profesyonel teknik. Sana uygun deneyimi seç.",
-        "service.1":"Klasik Saç Kesimi","service.1d":"Temiz ve hassas bitişe sahip kişiye özel saç kesimi.","service.2":"Skin Fade","service.2d":"Ustalıkla tamamlanan hassas geçişler ve detaylar.","service.3":"Sakal Düzenleme","service.3d":"Sakal şekillendirme, kontur ve detaylı bakım.","service.4":"Saç & Sakal","service.4d":"Saç kesimi ve sakal bakımının ideal birleşimi.","service.5":"Yıkama & Şekillendirme","service.5d":"Tercihine göre profesyonel yıkama ve şekillendirme.","service.6":"Premium Deneyim","service.6d":"Saç kesimi, sakal, sıcak havlu ve rahatlatıcı bakım.",
-        "time.20":"20 DK","time.30":"30 DK","time.40":"40 DK","time.50":"50 DK","time.70":"70 DK",
-        "feature.kicker":"BİR ZİYARETTEN DAHA FAZLASI","feature.title":"SENİN STİLİN.<br><em>SENİN İMZAN.</em>","feature.copy":"Sakin bir atmosfer, seni dinleyen bir ekip ve kendini anlatan bir sonuç. Kişisel bakım özel ilgiyi hak eder.","feature.cta":"Kendine zaman ayır",
-        "team.kicker":"USTALIĞIN ARKASINDAKİ İSİMLER","team.title":"USTA ELLER.<br><em>ÖZGÜN STİL.</em>","team.intro":"Deneyimi, yaratıcılığı ve detaylara gösterilen özeni birleştiren profesyonel bir ekip.","team.role1":"Kıdemli Berber · Fade Uzmanı","team.role2":"Usta Berber · Klasik Kesimler","team.role3":"Stilist · Sakal Uzmanı",
-        "gallery.kicker":"NOIR ATMOSFERİ","gallery.title":"İŞİMİZ<br><em>KONUŞSUN.</em>","gallery.intro":"Her detay önemlidir. Konfor, stil ve deneyim için tasarlanmış bir alan.",
-        "reviews.kicker":"MÜŞTERİLERİMİZİN SÖZLERİ","reviews.title":"GÜVEN<br><em>KAZANILIR.</em>","reviews.caption":"TEMSİLİ DEĞERLENDİRME · DEMO","reviews.quote":"Detaylara olağanüstü özen gösteriliyor. Harika atmosfer ve beklentilerin üzerinde bir sonuç. Her zaman geri döndüğüm bir yer.","reviews.customer":"Düzenli müşteri",
-        "booking.kicker":"SENİN ZAMANIN, SENİN STİLİN","booking.title":"ZİYARETİNİ<br><em>REZERVE ET.</em>","booking.copy":"Sana uygun hizmeti ve zamanı seç. Ekibimiz seni ağırlamaya hazır.","booking.days":"Pazartesi – Cumartesi","booking.hours":"Çalışma saatleri","booking.formtitle":"Randevu talebi",
-        "form.name":"Ad soyad","form.phone":"Telefon numarası","form.service":"Hizmet","form.choose":"Hizmet seç","form.barber":"Berber","form.any":"Fark etmez","form.date":"Tercih edilen tarih","form.time":"Tercih edilen saat","form.chooseTime":"Saat seç","form.submit":"Talep gönder","form.note":"Bu form yalnızca demodur. Gerçek bir randevu gönderilmez veya kaydedilmez.",
-        "contact.kicker":"BİZİ BUL","contact.title":"NOIR'DA<br><em>BULUŞALIM.</em>","contact.intro":"Hak ettiğin kişisel bakım deneyimi için bizi ziyaret et.","contact.address":"Adres","contact.phone":"Telefon","contact.email":"E-posta","contact.social":"Instagram","contact.map":"PRIŞTİNE, KOSOVA","contact.mapdemo":"Demo konum",
-        "hours.weekdays":"Pazartesi – Cuma","hours.saturday":"Cumartesi","hours.sunday":"Pazar","hours.closed":"Kapalı",
-        "footer.copy":"Kişisel stil. Profesyonel ustalık. Kalıcı bir deneyim.","footer.rights":"Tüm hakları saklıdır.","footer.powered":"ZenTR tarafından hazırlanmış demo",
-        "alert.demo":"Bu bir demo formudur. Bu web sitesinde gerçek randevu sistemi etkin değildir."
-      },
-      sr: {
-        "nav.about":"O nama","nav.services":"Usluge","nav.team":"Naš tim","nav.gallery":"Galerija","nav.contact":"Kontakt","nav.book":"Zakažite termin ↗",
-        "hero.kicker":"UMETNOST LIČNE NEGE","hero.title":"VIŠE OD<br>JEDNOG <em>ŠIŠANJA.</em>","hero.copy":"Prostor u kojem se susreću stil, karakter i umeće. Doživite novi standard lične nege.","hero.cta":"Rezervišite iskustvo","hero.discover":"Otkrijte usluge","hero.location":"PRIŠTINA · KOSOVO","hero.scroll":"POMERITE NADOLE ↓",
-        "demo.label":"DEMO VEB SAJT","demo.text":"Ovo je demonstracioni projekat ZenTR-a. Svaki posao dobija jedinstven dizajn kreiran posebno za njegov identitet.",
-        "strip.one":"PRECIZNOST U SVAKOM DETALJU","strip.two":"STIL KOJI JE VAŠ","strip.three":"PREMIUM ISKUSTVO",
-        "about.kicker":"NAŠA FILOZOFIJA","about.title":"DETALJI PRAVE<br><em>RAZLIKU.</em>","about.p1":"Verujemo da dobra frizura nije samo usluga. To je spoj tehnike, pažnje i razumevanja ličnog stila.","about.p2":"Od prve konsultacije do poslednjeg detalja, svaka poseta je osmišljena da bude posebna. Bez žurbe. Bez kompromisa.","about.stamp":"Stvoreno<br>sa<br>svrhom.",
-        "services.kicker":"NAŠE USLUGE","services.title":"STVORENO ZA<br><em>VAŠ STIL.</em>","services.intro":"Pažljivo odabrane usluge, kvalitetni proizvodi i profesionalna tehnika. Izaberite iskustvo koje vam odgovara.",
-        "service.1":"Klasično šišanje","service.1d":"Personalizovano šišanje sa čistim i preciznim završetkom.","service.2":"Skin Fade","service.2d":"Precizni prelazi i detalji obrađeni sa veštinom.","service.3":"Uređivanje brade","service.3d":"Oblikovanje, konture i detaljna nega brade.","service.4":"Šišanje i brada","service.4d":"Idealna kombinacija šišanja i uređivanja brade.","service.5":"Pranje i stilizovanje","service.5d":"Profesionalno pranje i stilizovanje prema vašim željama.","service.6":"Premium iskustvo","service.6d":"Šišanje, brada, topao peškir i opuštajući tretman.",
-        "time.20":"20 MIN","time.30":"30 MIN","time.40":"40 MIN","time.50":"50 MIN","time.70":"70 MIN",
-        "feature.kicker":"VIŠE OD POSETE","feature.title":"VAŠ STIL.<br><em>VAŠ POTPIS.</em>","feature.copy":"Mirna atmosfera, tim koji sluša i rezultat koji govori sam za sebe. Lična nega zaslužuje posebnu pažnju.","feature.cta":"Pronađite svoj termin",
-        "team.kicker":"LJUDI IZA VEŠTINE","team.title":"VEŠTE RUKE.<br><em>POSEBAN STIL.</em>","team.intro":"Tim profesionalaca koji spaja iskustvo, kreativnost i pažnju prema detaljima.","team.role1":"Senior Berberin · Fade Specijalista","team.role2":"Master Berberin · Klasično šišanje","team.role3":"Stilista · Stručnjak za bradu",
-        "gallery.kicker":"NOIR ATMOSFERA","gallery.title":"NEKA RAD<br><em>GOVORI.</em>","gallery.intro":"Svaki detalj je važan. Prostor osmišljen za udobnost, stil i iskustvo.",
-        "reviews.kicker":"REČI KLIJENATA","reviews.title":"POVERENJE SE<br><em>STIČE.</em>","reviews.caption":"ILUSTRATIVNA OCENA · DEMO","reviews.quote":"Izuzetna pažnja prema detaljima. Sjajna atmosfera i rezultat koji prevazilazi očekivanja. Mesto kojem se uvek vraćam.","reviews.customer":"Redovan klijent",
-        "booking.kicker":"VAŠE VREME, VAŠ STIL","booking.title":"ZAKAŽITE<br><em>POSETU.</em>","booking.copy":"Izaberite uslugu i vreme koje vam odgovara. Naš tim je spreman da vas ugosti.","booking.days":"Ponedeljak – Subota","booking.hours":"Radno vreme","booking.formtitle":"Zahtev za termin",
-        "form.name":"Ime i prezime","form.phone":"Broj telefona","form.service":"Usluga","form.choose":"Izaberite uslugu","form.barber":"Berberin","form.any":"Svejedno","form.date":"Željeni datum","form.time":"Željeno vreme","form.chooseTime":"Izaberite vreme","form.submit":"Pošaljite zahtev","form.note":"Ovo je demonstracioni formular. Stvarna rezervacija se ne šalje niti čuva.",
-        "contact.kicker":"PRONAĐITE NAS","contact.title":"VIDIMO SE<br><em>U NOIR-U.</em>","contact.intro":"Posetite nas i doživite negu koju zaslužujete.","contact.address":"Adresa","contact.phone":"Telefon","contact.email":"E-pošta","contact.social":"Instagram","contact.map":"PRIŠTINA, KOSOVO","contact.mapdemo":"Demonstraciona lokacija",
-        "hours.weekdays":"Ponedeljak – Petak","hours.saturday":"Subota","hours.sunday":"Nedelja","hours.closed":"Zatvoreno",
-        "footer.copy":"Lični stil. Profesionalno umeće. Iskustvo koje traje.","footer.rights":"Sva prava zadržana.","footer.powered":"Demonstracioni projekat",
-        "alert.demo":"Ovo je demonstracioni formular. Prave rezervacije nisu omogućene na ovom sajtu."
-      },
-      ru: {
-        "nav.about":"О нас","nav.services":"Услуги","nav.team":"Команда","nav.gallery":"Галерея","nav.contact":"Контакты","nav.book":"Записаться ↗",
-        "hero.kicker":"ИСКУССТВО УХОДА ЗА СОБОЙ","hero.title":"БОЛЬШЕ, ЧЕМ<br>ПРОСТО <em>СТРИЖКА.</em>","hero.copy":"Пространство, где встречаются стиль, характер и мастерство. Откройте для себя новый стандарт персонального ухода.","hero.cta":"Записаться","hero.discover":"Наши услуги","hero.location":"ПРИШТИНА · КОСОВО","hero.scroll":"ЛИСТАЙТЕ ВНИЗ ↓",
-        "demo.label":"ДЕМОНСТРАЦИОННЫЙ САЙТ","demo.text":"Это демонстрационный проект ZenTR. Каждый бизнес получает уникальный дизайн, созданный специально для его индивидуальности.",
-        "strip.one":"ТОЧНОСТЬ В КАЖДОЙ ДЕТАЛИ","strip.two":"ВАШ СОБСТВЕННЫЙ СТИЛЬ","strip.three":"ПРЕМИАЛЬНЫЙ ОПЫТ",
-        "about.kicker":"НАША ФИЛОСОФИЯ","about.title":"ДЕТАЛИ<br><em>ИМЕЮТ ЗНАЧЕНИЕ.</em>","about.p1":"Мы считаем, что хорошая стрижка — это больше, чем услуга. Это сочетание техники, внимания и понимания индивидуального стиля.","about.p2":"От первой консультации до последнего штриха каждый визит должен быть особенным. Без спешки. Без компромиссов.","about.stamp":"Создано<br>с<br>целью.",
-        "services.kicker":"НАШИ УСЛУГИ","services.title":"СОЗДАНО ДЛЯ<br><em>ВАШЕГО СТИЛЯ.</em>","services.intro":"Продуманные услуги, качественные продукты и профессиональная техника. Выберите то, что подходит именно вам.",
-        "service.1":"Классическая стрижка","service.1d":"Индивидуальная стрижка с чистым и точным результатом.","service.2":"Skin Fade","service.2d":"Точные переходы и детали, выполненные с мастерством.","service.3":"Уход за бородой","service.3d":"Форма, контуры и детальный уход за бородой.","service.4":"Стрижка и борода","service.4d":"Идеальное сочетание стрижки и ухода за бородой.","service.5":"Мытьё и укладка","service.5d":"Профессиональное мытьё и укладка по вашему вкусу.","service.6":"Премиальный уход","service.6d":"Стрижка, борода, горячее полотенце и расслабляющая процедура.",
-        "time.20":"20 МИН","time.30":"30 МИН","time.40":"40 МИН","time.50":"50 МИН","time.70":"70 МИН",
-        "feature.kicker":"БОЛЬШЕ, ЧЕМ ПРОСТО ВИЗИТ","feature.title":"ВАШ СТИЛЬ.<br><em>ВАША ПОДПИСЬ.</em>","feature.copy":"Спокойная атмосфера, команда, которая вас слышит, и результат, который говорит сам за себя. Уход за собой заслуживает особого внимания.","feature.cta":"Выбрать время",
-        "team.kicker":"МАСТЕРА СВОЕГО ДЕЛА","team.title":"УМЕЛЫЕ РУКИ.<br><em>УНИКАЛЬНЫЙ СТИЛЬ.</em>","team.intro":"Команда профессионалов, объединяющая опыт, творчество и внимание к деталям.","team.role1":"Старший барбер · Специалист по Fade","team.role2":"Мастер-барбер · Классические стрижки","team.role3":"Стилист · Эксперт по бороде",
-        "gallery.kicker":"АТМОСФЕРА NOIR","gallery.title":"РАБОТА<br><em>ГОВОРИТ САМА.</em>","gallery.intro":"Каждая деталь имеет значение. Пространство, созданное для комфорта, стиля и впечатлений.",
-        "reviews.kicker":"ОТЗЫВЫ КЛИЕНТОВ","reviews.title":"ДОВЕРИЕ<br><em>ЗАСЛУЖИВАЮТ.</em>","reviews.caption":"ДЕМОНСТРАЦИОННАЯ ОЦЕНКА","reviews.quote":"Исключительное внимание к деталям. Отличная атмосфера и результат, превосходящий ожидания. Место, куда хочется возвращаться.","reviews.customer":"Постоянный клиент",
-        "booking.kicker":"ВАШЕ ВРЕМЯ, ВАШ СТИЛЬ","booking.title":"ЗАПИШИТЕСЬ<br><em>НА ВИЗИТ.</em>","booking.copy":"Выберите услугу и удобное время. Наша команда готова вас встретить.","booking.days":"Понедельник – Суббота","booking.hours":"Часы работы","booking.formtitle":"Заявка на запись",
-        "form.name":"Имя и фамилия","form.phone":"Номер телефона","form.service":"Услуга","form.choose":"Выберите услугу","form.barber":"Барбер","form.any":"Не имеет значения","form.date":"Желаемая дата","form.time":"Желаемое время","form.chooseTime":"Выберите время","form.submit":"Отправить заявку","form.note":"Это демонстрационная форма. Реальная запись не отправляется и не сохраняется.",
-        "contact.kicker":"КАК НАС НАЙТИ","contact.title":"ВСТРЕТИМСЯ<br><em>В NOIR.</em>","contact.intro":"Приходите за опытом персонального ухода, которого вы заслуживаете.","contact.address":"Адрес","contact.phone":"Телефон","contact.email":"Эл. почта","contact.social":"Instagram","contact.map":"ПРИШТИНА, КОСОВО","contact.mapdemo":"Демонстрационное местоположение",
-        "hours.weekdays":"Понедельник – Пятница","hours.saturday":"Суббота","hours.sunday":"Воскресенье","hours.closed":"Закрыто",
-        "footer.copy":"Индивидуальный стиль. Профессиональное мастерство. Незабываемый опыт.","footer.rights":"Все права защищены.","footer.powered":"Демонстрационный проект",
-        "alert.demo":"Это демонстрационная форма. Реальная запись на этом сайте не работает."
+    
+async function loadDemoTranslations(page) {
+  const languages = ["sq", "en", "tr", "sr", "ru"];
+
+  const entries = await Promise.all(
+    languages.map(async lang => {
+      const response = await fetch(
+        new URL("locales/" + lang + ".json", document.baseURI)
+      );
+
+      if (!response.ok) {
+        throw new Error("Dil dosyası yüklenemedi: " + lang);
       }
-    };
+
+      const data = await response.json();
+      const dictionary = data.demoPages && data.demoPages[page];
+
+      if (!dictionary) {
+        throw new Error("Demo çevirisi bulunamadı: " + page + "/" + lang);
+      }
+
+      return [lang, dictionary];
+    })
+  );
+
+  return Object.fromEntries(entries);
+}
+
+const translations = await loadDemoTranslations("barber");;
 
     const languageSelect = document.getElementById("languageSelect");
 
@@ -1236,6 +1165,8 @@ function safeStorageSet(key, value) {
     });
 
     document.getElementById("year").textContent = new Date().getFullYear();
-  </script>
+  
+})();
+</script>
 </body>
 </html>

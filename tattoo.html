@@ -474,6 +474,8 @@ footer{border-top:1px solid var(--line);padding:35px 0}
 </footer>
 
 <script>
+(async () => {
+
 function safeTranslatedFragment(source) {
   const parser = new DOMParser();
   const parsed = parser.parseFromString(String(source), "text/html");
@@ -526,64 +528,35 @@ function safeStorageSet(key, value) {
   }
 }
 
-const translations={
-sq:{
-topline:"ARTISTË TË PAVARUR · PUNË TË PERSONALIZUARA · PA KOPJE",
-nav_services:"Shërbimet",nav_artists:"Artistët",nav_gallery:"Punët",nav_contact:"Kontakt",book:"Rezervo ↗",
-hero_eyebrow:"PRISHTINË · EST. 2021",hero_desc:"Nuk ndjekim trende. Krijojmë art që ka kuptim për ty. Tattoo dhe piercing me karakter, teknikë dhe identitet.",hero_cta:"NIS PROJEKTIN",hero_link:"SHIKO PUNËT TONA",
-services_kicker:"01 / ÇFARË OFROJMË",services_title:"KRIJUAR<br><span>PËR TY.</span>",services_note:"Çdo projekt fillon me një ide. Ne e kthejmë atë në art të personalizuar, me kujdes në çdo detaj.",service_tag:"DIZAJN INDIVIDUAL",
-s1:"Tattoo i personalizuar",s1d:"Dizajn unik, i krijuar rreth teje.",s2:"Fine line",s2d:"Vija precize. Shprehje delikate.",s3:"Blackwork",s3d:"Kontrast i fortë. Identitet i qartë.",s4:"Body piercing",s4d:"Vendosje profesionale dhe kujdes.",s5:"Cover-up",s5d:"Një kapitull i ri për tatuazhin e vjetër.",
-artists_kicker:"02 / NJERËZIT PAS ARTIT",artists_title:"NJOHUNI ME<br><span>ARTISTËT.</span>",artists_note:"Artistë të pavarur, stile të dallueshme dhe një standard i përbashkët: punë e bërë me përkushtim.",artist1:"BLACKWORK / GRAFIK",artist2:"FINE LINE / MINIMAL",artist3:"PIERCING / BODY ART",
-manifesto_title:"JO PËR<br>TË GJITHË.<br><span>VETËM TY.</span>",manifesto_text:"Trupi yt është hapësira jote. Ne besojmë në zgjedhje personale, ide të guximshme dhe art që nuk ka nevojë për miratim. Hajde me një ide. Largohu me diçka që është vetëm e jotja.",
-gallery_kicker:"03 / PUNË TË ZGJEDHURA",gallery_title:"IDENTITETE<br><span>TË GJALLA.</span>",gallery_note:"Një përzgjedhje stilesh, linjash dhe historish. Çdo dizajn është unik.",
-booking_kicker:"04 / TA BËJMË REALITET",booking_title:"KE NJË<br><span>IDE?</span>",booking_text:"Na trego çfarë ke në mendje. Na dërgo një kërkesë dhe ekipi ynë do të kontaktojë për të diskutuar projektin tënd.",
-location:"ADRESA",hours:"ORARI",email:"EMAIL",form_name:"EMRI",form_email:"ADRESA EMAIL",form_service:"SHËRBIMI",form_date:"DATA E PREFERUAR",form_message:"NA TREGONI PËR IDENË TUAJ",form_submit:"DËRGO KËRKESËN",form_demo:"Ky është formular demonstrues. Kërkesa nuk është dërguar.",demo_note:"Kjo është një faqe konceptuale e krijuar nga ZenTR. Çdo klient real merr një dizajn unik, të ndërtuar nga zero për biznesin e tij."
-},
-en:{
-topline:"INDEPENDENT ARTISTS · CUSTOM WORK · NO COPIES",nav_services:"Services",nav_artists:"Artists",nav_gallery:"Work",nav_contact:"Contact",book:"Book now ↗",
-hero_eyebrow:"PRISHTINË · EST. 2021",hero_desc:"We don't follow trends. We create art that means something to you. Tattoo and piercing with character, technique and identity.",hero_cta:"START YOUR PROJECT",hero_link:"EXPLORE OUR WORK",
-services_kicker:"01 / WHAT WE DO",services_title:"MADE TO<br><span>BE YOURS.</span>",services_note:"Every project starts with an idea. We turn it into custom art, with care in every detail.",service_tag:"INDIVIDUAL BY DESIGN",
-s1:"Custom tattoo",s1d:"One of one. Designed around you.",s2:"Fine line",s2d:"Precise lines. Subtle statements.",s3:"Blackwork",s3d:"Bold contrast. Strong identity.",s4:"Body piercing",s4d:"Professional placement and care.",s5:"Cover-up",s5d:"A new chapter for old ink.",
-artists_kicker:"02 / THE PEOPLE BEHIND THE ART",artists_title:"MEET THE<br><span>MAKERS.</span>",artists_note:"Independent artists, distinctive styles and one shared standard: work made with dedication.",artist1:"BLACKWORK / GRAPHIC",artist2:"FINE LINE / MINIMAL",artist3:"PIERCING / BODY ART",
-manifesto_title:"NOT FOR<br>EVERYONE.<br><span>JUST YOU.</span>",manifesto_text:"Your body is your space. We believe in personal choices, bold ideas and art that needs no approval. Bring an idea. Leave with something that is yours alone.",
-gallery_kicker:"03 / SELECTED WORK",gallery_title:"INKED<br><span>IDENTITIES.</span>",gallery_note:"A selection of styles, lines and stories. Every design is unique.",
-booking_kicker:"04 / LET'S MAKE IT REAL",booking_title:"GOT AN<br><span>IDEA?</span>",booking_text:"Tell us what's on your mind. Send a request and our team will get in touch to discuss your project.",
-location:"LOCATION",hours:"WORKING HOURS",email:"EMAIL",form_name:"YOUR NAME",form_email:"EMAIL ADDRESS",form_service:"SERVICE",form_date:"PREFERRED DATE",form_message:"TELL US ABOUT YOUR IDEA",form_submit:"SEND REQUEST",form_demo:"This is a demo form. Your request has not been sent.",demo_note:"This is a concept website created by ZenTR. Every real client receives a custom design built from scratch for their business."
-},
-tr:{
-topline:"BAĞIMSIZ SANATÇILAR · ÖZEL TASARIMLAR · KOPYA YOK",nav_services:"Hizmetler",nav_artists:"Sanatçılar",nav_gallery:"Çalışmalar",nav_contact:"İletişim",book:"Randevu al ↗",
-hero_eyebrow:"PRİŞTİNE · 2021'DEN BERİ",hero_desc:"Trendleri takip etmiyoruz. Senin için anlam taşıyan sanat üretiyoruz. Karakteri, tekniği ve kimliği olan dövme ve piercing.",hero_cta:"PROJENİ BAŞLAT",hero_link:"ÇALIŞMALARIMIZI KEŞFET",
-services_kicker:"01 / NE YAPIYORUZ",services_title:"SANA<br><span>ÖZEL.</span>",services_note:"Her proje bir fikirle başlar. Her ayrıntısına özen göstererek onu kişisel bir sanat eserine dönüştürüyoruz.",service_tag:"KİŞİYE ÖZEL TASARIM",
-s1:"Özel tasarım dövme",s1d:"Sana özel, eşsiz tasarım.",s2:"Fine line",s2d:"Hassas çizgiler. İnce ifadeler.",s3:"Blackwork",s3d:"Güçlü kontrast. Güçlü kimlik.",s4:"Vücut piercing",s4d:"Profesyonel uygulama ve bakım.",s5:"Cover-up",s5d:"Eski dövmene yeni bir başlangıç.",
-artists_kicker:"02 / SANATIN ARKASINDAKİ İSİMLER",artists_title:"SANATÇILARLA<br><span>TANIŞ.</span>",artists_note:"Bağımsız sanatçılar, farklı stiller ve ortak bir standart: özveriyle yapılan işler.",artist1:"BLACKWORK / GRAFİK",artist2:"FINE LINE / MİNİMAL",artist3:"PIERCING / BODY ART",
-manifesto_title:"HERKES<br>İÇİN DEĞİL.<br><span>SENİN İÇİN.</span>",manifesto_text:"Bedenin senin alanın. Kişisel seçimlere, cesur fikirlere ve onay beklemeyen sanata inanıyoruz. Bir fikirle gel. Yalnızca sana ait bir şeyle ayrıl.",
-gallery_kicker:"03 / SEÇİLMİŞ İŞLER",gallery_title:"TENDEKİ<br><span>KİMLİKLER.</span>",gallery_note:"Stillerden, çizgilerden ve hikâyelerden bir seçki. Her tasarım benzersiz.",
-booking_kicker:"04 / HAYATA GEÇİRELİM",booking_title:"BİR<br><span>FİKRİN Mİ VAR?</span>",booking_text:"Aklındaki fikri bizimle paylaş. Talebini gönder, ekibimiz projen hakkında konuşmak için seninle iletişime geçsin.",
-location:"KONUM",hours:"ÇALIŞMA SAATLERİ",email:"E-POSTA",form_name:"ADIN",form_email:"E-POSTA ADRESİ",form_service:"HİZMET",form_date:"TERCİH EDİLEN TARİH",form_message:"FİKRİNİ ANLAT",form_submit:"TALEP GÖNDER",form_demo:"Bu bir demo formudur. Talebin gerçekten gönderilmedi.",demo_note:"Bu, ZenTR tarafından hazırlanmış konsept bir web sitesidir. Gerçek müşterilerimize işletmelerine özel, sıfırdan tasarlanmış web siteleri sunuyoruz."
-},
-sr:{
-topline:"NEZAVISNI UMETNICI · RAD PO MERI · BEZ KOPIJA",nav_services:"Usluge",nav_artists:"Umetnici",nav_gallery:"Radovi",nav_contact:"Kontakt",book:"Zakaži ↗",
-hero_eyebrow:"PRIŠTINA · OD 2021.",hero_desc:"Ne pratimo trendove. Stvaramo umetnost koja ima značenje za tebe. Tetovaže i pirsing sa karakterom, tehnikom i identitetom.",hero_cta:"ZAPOČNI PROJEKAT",hero_link:"POGLEDAJ NAŠE RADOVE",
-services_kicker:"01 / ŠTA RADIMO",services_title:"STVORENO<br><span>ZA TEBE.</span>",services_note:"Svaki projekat počinje idejom. Pretvaramo je u personalizovanu umetnost, uz pažnju na svaki detalj.",service_tag:"INDIVIDUALNI DIZAJN",
-s1:"Custom tetovaža",s1d:"Jedinstven dizajn, kreiran za tebe.",s2:"Fine line",s2d:"Precizne linije. Suptilni detalji.",s3:"Blackwork",s3d:"Snažan kontrast. Jasan identitet.",s4:"Body piercing",s4d:"Profesionalno postavljanje i nega.",s5:"Cover-up",s5d:"Novo poglavlje za staru tetovažu.",
-artists_kicker:"02 / LJUDI IZA UMETNOSTI",artists_title:"UPOZNAJ<br><span>UMETNIKE.</span>",artists_note:"Nezavisni umetnici, prepoznatljivi stilovi i zajednički standard: rad posvećen detaljima.",artist1:"BLACKWORK / GRAFIČKI",artist2:"FINE LINE / MINIMAL",artist3:"PIERCING / BODY ART",
-manifesto_title:"NIJE ZA<br>SVAKOGA.<br><span>ZA TEBE.</span>",manifesto_text:"Tvoje telo je tvoj prostor. Verujemo u lične izbore, hrabre ideje i umetnost kojoj nije potrebno odobrenje. Dođi sa idejom. Otiđi sa nečim što je samo tvoje.",
-gallery_kicker:"03 / ODABRANI RADOVI",gallery_title:"TETOVIRANI<br><span>IDENTITETI.</span>",gallery_note:"Izbor stilova, linija i priča. Svaki dizajn je jedinstven.",
-booking_kicker:"04 / PRETVORIMO IDEJU U STVARNOST",booking_title:"IMAŠ<br><span>IDEJU?</span>",booking_text:"Reci nam šta imaš na umu. Pošalji zahtev i naš tim će te kontaktirati kako bismo razgovarali o projektu.",
-location:"LOKACIJA",hours:"RADNO VREME",email:"EMAIL",form_name:"IME",form_email:"EMAIL ADRESA",form_service:"USLUGA",form_date:"ŽELJENI DATUM",form_message:"OPIŠI SVOJU IDEJU",form_submit:"POŠALJI ZAHTEV",form_demo:"Ovo je demo formular. Zahtev nije stvarno poslat.",demo_note:"Ovo je konceptualni sajt koji je izradio ZenTR. Svaki stvarni klijent dobija jedinstven sajt dizajniran od nule za svoje poslovanje."
-},
-ru:{
-topline:"НЕЗАВИСИМЫЕ МАСТЕРА · ИНДИВИДУАЛЬНАЯ РАБОТА · БЕЗ КОПИЙ",nav_services:"Услуги",nav_artists:"Мастера",nav_gallery:"Работы",nav_contact:"Контакты",book:"Записаться ↗",
-hero_eyebrow:"ПРИШТИНА · С 2021 ГОДА",hero_desc:"Мы не следуем трендам. Мы создаём искусство, которое имеет значение для тебя. Тату и пирсинг с характером, техникой и индивидуальностью.",hero_cta:"НАЧАТЬ ПРОЕКТ",hero_link:"СМОТРЕТЬ РАБОТЫ",
-services_kicker:"01 / ЧТО МЫ ДЕЛАЕМ",services_title:"СОЗДАНО<br><span>ДЛЯ ТЕБЯ.</span>",services_note:"Каждый проект начинается с идеи. Мы превращаем её в индивидуальное искусство, уделяя внимание каждой детали.",service_tag:"ИНДИВИДУАЛЬНЫЙ ДИЗАЙН",
-s1:"Авторская татуировка",s1d:"Уникальный дизайн, созданный для тебя.",s2:"Fine line",s2d:"Точные линии. Тонкие детали.",s3:"Blackwork",s3d:"Сильный контраст. Яркий характер.",s4:"Пирсинг",s4d:"Профессиональная установка и уход.",s5:"Cover-up",s5d:"Новая история для старой татуировки.",
-artists_kicker:"02 / ЛЮДИ, СОЗДАЮЩИЕ ИСКУССТВО",artists_title:"НАШИ<br><span>МАСТЕРА.</span>",artists_note:"Независимые мастера, уникальные стили и общий стандарт: работа с полной отдачей.",artist1:"BLACKWORK / ГРАФИКА",artist2:"FINE LINE / МИНИМАЛИЗМ",artist3:"ПИРСИНГ / BODY ART",
-manifesto_title:"НЕ ДЛЯ<br>КАЖДОГО.<br><span>ТОЛЬКО ТВОЁ.</span>",manifesto_text:"Твоё тело — твоё пространство. Мы верим в личный выбор, смелые идеи и искусство, которому не нужно одобрение. Приходи с идеей. Уходи с чем-то по-настоящему своим.",
-gallery_kicker:"03 / ИЗБРАННЫЕ РАБОТЫ",gallery_title:"ТВОЯ<br><span>ИНДИВИДУАЛЬНОСТЬ.</span>",gallery_note:"Подборка стилей, линий и историй. Каждый дизайн уникален.",
-booking_kicker:"04 / ВОПЛОТИМ ИДЕЮ",booking_title:"ЕСТЬ<br><span>ИДЕЯ?</span>",booking_text:"Расскажи нам, что задумал. Отправь заявку, и наша команда свяжется с тобой, чтобы обсудить проект.",
-location:"АДРЕС",hours:"ЧАСЫ РАБОТЫ",email:"ЭЛЕКТРОННАЯ ПОЧТА",form_name:"ИМЯ",form_email:"EMAIL",form_service:"УСЛУГА",form_date:"ЖЕЛАЕМАЯ ДАТА",form_message:"РАССКАЖИ О СВОЕЙ ИДЕЕ",form_submit:"ОТПРАВИТЬ ЗАЯВКУ",form_demo:"Это демонстрационная форма. Заявка не была отправлена.",demo_note:"Это концептуальный сайт, созданный ZenTR. Для каждого реального клиента мы разрабатываем индивидуальный сайт с нуля."
+
+async function loadDemoTranslations(page) {
+  const languages = ["sq", "en", "tr", "sr", "ru"];
+
+  const entries = await Promise.all(
+    languages.map(async lang => {
+      const response = await fetch(
+        new URL("locales/" + lang + ".json", document.baseURI)
+      );
+
+      if (!response.ok) {
+        throw new Error("Dil dosyası yüklenemedi: " + lang);
+      }
+
+      const data = await response.json();
+      const dictionary = data.demoPages && data.demoPages[page];
+
+      if (!dictionary) {
+        throw new Error("Demo çevirisi bulunamadı: " + page + "/" + lang);
+      }
+
+      return [lang, dictionary];
+    })
+  );
+
+  return Object.fromEntries(entries);
 }
-};
+
+const translations = await loadDemoTranslations("tattoo");;
 
 const languageSelect=document.getElementById("language");
 function setLanguage(lang){
@@ -633,6 +606,8 @@ document.querySelectorAll("img").forEach(img=>{
   img.parentElement.style.background="linear-gradient(135deg,#292722,#171715)";
  });
 });
+
+})();
 </script>
 </body>
 </html>
