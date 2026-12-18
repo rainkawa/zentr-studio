@@ -1,0 +1,1197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101114">
+
+<title>Website Design Concepts | ZenTR Studio</title>
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+/* =====================================================
+   ZENTR STUDIO — DEMO PORTFOLIO
+   Independent page styling. No global CSS modifications.
+   ===================================================== */
+
+.demos-page {
+  --portfolio-bg: #101114;
+  --portfolio-panel: #17181d;
+  --portfolio-border: rgba(255,255,255,.10);
+  --portfolio-muted: #999ba4;
+  --portfolio-accent: #a4f06b;
+  background: var(--portfolio-bg);
+  color: #f5f5f2;
+  font-family: "DM Sans", Arial, sans-serif;
+  overflow-x: hidden;
+}
+
+.demos-page *,
+.demos-page *::before,
+.demos-page *::after {
+  box-sizing: border-box;
+}
+
+.demos-page a {
+  text-decoration: none;
+}
+
+/* HEADER */
+
+.demos-page .header {
+  height: 82px;
+  padding: 0 7%;
+  background: rgba(16,17,20,.94);
+  border-bottom: 1px solid var(--portfolio-border);
+  backdrop-filter: blur(18px);
+}
+
+.demos-page .logo {
+  font-family: "Manrope", sans-serif;
+  font-size: 25px;
+  letter-spacing: -1.5px;
+  font-weight: 800;
+}
+
+.demos-page .primary-nav {
+  gap: 34px;
+}
+
+.demos-page .primary-nav a {
+  color: #b8b9bf;
+  font-size: 12px;
+  transition: color .25s;
+}
+
+.demos-page .primary-nav a:hover,
+.demos-page .primary-nav a[href="demos.html"] {
+  color: var(--portfolio-accent);
+}
+
+.demos-page .header-actions {
+  gap: 0;
+}
+
+.demos-page .nav-button {
+  padding: 12px 18px;
+  border: 1px solid rgba(255,255,255,.23);
+  border-radius: 3px;
+  color: white;
+  font-size: 11px;
+  letter-spacing: .3px;
+  transition: .25s;
+}
+
+.demos-page .nav-button:hover {
+  color: #111;
+  background: var(--portfolio-accent);
+  border-color: var(--portfolio-accent);
+}
+
+/* HERO */
+
+.portfolio-hero {
+  min-height: 570px;
+  position: relative;
+  padding: 112px 7% 90px;
+  display: flex;
+  align-items: center;
+  isolation: isolate;
+  overflow: hidden;
+  border-bottom: 1px solid var(--portfolio-border);
+  background:
+    radial-gradient(ellipse at 85% 35%, rgba(164,240,107,.10), transparent 35%),
+    radial-gradient(ellipse at 5% 90%, rgba(164,240,107,.045), transparent 35%),
+    #101114;
+}
+
+.portfolio-hero::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: 620px;
+  height: 620px;
+  right: -120px;
+  top: -190px;
+  border: 1px solid rgba(164,240,107,.12);
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 65px rgba(164,240,107,.018),
+    0 0 0 130px rgba(164,240,107,.012);
+}
+
+.portfolio-hero-inner {
+  width: 100%;
+  max-width: 1150px;
+  margin: auto;
+  position: relative;
+  z-index: 2;
+}
+
+.portfolio-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 29px;
+  color: var(--portfolio-accent);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2.8px;
+}
+
+.portfolio-eyebrow::before {
+  content: "";
+  width: 27px;
+  height: 1px;
+  background: var(--portfolio-accent);
+}
+
+.portfolio-hero h1 {
+  max-width: 850px;
+  font-family: "Manrope", sans-serif;
+  font-size: clamp(53px, 7.7vw, 94px);
+  line-height: .99;
+  letter-spacing: -6px;
+  font-weight: 700;
+}
+
+.portfolio-hero h1 span {
+  color: var(--portfolio-accent);
+}
+
+.portfolio-hero-description {
+  max-width: 530px;
+  margin-top: 28px;
+  color: #a5a6ad;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.portfolio-hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  margin-top: 34px;
+  flex-wrap: wrap;
+}
+
+.portfolio-primary-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 25px;
+  padding: 15px 20px;
+  background: var(--portfolio-accent);
+  color: #11140e !important;
+  font-size: 12px;
+  font-weight: 700;
+  transition: .25s;
+}
+
+.portfolio-primary-link:hover {
+  background: #c3ff9d;
+  transform: translateY(-3px);
+}
+
+.portfolio-primary-link span {
+  font-size: 18px;
+}
+
+.portfolio-text-link {
+  color: #d0d0d3;
+  font-size: 12px;
+  border-bottom: 1px solid #55565b;
+  padding-bottom: 5px;
+  transition: .2s;
+}
+
+.portfolio-text-link:hover {
+  color: var(--portfolio-accent);
+  border-color: var(--portfolio-accent);
+}
+
+.portfolio-hero-index {
+  position: absolute;
+  right: 7%;
+  bottom: 48px;
+  color: rgba(255,255,255,.12);
+  font-family: "Manrope", sans-serif;
+  font-size: clamp(65px, 10vw, 130px);
+  line-height: 1;
+  font-weight: 800;
+  letter-spacing: -10px;
+  pointer-events: none;
+}
+
+.portfolio-hero-index span {
+  color: rgba(164,240,107,.55);
+}
+
+/* INTRO STRIP */
+
+.portfolio-strip {
+  padding: 21px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  flex-wrap: wrap;
+  border-bottom: 1px solid var(--portfolio-border);
+  color: #888a93;
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.portfolio-strip strong {
+  color: var(--portfolio-accent);
+  font-weight: 600;
+}
+
+/* PORTFOLIO SECTION */
+
+.portfolio-section {
+  max-width: 1500px;
+  margin: auto;
+  padding: 110px 7% 115px;
+}
+
+.portfolio-section-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 30px;
+  margin-bottom: 48px;
+}
+
+.portfolio-section-heading .portfolio-eyebrow {
+  margin-bottom: 17px;
+}
+
+.portfolio-section-heading h2 {
+  font-family: "Manrope", sans-serif;
+  font-size: clamp(35px, 5vw, 56px);
+  line-height: 1.08;
+  letter-spacing: -3px;
+}
+
+.portfolio-section-heading p {
+  max-width: 440px;
+  margin-top: 15px;
+  color: var(--portfolio-muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.portfolio-counter {
+  flex-shrink: 0;
+  padding-bottom: 7px;
+  color: var(--portfolio-accent);
+  font-family: "Manrope", sans-serif;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+/* CARDS */
+
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 27px;
+}
+
+.portfolio-card {
+  display: block;
+  min-width: 0;
+  position: relative;
+  overflow: hidden;
+  background: var(--portfolio-panel);
+  border: 1px solid var(--portfolio-border);
+  transition:
+    transform .35s ease,
+    border-color .35s ease,
+    box-shadow .35s ease;
+}
+
+.portfolio-card:hover {
+  transform: translateY(-7px);
+  border-color: rgba(164,240,107,.55);
+  box-shadow: 0 25px 65px rgba(0,0,0,.30);
+}
+
+.portfolio-card:focus-visible {
+  outline: 2px solid var(--portfolio-accent);
+  outline-offset: 5px;
+}
+
+.portfolio-card-visual {
+  height: 335px;
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  background-color: #202126;
+}
+
+.portfolio-card-visual::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  background-position: center;
+  background-size: cover;
+  transition: transform .7s cubic-bezier(.2,.7,.2,1);
+}
+
+.portfolio-card:hover .portfolio-card-visual::before {
+  transform: scale(1.055);
+}
+
+.portfolio-card-visual::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(
+    90deg,
+    rgba(9,10,11,.86) 0%,
+    rgba(9,10,11,.50) 48%,
+    rgba(9,10,11,.12) 100%
+  );
+}
+
+.portfolio-card.restaurant .portfolio-card-visual::before {
+  background-image: url("https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1400&q=85");
+}
+
+.portfolio-card.barber .portfolio-card-visual::before {
+  background-image: url("https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1400&q=85");
+}
+
+.portfolio-card.tattoo .portfolio-card-visual::before {
+  background-image: url("https://images.unsplash.com/photo-1598371839696-5c5bb00bdc28?auto=format&fit=crop&w=1400&q=85");
+}
+
+.portfolio-card.massage .portfolio-card-visual::before {
+  background-image: url("https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1400&q=85");
+}
+
+.portfolio-card.beauty .portfolio-card-visual::before {
+  background-image: url("https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=1400&q=85");
+}
+
+.portfolio-card-top {
+  position: absolute;
+  top: 22px;
+  left: 24px;
+  right: 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.portfolio-card-number {
+  color: rgba(255,255,255,.85);
+  font-family: "Manrope", sans-serif;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.portfolio-card-type {
+  padding: 7px 10px;
+  border: 1px solid rgba(255,255,255,.38);
+  color: white;
+  background: rgba(0,0,0,.20);
+  backdrop-filter: blur(8px);
+  font-size: 8px;
+  letter-spacing: 1.7px;
+}
+
+.portfolio-card-content {
+  position: absolute;
+  left: 30px;
+  bottom: 31px;
+  max-width: 80%;
+}
+
+.portfolio-card-brand {
+  display: block;
+  margin-bottom: 13px;
+  color: var(--portfolio-accent);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.portfolio-card-content h3 {
+  color: #fff;
+  font-family: "Manrope", sans-serif;
+  font-size: clamp(30px, 4vw, 44px);
+  line-height: 1.05;
+  letter-spacing: -2px;
+  font-weight: 700;
+}
+
+.portfolio-card-content p {
+  margin-top: 11px;
+  color: rgba(255,255,255,.78);
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+.portfolio-card-bottom {
+  min-height: 75px;
+  padding: 19px 25px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.portfolio-card-bottom span:first-child {
+  color: #a1a2aa;
+  font-size: 9px;
+  letter-spacing: 1.8px;
+}
+
+.portfolio-card-arrow {
+  width: 35px;
+  height: 35px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #45464d;
+  border-radius: 50%;
+  color: var(--portfolio-accent);
+  font-size: 17px;
+  transition: .25s;
+}
+
+.portfolio-card:hover .portfolio-card-arrow {
+  background: var(--portfolio-accent);
+  border-color: var(--portfolio-accent);
+  color: #111;
+  transform: rotate(45deg);
+}
+
+/* FIFTH CARD */
+
+.portfolio-card.beauty {
+  grid-column: 1 / -1;
+}
+
+.portfolio-card.beauty .portfolio-card-visual {
+  height: 390px;
+}
+
+.portfolio-card.beauty .portfolio-card-visual::after {
+  background: linear-gradient(
+    90deg,
+    rgba(9,10,11,.84),
+    rgba(9,10,11,.35) 58%,
+    rgba(9,10,11,.08)
+  );
+}
+
+.portfolio-card.beauty .portfolio-card-content {
+  max-width: 480px;
+}
+
+/* CUSTOM DESIGN NOTE */
+
+.portfolio-note {
+  margin-top: 45px;
+  padding: 28px 30px;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 25px;
+  border: 1px solid var(--portfolio-border);
+  background:
+    radial-gradient(ellipse at 100% 0%, rgba(164,240,107,.07), transparent 45%),
+    #15161a;
+}
+
+.portfolio-note h3 {
+  font-family: "Manrope", sans-serif;
+  font-size: 20px;
+  letter-spacing: -.5px;
+}
+
+.portfolio-note p {
+  max-width: 650px;
+  margin-top: 8px;
+  color: var(--portfolio-muted);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.portfolio-note-mark {
+  color: var(--portfolio-accent);
+  font-family: "Manrope", sans-serif;
+  font-size: 38px;
+  font-weight: 800;
+}
+
+/* FINAL CTA */
+
+.portfolio-final {
+  position: relative;
+  overflow: hidden;
+  padding: 90px 7%;
+  background: var(--portfolio-accent);
+  color: #141710;
+}
+
+.portfolio-final-inner {
+  max-width: 1150px;
+  margin: auto;
+  position: relative;
+  z-index: 2;
+}
+
+.portfolio-final .portfolio-eyebrow {
+  color: #344b24;
+}
+
+.portfolio-final .portfolio-eyebrow::before {
+  background: #344b24;
+}
+
+.portfolio-final h2 {
+  max-width: 720px;
+  font-family: "Manrope", sans-serif;
+  font-size: clamp(38px, 5.5vw, 65px);
+  line-height: 1.05;
+  letter-spacing: -3px;
+}
+
+.portfolio-final p {
+  max-width: 510px;
+  margin: 18px 0 28px;
+  color: #35452c;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.portfolio-final-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 22px;
+  padding: 15px 20px;
+  background: #141710;
+  color: white !important;
+  font-size: 12px;
+  font-weight: 700;
+  transition: .25s;
+}
+
+.portfolio-final-button:hover {
+  background: #2a3323;
+  transform: translateY(-3px);
+}
+
+.portfolio-final-button span {
+  font-size: 18px;
+}
+
+.portfolio-final-decoration {
+  position: absolute;
+  right: 7%;
+  bottom: -100px;
+  color: rgba(0,0,0,.075);
+  font-family: "Manrope", sans-serif;
+  font-size: 280px;
+  line-height: 1;
+  font-weight: 800;
+  letter-spacing: -20px;
+  pointer-events: none;
+}
+
+/* FOOTER */
+
+.demos-page footer {
+  min-height: 100px;
+  padding: 25px 7%;
+  border-top: 1px solid var(--portfolio-border);
+  background: #101114;
+}
+
+.demos-page footer .logo {
+  color: white;
+}
+
+.demos-page footer > span {
+  color: #777982;
+  font-size: 10px;
+}
+
+.demos-page footer > a:last-child {
+  color: #aeb0b6;
+  font-size: 11px;
+  transition: color .2s;
+}
+
+.demos-page footer > a:last-child:hover {
+  color: var(--portfolio-accent);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 850px) {
+  .demos-page .header {
+    padding: 12px 6%;
+  }
+
+  .portfolio-hero {
+    min-height: 540px;
+    padding: 90px 6%;
+  }
+
+  .portfolio-section {
+    padding: 85px 6%;
+  }
+
+  .portfolio-card-visual {
+    height: 280px;
+  }
+
+  .portfolio-card.beauty .portfolio-card-visual {
+    height: 320px;
+  }
+
+  .portfolio-card-content {
+    left: 23px;
+    bottom: 25px;
+  }
+
+  .portfolio-card-content h3 {
+    font-size: 34px;
+  }
+
+  .portfolio-note {
+    padding: 24px;
+  }
+
+  .portfolio-final {
+    padding: 80px 6%;
+  }
+}
+
+@media (max-width: 620px) {
+  .demos-page .header {
+    padding: 11px 5%;
+  }
+
+  .portfolio-hero {
+    min-height: 570px;
+    padding: 85px 6% 105px;
+  }
+
+  .portfolio-hero h1 {
+    font-size: clamp(48px, 12vw, 66px);
+    letter-spacing: -3.5px;
+  }
+
+  .portfolio-hero-description {
+    font-size: 13px;
+  }
+
+  .portfolio-hero-index {
+    right: 6%;
+    bottom: 25px;
+    font-size: 76px;
+    letter-spacing: -6px;
+  }
+
+  .portfolio-strip {
+    padding: 19px 6%;
+    justify-content: flex-start;
+    gap: 13px 22px;
+    font-size: 8px;
+  }
+
+  .portfolio-section {
+    padding: 75px 6% 80px;
+  }
+
+  .portfolio-section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 30px;
+  }
+
+  .portfolio-section-heading h2 {
+    font-size: 39px;
+    letter-spacing: -2px;
+  }
+
+  .portfolio-counter {
+    font-size: 10px;
+  }
+
+  .portfolio-grid {
+    grid-template-columns: 1fr;
+    gap: 19px;
+  }
+
+  .portfolio-card.beauty {
+    grid-column: auto;
+  }
+
+  .portfolio-card-visual,
+  .portfolio-card.beauty .portfolio-card-visual {
+    height: 280px;
+  }
+
+  .portfolio-card-top {
+    top: 17px;
+    left: 17px;
+    right: 17px;
+  }
+
+  .portfolio-card-content {
+    left: 20px;
+    bottom: 22px;
+    max-width: 90%;
+  }
+
+  .portfolio-card-content h3 {
+    font-size: 35px;
+  }
+
+  .portfolio-card-content p {
+    font-size: 10px;
+  }
+
+  .portfolio-card-bottom {
+    min-height: 66px;
+    padding: 15px 18px;
+  }
+
+  .portfolio-note {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    padding: 22px;
+  }
+
+  .portfolio-note h3 {
+    font-size: 18px;
+  }
+
+  .portfolio-note-mark {
+    font-size: 30px;
+  }
+
+  .portfolio-final {
+    padding: 72px 6%;
+  }
+
+  .portfolio-final h2 {
+    font-size: 42px;
+    letter-spacing: -2px;
+  }
+
+  .portfolio-final-decoration {
+    right: 3%;
+    bottom: -35px;
+    font-size: 140px;
+  }
+
+  .demos-page footer {
+    padding: 25px 6%;
+    gap: 15px;
+  }
+
+  .demos-page footer > span {
+    order: 3;
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .demos-page *,
+  .demos-page *::before,
+  .demos-page *::after {
+    scroll-behavior: auto !important;
+    transition-duration: .01ms !important;
+    animation-duration: .01ms !important;
+  }
+}
+</style>
+<meta name="description" content="Explore five independent website design concepts created by ZenTR Studio for different business industries.">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<meta name="author" content="ZenTR Studio">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="canonical" href="https://zentrstudio.com/demos.html">
+<link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ZenTR Studio">
+<meta property="og:url" content="https://zentrstudio.com/demos.html">
+<meta property="og:title" content="Website Design Concepts | ZenTR Studio">
+<meta property="og:description" content="Explore five independent website design concepts created by ZenTR Studio for different business industries.">
+<meta property="og:image" content="https://zentrstudio.com/assets/images/og-cover.png">
+<meta property="og:image:secure_url" content="https://zentrstudio.com/assets/images/og-cover.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ZenTR Studio — Digital Design and Development">
+<meta property="og:locale" content="sq_AL">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Website Design Concepts | ZenTR Studio">
+<meta name="twitter:description" content="Explore five independent website design concepts created by ZenTR Studio for different business industries.">
+<meta name="twitter:image" content="https://zentrstudio.com/assets/images/og-cover.png">
+<meta name="twitter:image:alt" content="ZenTR Studio — Digital Design and Development">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://zentrstudio.com/#organization",
+      "name": "ZenTR Studio",
+      "url": "https://zentrstudio.com/",
+      "description": "Independent digital design and development studio serving businesses in Kosovo and the Balkans.",
+      "logo": "https://zentrstudio.com/assets/images/favicon.svg",
+      "areaServed": {
+        "@type": "Country",
+        "name": "Kosovo"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+38349317381",
+        "contactType": "customer support",
+        "availableLanguage": [
+          "Albanian",
+          "English",
+          "Turkish",
+          "Serbian",
+          "Russian"
+        ]
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://zentrstudio.com/#website",
+      "url": "https://zentrstudio.com/",
+      "name": "ZenTR Studio",
+      "publisher": {
+        "@id": "https://zentrstudio.com/#organization"
+      },
+      "inLanguage": [
+        "sq",
+        "en",
+        "tr",
+        "sr",
+        "ru"
+      ]
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://zentrstudio.com/demos.html#webpage",
+      "url": "https://zentrstudio.com/demos.html",
+      "name": "Website Design Concepts | ZenTR Studio",
+      "description": "Explore five independent website design concepts created by ZenTR Studio for different business industries.",
+      "isPartOf": {
+        "@id": "https://zentrstudio.com/#website"
+      },
+      "publisher": {
+        "@id": "https://zentrstudio.com/#organization"
+      },
+      "inLanguage": [
+        "sq",
+        "en",
+        "tr",
+        "sr",
+        "ru"
+      ]
+    }
+  ]
+}
+</script>
+</head>
+
+<body id="top" class="demos-page">
+
+<a class="skip-link" href="#main-content" data-i18n="accessibility.skipToContent">Skip to main content</a>
+<header class="header">
+  <a class="logo" href="index.html">ZenTR<span>.</span></a>
+
+  <button class="menu-toggle" type="button"
+    aria-label="Open navigation"
+    aria-controls="site-navigation"
+    aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+
+  <nav class="primary-nav" id="site-navigation" aria-label="Main navigation">
+    <a href="demos.html" data-i18n="nav.demos" aria-current="page">Demos</a>
+    <a href="services.html" data-i18n="nav.services">Services</a>
+    <a href="pricing.html" data-i18n="nav.pricing">Pricing</a>
+  <a href="about.html" data-i18n="nav.about">About</a>
+  <a href="faq.html" data-i18n="nav.faq">FAQ</a>
+  <a href="contact.html" data-i18n="nav.contactPage">Contact</a>
+    <a href="how-we-work.html" data-i18n="nav.process">How We Work</a>
+
+ </nav>
+
+  <div class="header-actions">
+    <div class="language-menu">
+      <button id="language-button" type="button" aria-label="Choose language" aria-controls="language-options" aria-haspopup="menu" aria-expanded="false">🇦🇱</button>
+      <div id="language-options" class="language-options" role="menu" aria-label="Choose language" hidden="hidden">
+        <button type="button" data-lang="sq" role="menuitem" tabindex="-1">🇦🇱 Shqip</button>
+        <button type="button" data-lang="en" role="menuitem" tabindex="-1">🇬🇧 English</button>
+        <button type="button" data-lang="tr" role="menuitem" tabindex="-1">🇹🇷 Türkçe</button>
+        <button type="button" data-lang="sr" role="menuitem" tabindex="-1">🇷🇸 Српски</button>
+        <button type="button" data-lang="ru" role="menuitem" tabindex="-1">🇷🇺 Русский</button>
+      </div>
+    </div>
+    <a class="nav-button" href="https://wa.me/38349317381"
+       target="_blank" rel="noopener noreferrer" data-i18n="nav.contact">
+      Let's talk ↗
+    </a>
+  </div>
+</header>
+
+<main id="main-content" tabindex="-1">
+
+  <!-- HERO -->
+
+  <section class="portfolio-hero">
+    <div class="portfolio-hero-inner">
+
+      <div class="portfolio-eyebrow"><span data-i18n="demos_page.k18">ZENTR STUDIO / SELECTED WORK</span></div>
+
+      <h1><span data-i18n-html="demos_page.k19">Digital experiences.<br><span>Distinct identities.</span></span></h1>
+
+      <p class="portfolio-hero-description"><span data-i18n="demos_page.k20">Five industries. Five individual design directions. Explore our website concepts and discover what a thoughtfully designed digital presence can look like.</span></p>
+
+      <div class="portfolio-hero-actions">
+        <a class="portfolio-primary-link" href="#concepts"><span data-i18n="demos_page.k21">EXPLORE THE COLLECTION</span> <span>↘</span></a>
+
+        <a class="portfolio-text-link" href="pricing.html"><span data-i18n="demos_page.k22">View our pricing</span></a>
+      </div>
+
+    </div>
+
+    <div class="portfolio-hero-index">
+      05<span>/</span>05
+    </div>
+  </section>
+
+  <!-- STRIP -->
+
+  <div class="portfolio-strip">
+    <span><strong>05</strong> <span data-i18n="demos_page.k23">DESIGN CONCEPTS</span></span>
+    <span><span data-i18n="demos_page.k24">INDEPENDENT IDENTITIES</span></span>
+    <span><span data-i18n="demos_page.k25">CUSTOM WEB DESIGN</span></span>
+    <span><span data-i18n="demos_page.k26">MADE FOR BUSINESSES</span></span>
+  </div>
+
+  <!-- PORTFOLIO -->
+
+  <section class="portfolio-section" id="concepts">
+
+    <div class="portfolio-section-heading">
+      <div>
+        <div class="portfolio-eyebrow"><span data-i18n="demos_page.k27">01 / THE COLLECTION</span></div>
+        <h2><span data-i18n="demos_page.k28">Explore the concepts.</span></h2>
+        <p><span data-i18n="demos_page.k29">Every industry has its own character. Each concept is designed with a different visual language, atmosphere and user experience.</span></p>
+      </div>
+
+      <div class="portfolio-counter"><span data-i18n="demos_page.k30">01 — 05 / PORTFOLIO</span></div>
+    </div>
+
+    <div class="portfolio-grid">
+
+      <!-- RESTAURANT -->
+
+      <a class="portfolio-card restaurant"
+         href="restaurant.html"
+         aria-label="Explore CASA OLIVA restaurant website demo">
+
+        <div class="portfolio-card-visual">
+
+          <div class="portfolio-card-top">
+            <span class="portfolio-card-number">01 / 05</span>
+            <span class="portfolio-card-type"><span data-i18n="demos_page.k31">FOOD & HOSPITALITY</span></span>
+          </div>
+
+          <div class="portfolio-card-content">
+            <span class="portfolio-card-brand">CASA OLIVA</span>
+            <h3><span data-i18n-html="demos_page.k32">Restaurant<br>& Dining.</span></h3>
+            <p><span data-i18n="demos_page.k33">A digital home for memorable dining experiences.</span></p>
+          </div>
+
+        </div>
+
+        <div class="portfolio-card-bottom">
+          <span><span data-i18n="demos_page.k34">RESTAURANT WEBSITE CONCEPT</span></span>
+          <span class="portfolio-card-arrow">↗</span>
+        </div>
+
+      </a>
+
+      <!-- BARBER -->
+
+      <a class="portfolio-card barber"
+         href="barber.html"
+         aria-label="Explore NOIR barber and grooming website demo">
+
+        <div class="portfolio-card-visual">
+
+          <div class="portfolio-card-top">
+            <span class="portfolio-card-number">02 / 05</span>
+            <span class="portfolio-card-type"><span data-i18n="demos_page.k35">GROOMING & HAIR</span></span>
+          </div>
+
+          <div class="portfolio-card-content">
+            <span class="portfolio-card-brand">NOIR</span>
+            <h3><span data-i18n-html="demos_page.k36">Barber &<br>Hair Studio.</span></h3>
+            <p><span data-i18n="demos_page.k37">A sharp identity for modern grooming professionals.</span></p>
+          </div>
+
+        </div>
+
+        <div class="portfolio-card-bottom">
+          <span><span data-i18n="demos_page.k38">BARBER WEBSITE CONCEPT</span></span>
+          <span class="portfolio-card-arrow">↗</span>
+        </div>
+
+      </a>
+
+      <!-- TATTOO -->
+
+      <a class="portfolio-card tattoo"
+         href="tattoo.html"
+         aria-label="Explore INK THEORY tattoo and piercing website demo">
+
+        <div class="portfolio-card-visual">
+
+          <div class="portfolio-card-top">
+            <span class="portfolio-card-number">03 / 05</span>
+            <span class="portfolio-card-type"><span data-i18n="demos_page.k39">TATTOO & PIERCING</span></span>
+          </div>
+
+          <div class="portfolio-card-content">
+            <span class="portfolio-card-brand">INK THEORY</span>
+            <h3><span data-i18n-html="demos_page.k40">Tattoo &<br>Piercing.</span></h3>
+            <p><span data-i18n="demos_page.k41">A bold digital identity for independent artists and studios.</span></p>
+          </div>
+
+        </div>
+
+        <div class="portfolio-card-bottom">
+          <span><span data-i18n="demos_page.k42">TATTOO STUDIO WEBSITE CONCEPT</span></span>
+          <span class="portfolio-card-arrow">↗</span>
+        </div>
+
+      </a>
+
+      <!-- MASSAGE -->
+
+      <a class="portfolio-card massage"
+         href="massage.html"
+         aria-label="Explore SOMA massage and wellness website demo">
+
+        <div class="portfolio-card-visual">
+
+          <div class="portfolio-card-top">
+            <span class="portfolio-card-number">04 / 05</span>
+            <span class="portfolio-card-type"><span data-i18n="demos_page.k43">WELLNESS & MASSAGE</span></span>
+          </div>
+
+          <div class="portfolio-card-content">
+            <span class="portfolio-card-brand">SŌMA</span>
+            <h3><span data-i18n-html="demos_page.k44">Massage &<br>Wellness.</span></h3>
+            <p><span data-i18n="demos_page.k45">A calm and refined experience built around wellbeing.</span></p>
+          </div>
+
+        </div>
+
+        <div class="portfolio-card-bottom">
+          <span><span data-i18n="demos_page.k46">WELLNESS WEBSITE CONCEPT</span></span>
+          <span class="portfolio-card-arrow">↗</span>
+        </div>
+
+      </a>
+
+      <!-- BEAUTY -->
+
+      <a class="portfolio-card beauty"
+         href="beauty.html"
+         aria-label="Explore AURA beauty center website demo">
+
+        <div class="portfolio-card-visual">
+
+          <div class="portfolio-card-top">
+            <span class="portfolio-card-number">05 / 05</span>
+            <span class="portfolio-card-type"><span data-i18n="demos_page.k47">BEAUTY & AESTHETICS</span></span>
+          </div>
+
+          <div class="portfolio-card-content">
+            <span class="portfolio-card-brand">AURA BEAUTY ATELIER</span>
+            <h3><span data-i18n-html="demos_page.k48">Beauty &<br>Aesthetics.</span></h3>
+            <p><span data-i18n="demos_page.k49">An elegant online presence for beauty studios, salons and aesthetic professionals.</span></p>
+          </div>
+
+        </div>
+
+        <div class="portfolio-card-bottom">
+          <span><span data-i18n="demos_page.k50">BEAUTY CENTER WEBSITE CONCEPT</span></span>
+          <span class="portfolio-card-arrow">↗</span>
+        </div>
+
+      </a>
+
+    </div>
+
+    <!-- CUSTOM DESIGN NOTE -->
+
+    <div class="portfolio-note">
+      <div>
+        <h3><span data-i18n="demos_page.k51">Not templates. Individual design concepts.</span></h3>
+        <p><span data-i18n="demos_page.k52">These are independent showcase projects created to demonstrate our design approach. Your business gets its own design, built around your brand, services and goals.</span></p>
+      </div>
+
+      <div class="portfolio-note-mark">Z.</div>
+    </div>
+
+  </section>
+
+  <!-- FINAL CTA -->
+
+  <section class="portfolio-final">
+    <div class="portfolio-final-inner">
+
+      <div class="portfolio-eyebrow"><span data-i18n="demos_page.k53">02 / YOUR NEXT PROJECT</span></div>
+
+      <h2><span data-i18n="demos_page.k54">Your business deserves its own digital identity.</span></h2>
+
+      <p><span data-i18n="demos_page.k55">Tell us about your business and let\'s create a website designed specifically for you.</span></p>
+
+      <a class="portfolio-final-button"
+         href="https://wa.me/38349317381"
+         target="_blank"
+         rel="noopener noreferrer"><span data-i18n="demos_page.k56">START A CONVERSATION</span> <span>↗</span></a>
+
+    </div>
+
+    <div class="portfolio-final-decoration">Z.</div>
+  </section>
+
+</main>
+
+<footer>
+  <a class="logo" href="index.html">ZenTR<span>.</span></a>
+  <span><span data-i18n="demos_page.k58">© 2026 ZenTR Studio. All rights reserved.</span></span>
+  <a href="#top"><span data-i18n="demos_page.k57">Back to top ↑</span></a>
+</footer>
+
+<script src="assets/js/app.js"></script>
+
+</body>
+</html>
