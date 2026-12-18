@@ -1487,7 +1487,7 @@ footer .logo {
   padding: 95px 7%;
   overflow: hidden;
   background:
-    url("https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=2200&q=85")
+    url("https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1600&q=75")
     center 48% / cover no-repeat;
 }
 
@@ -1576,7 +1576,7 @@ footer .logo {
   z-index: -1;
   background:
     linear-gradient(90deg, rgba(16,17,20,.98), rgba(16,17,20,.78) 60%, rgba(16,17,20,.45)),
-    url("https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=2000&q=85")
+    url("https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1600&q=75")
     center / cover no-repeat;
   opacity: .9;
 }
@@ -1728,25 +1728,25 @@ footer .logo {
 .demo-showcase .restaurant-preview {
   background:
     linear-gradient(90deg, rgba(24,22,18,.88), rgba(24,22,18,.18)),
-    url("https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1000&q=80") center / cover;
+    url("https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1000&q=75") center / cover;
 }
 
 .demo-showcase .barber-preview {
   background:
     linear-gradient(90deg, rgba(18,18,18,.9), rgba(18,18,18,.18)),
-    url("https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1000&q=80") center / cover;
+    url("https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1000&q=75") center / cover;
 }
 
 .demo-showcase .business-preview {
   background:
     linear-gradient(90deg, rgba(20,22,23,.9), rgba(20,22,23,.2)),
-    url("https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1000&q=80") center / cover;
+    url("https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1000&q=75") center / cover;
 }
 
 .demo-showcase .cafe-preview {
   background:
     linear-gradient(90deg, rgba(25,20,17,.88), rgba(25,20,17,.18)),
-    url("https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=1000&q=80") center / cover;
+    url("https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=1000&q=75") center / cover;
 }
 
 .preview-number {
