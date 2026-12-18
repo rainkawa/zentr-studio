@@ -1,10 +1,42 @@
-# ZenTR Studio security headers
-# Requires Apache mod_headers.
-# HTTPS redirect and HSTS are intentionally not enabled yet.
+# BEGIN ZENTR CPANEL SECURITY
 
+# Dizin içeriklerinin listelenmesini engelle.
+Options -Indexes
+
+# Hassas dosya ve klasörlere erişimi engelle.
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Git deposu ve yedek klasörleri.
+    RewriteRule (^|/)\.git(/|$) - [F,L]
+    RewriteRule (^|/)(backup|backups|zentr-backups)(/|$) - [F,L,NC]
+</IfModule>
+
+# Gizli dosyalar, yedekler ve yapılandırma dosyaları.
+<FilesMatch "(^\.|\.bak$|\.old$|\.log$|\.sql$|\.zip$|\.tar$|\.gz$|\.conf$|\.md$|\.sh$|\.py$)">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+</FilesMatch>
+
+# HTTP güvenlik başlıkları.
 <IfModule mod_headers.c>
     Header always set X-Content-Type-Options "nosniff"
     Header always set Referrer-Policy "strict-origin-when-cross-origin"
     Header always set X-Frame-Options "DENY"
     Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
 </IfModule>
+
+# SSL kurulumu tamamlanmadan açma:
+# HTTPS yönlendirmesi ve HSTS burada bilerek etkin değil.
+#
+# SSL doğrulandıktan sonra HTTPS yönlendirmesi:
+# <IfModule mod_rewrite.c>
+#     RewriteCond %{HTTPS} !=on
+#     RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
+# </IfModule>
+#
+# HTTPS tamamen test edildikten sonra HSTS:
+# Header always set Strict-Transport-Security "max-age=31536000"
+
+# END ZENTR CPANEL SECURITY
